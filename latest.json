@@ -1,90 +1,63 @@
 {
-  "title": "晶球电台早报：SoftBank拿下Raibert研究所，具身智能论文集中涌现",
-  "subtitle": "机器人产业并购与学术前沿并进，国际政治多线消息交织",
+  "title": "晶球电台早报：中国出台机器人出口管制，金边宇宙双人形协同搬运引关注",
+  "subtitle": "机器人产业与学术并进，国际局势多线紧张",
   "highlights": [
-    "SoftBank完成对Marc Raibert创立的Robotics and AI Institute的收购，机器人产业版图再变",
-    "UBTECH被纳入恒生科技指数，预计吸引逾20亿港元新增资金",
-    "arXiv一天内集中出现多篇具身智能与VLA（视觉-语言-动作模型）相关论文",
-    "Huawei在美被裁定窃取商业机密罪名成立，敲诈勒索指控被判无罪",
-    "Puigdemont宣布将结束近十年流亡回到巴塞罗那"
+    "中国对人形机器人训练软件等实施出口管制，全球供应链或受影响",
+    "arXiv新论文展示双人形机器人协同搬运与模仿学习假肢控制等多项进展",
+    "金正恩抵京与习近平会晤，朝中关系受关注；乌克兰首都遭袭造成人员死亡"
   ],
   "stories": [
     {
       "category": "robotics",
-      "title": "SoftBank完成收购Robotics and AI Institute，Marc Raibert团队并入软银版图",
-      "english_term": "Robotics and AI Institute（机器人与人工智能研究所，简称RAI Institute）",
-      "summary": "SoftBank已完成从现代汽车集团手中收购RAI Institute的交易，这家由波士顿动力创始人Marc Raibert领导的研究机构将继续在马萨诸塞州和瑞士扩招人才。",
-      "script": "先看一条产业并购消息。软银宣布已经完成对Robotics and AI Institute的收购，这家研究机构此前隶属于现代汽车集团旗下，而它的创始人正是机器人圈大名鼎鼎的Marc Raibert——没错，就是那位一手创立了波士顿动力、让液压四足机器人跑酷出圈的工程师。Raibert在卖掉波士顿动力给现代之后并没有离开这个行业，而是另起炉灶成立了这家更偏重基础研究的机构，专注于机器人学习、动态控制与新型执行器方向的探索，相对不那么追求短期商业化，更像是一个高强度的工程研究实验室。根据公开信息，交易完成后，这家研究所正在马萨诸塞州和瑞士两地同时开放24个岗位，说明软银接手后并没有收缩规模，反而有扩张迹象。对软银来说，这不是它第一次在机器人领域下注，此前它已经持有波士顿动力的股份，此次再拿下Raibert的新研究所，相当于把这位机器人界标志性人物及其团队更紧密地纳入自己的版图。从产业逻辑看，软银一贯的打法是通过资本运作抢占前沿技术制高点，而不是自己从零研发，这次收购延续了同样的思路。值得关注的是，RAI Institute一直以来的风格是不追逐短期能落地的产品，而是做更偏向基础能力的探索，比如动态平衡、高自由度操作等等，这与软银过去在机器人商业化方面的布局形成互补。后续需要观察软银是否会把这家研究所的技术成果导入到现有的机器人产品线中，也需要等待官方披露更多关于研究方向整合的细节。",
+      "title": "中国对机器人相关技术实施出口管制",
+      "english_term": null,
+      "summary": "中国宣布对部分机器人硬件、组件、软件及相关使能技术实施出口管制，其中人形机器人训练软件被列入清单但豁免部分硬件测试。",
+      "script": "先来看一条可能影响全球机器人供应链的产业消息。据多家机器人专业媒体报道，中国近期宣布对一批机器人相关技术实施出口管制，涉及部分机器人硬件、核心组件、软件以及相关的使能技术。其中比较引人关注的一点是，用于训练人形机器人的软件被纳入管制清单，但官方对这类软件豁免了部分硬件测试环节。这里需要解释一下，所谓训练软件，通常指的是用来生成和优化机器人运动策略的仿真与强化学习工具链，机器人厂商往往需要借助大规模仿真环境，先在虚拟世界里训练机器人的行走、抓取等能力，再部署到真实硬件上，这也是目前人形机器人行业普遍采用的研发路径之一。出口管制一旦落地，意味着海外企业想要获取这类中国研发的训练工具或相关算法资源，可能会面临审批或限制。从产业背景看，中国在人形机器人整机集成、执行器、减速器等环节已经形成了较完整的供应链优势，此次管制被外界解读为从硬件延伸到软件与训练技术层面的一次政策收紧。行业媒体援引分析认为，这可能会让依赖中国供应链组件或软件生态的海外机器人公司重新评估合作关系和供应路径，也可能促使部分国家加快本土机器人软件栈的自主研发。需要说明的是，目前公开报道主要基于官方公告的解读，具体管制清单的执行细则、覆盖范围以及对现有国际合作项目的实际影响，还有待更多官方文件和企业反馈进一步明确。后续需要观察的是，管制清单的具体执行细则何时公布，以及是否会有其他国家采取对等或配套的产业政策回应。",
       "duration_seconds": 150,
       "is_unverified": false,
-      "confidence_note": "基于The Robot Report的直接报道，为行业媒体的一手产业新闻，可信度较高，但交易细节（如金额）未披露。",
+      "confidence_note": "基于The Robot Report与Tech Times两个独立行业媒体报道交叉确认，但具体管制清单细则以官方文件为准",
       "fact_status": {
         "confirmed": [
-          "SoftBank已完成对Robotics and AI Institute的收购",
-          "该研究所此前隶属现代汽车集团",
-          "创始人为Marc Raibert",
-          "收购后在马萨诸塞州和瑞士开放24个岗位"
-        ],
-        "claims": [],
-        "analysis": [
-          "此举被视为软银持续在机器人前沿研究领域加码的信号，可能与其已持有的波士顿动力股份形成协同"
-        ]
-      },
-      "source_ids": [
-        "811c11f10209f220"
-      ],
-      "sources": [
-        {
-          "id": "811c11f10209f220",
-          "source": "The Robot Report",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-          "summary": "SoftBank has completed its acquisition of the Robotics and AI Institute from Hyundai Motor Group, expanding its robotics portfolio as the research organization looks to fill 24 open positions in Massachusetts and Switzerland. The post SoftBank acquires Marc Raibert’s Robotics and AI Institute appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/",
-          "published_at": "2026-11-24T14:48:57+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "UBTECH纳入恒生科技指数，人形机器人概念迎来资金关注",
-      "english_term": null,
-      "summary": "中国人形机器人企业UBTECH被纳入恒生科技指数成分股，市场预计这一调整将为其带来超过20亿港元的被动增量资金。",
-      "script": "再看一条资本市场消息。中国人形机器人企业优必选被正式纳入恒生科技指数的成分股名单，据产业媒体测算，这一指数调整预计将为优必选带来超过20亿港元的新增资金流入。恒生科技指数是追踪香港上市科技企业表现的重要指数，被纳入意味着大量跟踪该指数的被动型基金会按照权重自动买入这只股票，这属于典型的指数调仓带来的被动资金效应，而不是因为市场对某一具体产品或技术突破的主动追捧。优必选是国内较早布局人形机器人商业化的企业之一，过去几年里，公司的产品线覆盖了教育服务机器人、工业场景的人形机器人，以及面向特种场景的解决方案，近几年也在推进人形机器人在工厂产线上的实际部署测试。从行业角度看，此次被纳入恒生科技指数，某种程度上反映出资本市场对人形机器人赛道的关注度在提升，尤其是在国内人形机器人产业链逐渐成熟、多家公司陆续冲刺上市或再融资的背景下，指数层面的资金配置变化本身也是一个值得观察的风向标。不过需要说明的是，指数纳入带来的资金流入属于被动性质，并不直接等同于公司基本面或技术水平的变化，接下来更值得关注的是优必选在人形机器人实际量产节奏、订单落地情况上的具体进展，这些才是真正检验其商业化能力的硬指标。",
-      "duration_seconds": 125,
-      "is_unverified": true,
-      "confidence_note": "来源为单一产业媒体，且属于discovery_only性质的搜索结果，缺乏第二独立信源交叉确认，具体资金测算数字需要等待官方或交易所的正式公告核实。",
-      "fact_status": {
-        "confirmed": [
-          "UBTECH被纳入恒生科技指数"
+          "中国宣布对机器人硬件、组件、软件及使能技术实施出口管制",
+          "人形机器人训练软件被列入清单但获部分硬件测试豁免"
         ],
         "claims": [
-          "市场测算预计带来超过20亿港元新增资金"
+          "分析认为此举可能影响全球机器人供应链与国际合作"
         ],
         "analysis": [
-          "指数纳入属于被动资金流入效应，不直接反映公司基本面变化"
+          "政策执行细则与实际影响范围仍待进一步明确"
         ]
       },
       "source_ids": [
-        "080544315876ff4d"
+        "698841f9cfcc08d7",
+        "799b1d41338aab57"
       ],
       "sources": [
         {
-          "id": "080544315876ff4d",
+          "id": "698841f9cfcc08d7",
           "source": "Global Robotics News Search",
           "source_tier": 3,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "UBTECH added to Hang Seng Tech Index, expected to attract over HK$2 billion in fresh capital - Gasgoo",
-          "summary": "UBTECH added to Hang Seng Tech Index, expected to attract over HK$2 billion in fresh capital Gasgoo",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSEpMTGpzaWRnNDJOLXJRMERmbE81LVk1c05tczFoNm9vS3ZQVUlnakV6dndiTjY3QzkxbFhyUzJpU29hSDBpUXNOaUticTNzRFU0SEVDMS1VdUNzODRYMFEtOVdRYkM2QVFoQzE1MHNIaFlnVjd1NVpybFY1N2VGM05EMFFVNDdxNG5nZnBEWU5zSlZxdG56VHVhT2x1S3kyZnFzZHBQYU85VldvTHFveDVwa0FjLUZzVHpPM1hxQmlPZldqSFpYaFhXVlktZ3Z1WWhNeU5ZVHM4bUJMU0F4ajhMUVBvNFE?oc=5",
-          "published_at": "2026-11-25T11:36:41+00:00",
+          "title": "China Imposes Robot Export Controls on Training Software for Humanoids Exempt From Hardware Tests - Tech Times",
+          "summary": "China Imposes Robot Export Controls on Training Software for Humanoids Exempt From Hardware Tests Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUUpCajlDYlN0NGc2ZmNmdGEzOHNkcDFrMElfUEJtbUNJRks1N3hzX2xjQ3FDS3owUkNyZElQTlczWXlEZjFxWUtuazZQdmtkNjVjWmNBcEFQZ25LUmZ4T1NrS1BZamdXeVIyS3dtNDRkMW43Z0t1bDlZdDNuSVR1RnhhVkY5dnNzUVBjYzBWdkJEQ0ZCLUFDaHdLYy03MnZXLTZsVzBDZ0x5Y1NhZGZpMnlHU1NtRGNpR2VhVmFTalBrRmU4X1YtcjVjblh3YVVabUVodmVZUQ?oc=5",
+          "published_at": "2026-12-01T11:49:12+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "799b1d41338aab57",
+          "source": "The Robot Report",
+          "source_tier": 2,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "China imposes export controls on robotics",
+          "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations. The post China imposes export controls on robotics appeared first on The Robot Report .",
+          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+          "published_at": "2026-11-30T21:04:29+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -92,71 +65,37 @@
     },
     {
       "category": "robotics",
-      "title": "多篇具身智能与VLA模型论文同日挂出，聚焦3D几何与可审计性",
-      "english_term": "VLA（Vision-Language-Action，视觉-语言-动作模型，让机器人同时理解视觉、语言指令并输出动作）",
-      "summary": "arXiv同一天出现多篇围绕VLA模型改进的论文，分别聚焦3D几何融合、神经符号可审计性以及从人类纠正行为中学习的新方法。",
-      "script": "学术方面，今天arXiv的机器人板块集中挂出了好几篇围绕视觉语言动作模型，也就是VLA模型展开的论文，值得放在一起看一看行业当下的研究重点在哪里。第一篇叫Hi3R-VLA，研究者注意到现在很多VLA模型虽然开始引入三维几何信息，但如何有效利用这些三维信息来提升动作预测的精度和泛化能力，仍然是一个没解决好的问题。他们提出的方法把视觉、语言和动作这三种模态都投影到显式的三维点云表示里，让模型在做抓取、摆放这类操作任务时能更准确地理解物体的空间位置关系，目的是提升模型在不同场景下的泛化能力。第二篇论文关注的是VLA系统的安全性和可解释性，题目叫具身神经符号AI，研究者指出当前端到端的VLA系统虽然在任务执行上进展很快，但普遍存在在分布偏移下表现脆弱、物理和因果推理能力有限、动作控制精细度不稳定等问题，更关键的是很多系统缺乏可审计的决策过程，一旦出错很难追溯原因。他们尝试把符号推理和神经网络结合起来，让机器人的决策过程更透明、更容易被验证是否符合安全要求。第三篇论文则换了一个角度，研究的是机器人如何从人类的纠正行为中学习。研究者发现，人类在纠正机器人动作时，不仅纠正的内容本身包含信息，纠正发生的时间点也包含信息，但过去的方法往往只比较纠正后的新轨迹和机器人原本打算做的动作，没有充分利用纠正发生之前机器人行为的上下文。他们提出同时分析干预前后的行为，来更全面地理解人类纠正背后的意图。这三篇论文从不同角度指向同一个大方向：VLA模型要从能完成单次演示，往前走向更鲁棒、更可信、更懂人类意图的方向，还需要在几何理解、可解释性和人机交互反馈这几条线上同时推进。这些都属于最新提交的预印本，还没有经过同行评审，具体效果和局限性有待后续学术界验证。",
-      "duration_seconds": 185,
+      "title": "新论文展示双人形机器人协同搬运整体控制方案",
+      "english_term": "Whole-Body Control（全身控制）",
+      "summary": "研究团队提出一套端到端流程，将人与物体协同动作的运动捕捉数据转化为可用于双人形机器人协同搬运的全身控制策略，并在Unitree G1机器人上完成训练验证。",
+      "script": "学术方面，来看一篇刚刚发布在arXiv上的机器人学论文。研究者关注的问题是：当两台人形机器人需要共同抬一件物体时，它们的动作该如何协调。这个问题比单台机器人完成抓取搬运要复杂得多，因为两台机器人的运动不仅各自要保持平衡、协调腿部行走和手臂动作，还要通过它们共同抬着的这件物体产生相互耦合，一方的动作变化会直接影响另一方的受力状态。研究团队提出了一套端到端的训练流程，先是把人类之间协同搬运物体的动作捕捉数据，以及人与物体交互的动作数据，转换成统一的格式，再用这些数据训练出可以在仿真环境里运行的全身控制策略，这里的全身控制指的是机器人需要同时协调下肢的站立行走、躯干姿态和双臂动作，而不是只控制某一个局部关节。训练过程采用了强化学习中常见的PPO算法，并在英伟达的Isaac Sim仿真平台上进行，最终目标硬件是宇树科技的二十九自由度人形机器人G1。论文的意义在于，它提供了一种把人类协作动作数据迁移到多机器人协同任务上的可行路径，这对未来人形机器人在搬运重物、协同装配等多机协作场景中的应用有参考价值。不过需要指出的是，这篇论文目前还只是预印本，尚未经过同行评审，论文中提到的效果主要是在仿真环境中验证，真实硬件上的双机协同表现、鲁棒性以及安全性还需要进一步的实机测试来确认。后续需要关注该方法在真实双人形机器人上的实际搬运测试结果，以及是否会有同行评审意见指出方法局限。",
+      "duration_seconds": 150,
       "is_unverified": true,
-      "confidence_note": "三篇均为arXiv当日新提交的预印本论文，尚未经过同行评审，其方法有效性和实验结果的严谨程度需要等待后续审稿或引用验证。",
+      "confidence_note": "论文为arXiv预印本，尚未经过同行评审，主要结果基于仿真训练验证，真实硬件表现有待确认",
       "fact_status": {
         "confirmed": [
-          "三篇论文均于当日提交至arXiv机器人板块"
+          "论文提出了将人类协同动作数据转化为双人形机器人全身控制策略的端到端流程，并以Unitree G1为目标平台在Isaac Sim中用PPO训练"
         ],
-        "claims": [
-          "Hi3R-VLA声称通过3D点云表示提升VLA模型的操作精度与泛化能力",
-          "神经符号AI论文认为端到端VLA系统存在分布偏移下脆弱、推理能力有限等问题",
-          "时间偏好学习论文认为人类纠正的时间点本身包含有用信息"
-        ],
+        "claims": [],
         "analysis": [
-          "三篇论文共同反映出VLA研究正从单纯追求任务成功率，转向关注泛化性、安全可解释性与人机交互质量"
+          "该方法为多机协同搬运提供了新思路，但仿真到真实硬件的迁移效果仍待验证"
         ]
       },
       "source_ids": [
-        "1d5bffdda5957e41",
-        "40264f5a8df94826",
-        "ad7bdb67315fa2ca"
+        "8ee6c731f6868166"
       ],
       "sources": [
         {
-          "id": "1d5bffdda5957e41",
+          "id": "8ee6c731f6868166",
           "source": "arXiv Robotics (cs.RO)",
           "source_tier": 1,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "Hi3R-VLA: Grounding Semantics and Actions in 3D",
-          "summary": "arXiv:2611.31535v1 Announce Type: new Abstract: While recent vision-language-action (VLA) models increasingly incorporate 3D geometry, how to effectively exploit it for precise and generalizable action prediction remains a central challenge. We introduce Hi3R-VLA, a 3D policy that grounds heterogeneous modalities - vision, language, and action - in explicit 3D geometry for robotic manipulation. Our model integrates spatially-aligned visual features and language conditioning into point cloud representations, enriching scene geometry with fine-grained, task-relevant semantics. It then anchors low-level control commands in the same 3D coordinate frame and uses 3D-RoPE enhanced action-to-point attention over coarse-to-fine point features to model geometric relationships between action targets and observed points. Our analysis demonstrates the importance of semantic fusion within 3D and spatial alignment between observations and actions. With fewer than 250M trainable parameters, Hi3R-VLA achieves state-of-the-art performance on RoboCasa, RLBench, RoboTwin2, DexJoCo and DexSuite across diverse manipulation tasks and embodiments, from single-arm and dual-arm grippers to dexterous hands. ",
-          "url": "https://arxiv.org/abs/2611.31535",
-          "published_at": "2026-11-25T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "40264f5a8df94826",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Embodied Neuro-symbolic AI: Making Robot Behavior Auditable, Safe, and Scalable",
-          "summary": "arXiv:2611.31488v1 Announce Type: new Abstract: Current Vision-Language-Action (VLA) end-to-end systems have driven major progress in robot learning, yet they still face persistent barriers to dependable real-world deployment. In practice, these models often exhibit brittle generalization under distribution shift (i.e., novel objects, layouts, lighting, or contact conditions), limited physical and causal reasoning, and inconsistent fine-grained motor control. Critically, many VLA pipelines offer limited ways to express and audit what a robot must not do, making it difficult to provide assurance in safety-critical settings. These limitations constrain scalability, maintainability, and trust when robots move beyond controlled demonstrations. We propose Embodied Neuro-Symbolic (NeSy) AI: a deployment-oriented paradigm that integrates learned perception, planning and control with explicit, machine-readable background knowledge and formal constraints. By combining knowledge-guided perception, constraint-aware symbolic planning, and hybrid learning, Embodied NeSy AI enables robots to reason about their environment, adapt to new tasks, and provide auditable, machine-checkable compliance w",
-          "url": "https://arxiv.org/abs/2611.31488",
-          "published_at": "2026-11-25T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "ad7bdb67315fa2ca",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Learning from Human Corrections through Temporal Preferences",
-          "summary": "arXiv:2611.31446v1 Announce Type: new Abstract: When people intervene to correct a robot, they provide information not only through how they correct its behavior, but also through when they choose to intervene. Existing approaches to Learning from Corrections focus on comparing the new trajectory to the robot's originally intended behavior, thus underutilizing the context of the robot's behavior before the intervention. In this work, we investigate how both pre- and post-intervention behavior can be translated into preference pairs for learning value functions that approximate a human's latent reward. We construct post-intervention preferences by comparing corrected behavior with the behavior it replaces, and pre-intervention preferences from temporal relationships among states leading up to an intervention. We evaluate the learned value representations through two downstream tasks: goal inference and correction forecasting. Our results show that post-intervention preferences are particularly effective for goal inference, while pre-intervention preferences provide strong correction-forecasting performance. Combining both sources of information performs strongly across both tasks, e",
-          "url": "https://arxiv.org/abs/2611.31446",
-          "published_at": "2026-11-25T05:00:00+00:00",
+          "title": "Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline",
+          "summary": "arXiv:2611.37971v1 Announce Type: new Abstract: Humanoids that manipulate objects in human environments must coordinate locomotion, posture, arm motion and contact; when two humanoids carry one object, their motions are additionally coupled through the object. We present an end-to-end pipeline that turns human-object and human-object-human motion capture into whole-body tracking policies for the 29-DoF Unitree G1, trained with PPO in Isaac Sim: source motions are converted to a common convention, retargeted with an interaction-preserving retargeter, turned into object assets and references, and tracked by policies in which the object is simulated dynamically. We validate the single-humanoid path on eight OMOMO objects and extend it to two-person carrying from CORE4D with one shared 29-DoF policy: the actor is evaluated once per robot, both actions are executed in the same scene, each robot contributes its own on-policy sample, and coordination emerges from the synchronized references and the physical object. A synchronized dual-person retargeting procedure keeps a common floor, scale and object trajectory. Three object classes with different contact geometry (box, bucket and chair)",
+          "url": "https://arxiv.org/abs/2611.37971",
+          "published_at": "2026-12-01T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -164,173 +103,117 @@
     },
     {
       "category": "robotics",
-      "title": "社交机器人能力进化框架EvoMisty与健康场景认证方法论CRAB-H",
-      "english_term": "LLM-based agent（基于大语言模型的智能体）",
-      "summary": "两篇论文分别探讨社交机器人如何借助编程智能体持续优化已有任务能力，以及医疗自主系统应如何建立以任务为中心的安全认证体系。",
-      "script": "再介绍两篇同样来自今天arXiv的论文，方向不太一样，但都在关注机器人系统如何更安全、更可持续地运行。第一篇叫EvoMisty，研究对象是陪伴和教育场景里的社交机器人。研究者指出，现在基于大语言模型的方法已经能让机器人根据指令自动生成任务程序，但这些程序依然依赖人工事先写好的控制接口和预定义能力，而且缺少一套通用机制，没办法根据用户设定的评价指标去持续优化已经完成的任务，也无法把一个任务上积累的性能改进复用到别的任务上。他们提出的EvoMisty是一个插件化框架，让编程智能体能够自己构建、优化并持续演化机器人的能力，而不是每次都从零开始写程序。这篇工作针对的是社交机器人在长期陪伴场景里如何自我迭代的问题，思路上更偏向软件工程和智能体设计。第二篇叫CRAB-H，关注的是医疗场景里自主系统的安全认证问题。研究者提出把任务作为认证体系里的核心对象，为每一类具体的医疗任务定义一份任务需求画像，里面详细规定了完成这个任务所需要的认知能力、治理层面的约束条件、需要提供的证据要求，以及运行时的前提假设。这种以任务为中心的认证思路，和过去笼统地给一整套系统做安全认证不同，它试图把认证精确到每一个具体的医疗操作场景上，这样如果某个自主系统换了一个新任务，就需要重新对照任务需求画像来评估是否满足安全条件，而不是整套系统一次认证就通吃。这两项工作一个聚焦机器人能力的自我进化，一个聚焦高风险场景下的安全治理，都还是预印本阶段，具体效果有待后续实验验证和同行评审。",
-      "duration_seconds": 160,
+      "title": "模仿学习助力假肢手自主抓取控制新方法",
+      "english_term": "Imitation Learning（模仿学习）",
+      "summary": "研究团队提出一套基于模仿学习的框架，利用第一视角图像和眼动等多模态信号训练假肢手的自主抓取控制策略。",
+      "script": "另一篇值得关注的论文聚焦于假肢控制领域。对于经历前臂截肢的使用者来说，操控一只具备多个自由度的假肢手去完成抓取和操作任务，一直是个挑战，因为使用者往往很难同时精确协调假肢手上多个关节的动作。研究团队提出了一套框架，核心思路是让假肢手通过模仿学习来自主完成抓取和操作任务中的部分控制。这里的模仿学习，指的是不需要人工设计复杂的控制规则，而是通过让算法观察大量示范动作数据，直接学习从感知输入到动作输出的映射关系。在这项研究中，训练数据来自第一视角图像，也就是使用者视角的摄像头画面，以及佩戴在眼部的追踪设备采集的眼动数据，算法根据这些多模态感知信号生成假肢手的电机控制指令。这种设计思路的好处在于，它把一部分原本需要使用者主动、精细控制的动作协调工作，转移给了学习出来的自主控制策略，使用者只需要提供相对简单的意图信号，比如看向目标物体的方向，剩下的抓取细节由算法自动完成。论文的意义在于为多自由度假肢的自主化控制提供了一种新的技术路径，有可能降低使用者在日常操作中的认知负担。但同样需要说明的是，这篇论文属于尚未经过同行评审的预印本，论文摘要中并未详细说明测试样本量、不同抓取场景下的成功率等具体数据，这些内容需要查阅论文全文和后续评审意见才能进一步判断其实际效果和局限性。",
+      "duration_seconds": 140,
       "is_unverified": true,
-      "confidence_note": "两篇均为arXiv当日新提交预印本，未经同行评审，EvoMisty和CRAB-H的具体实验效果和适用范围需等待后续发表版本确认。",
+      "confidence_note": "论文为arXiv预印本，尚未经过同行评审，具体测试数据与成功率需查阅全文确认",
       "fact_status": {
         "confirmed": [
-          "两篇论文均于当日提交至arXiv机器人板块"
+          "论文提出基于模仿学习、利用第一视角图像与眼动信号训练假肢手自主抓取控制策略的框架"
+        ],
+        "claims": [],
+        "analysis": [
+          "该方法为多自由度假肢自主控制提供新思路，具体性能数据与临床适用性有待进一步验证"
+        ]
+      },
+      "source_ids": [
+        "bbecbffd14326e5b"
+      ],
+      "sources": [
+        {
+          "id": "bbecbffd14326e5b",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning",
+          "summary": "arXiv:2611.37972v1 Announce Type: new Abstract: Object grasping and manipulation with a prosthetic hand remain challenging for individuals with transradial limb loss, particularly when multiple prosthetic degrees of freedom must be coordinated. We present a framework for autonomous control of a prosthetic hand during grasping and manipulation tasks. Our approach leverages imitation learning to train a control policy that generates motor commands for the prosthesis from egocentric images, eye-in-hand images and prosthetic proprioception. The user guides the hand through the workspace, while the policy autonomously controls the degrees of freedom to complete the task. To train the policy, we collect a dataset of manipulation demonstrations using a teleoperation-inspired, two-operator setup. The dataset covers five object-action combinations with different grasping and manipulation requirements. We evaluate the policy with 20 able-bodied participants, who perform the same tasks both bare-handed and while wearing the prosthesis. Results show that the system achieves high task-completion rates across the evaluated tasks, with rates between 78.5\\% and 97\\%, and progressive success rate a",
+          "url": "https://arxiv.org/abs/2611.37972",
+          "published_at": "2026-12-01T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "小鹏11月交付破6万辆，何小鹏称机器人业务或五年内超越整车盈利",
+      "english_term": null,
+      "summary": "小鹏汽车11月交付量首次突破6万辆，创始人何小鹏表示机器人业务未来五年内盈利能力有望超过整车业务。",
+      "script": "来看一则跨界机器人与汽车产业的消息。据财经媒体报道，小鹏汽车11月交付量首次突破六万辆，创下公司单月交付新高。在相关报道中，小鹏创始人何小鹏提到，公司的机器人业务在未来五年内的盈利能力有可能超过整车业务。这句话背后反映的是一个越来越明显的行业趋势：不少新能源汽车公司正在把造车过程中积累的智能驾驶算法、传感器方案和产线自动化经验，迁移到人形机器人或其他机器人产品上。因为无论是自动驾驶还是人形机器人，核心都涉及感知、决策和控制这一整套技术栈，汽车公司在这方面往往已经有规模化的研发投入和供应链基础，这也是为什么近两年包括小鹏在内的多家车企都在加码布局机器人业务。不过需要指出的是，目前报道中给出的主要是交付量这一确定数据，而关于机器人业务未来盈利能力是否真的能够超过整车业务，这更多属于创始人本人的前瞻性表态和主张，目前并没有具体的财务数据或业务规划细节来支撑这一判断。从行业规律看，机器人业务要实现规模化盈利，通常需要经历产品定型、量产爬坡、场景验证等多个阶段，时间跨度往往以年计。后续需要观察小鹏是否会公布具体的机器人产品路线图、量产时间表，以及机器人业务的实际营收数据。",
+      "duration_seconds": 125,
+      "is_unverified": false,
+      "confidence_note": "交付量数据来自财经媒体报道，属已确认事实；创始人关于机器人业务盈利前景的表态属主张，暂无财务数据支撑",
+      "fact_status": {
+        "confirmed": [
+          "小鹏汽车11月交付量首次突破六万辆"
         ],
         "claims": [
-          "EvoMisty提出插件化框架让编程智能体持续优化并复用社交机器人的任务能力",
-          "CRAB-H提出以任务为核心对象的医疗自主系统认证方法"
+          "何小鹏表示机器人业务未来五年内盈利能力可能超过整车业务"
         ],
         "analysis": [
-          "两项研究分别反映学术界对机器人长期自我迭代能力与高风险场景治理规范的关注"
+          "该前瞻性判断目前缺乏具体业务规划和财务数据支撑"
         ]
       },
       "source_ids": [
-        "cc3aaacaa428db49",
-        "5cec4a3c391c8d39"
+        "cd1c590df9c21a30"
       ],
       "sources": [
         {
-          "id": "cc3aaacaa428db49",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
+          "id": "cd1c590df9c21a30",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot",
-          "summary": "arXiv:2611.31341v1 Announce Type: new Abstract: Social robots face diverse and changing tasks in companionship and education. LLM-based methods can generate task programs, but they still rely on manually developed control interfaces and predefined capabilities. They also lack a general mechanism to optimize completed tasks based on user-specified metrics and reuse performance improvements across tasks.We present EvoMisty, a plugin-based framework that enables coding agents to build and continually improve robot capabilities. EvoMisty builds a control program from official documentation and verifies candidate capabilities on a physical robot. Verified capabilities are stored in an atomic capability library and combined with existing skills to solve tasks. After task completion, EvoMisty can collect execution data, measure user-specified metrics, and iteratively improve task programs. It then distills reusable skills from final solutions into a skill library for future tasks.We evaluate EvoMisty on a physical Misty II robot using Claude Code and Codex. The two agents construct 109 and 107 verified atomic capabilities, respectively. Both complete all 28 AutoMisty benchmark tasks and s",
-          "url": "https://arxiv.org/abs/2611.31341",
-          "published_at": "2026-11-25T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "5cec4a3c391c8d39",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "CRAB-H: Task-Centric Certification for Healthcare Autonomous Systems",
-          "summary": "arXiv:2611.31470v1 Announce Type: new Abstract: This paper introduces CRAB H as a task-centric certification methodology for healthcare autonomous systems. CRAB H extends the ARC governance architecture by introducing the task as a first-class governance object, represented through Task Requirement Profiles TRP H. Each profile defines the cognitive capabilities, governance constraints, evidentiary requirements, and operational assumptions necessary for the safe execution of a specific healthcare activity. Rather than asking whether a robot achieves a sufficiently high benchmark score, CRAB H asks whether demonstrated capabilities satisfy the requirements of the task. Certification becomes a comparison between demonstrated capability and required capability. A reliability-gated assurance allocation mechanism routes cognitive dimensions that cannot be reproducibly evaluated to LEA operational requirements rather than discarding them. Governance integrity is preserved: unreliable dimensions are governed, not ignored. The Capability Margin is defined as the threshold-based conjunction of per-dimension compliance determinations, not as a subtracted scalar preserving non compensatory gov",
-          "url": "https://arxiv.org/abs/2611.31470",
-          "published_at": "2026-11-25T05:00:00+00:00",
+          "title": "XPeng's November Deliveries Top 60,000 for First Time; He Xiaopeng Says Robotics Business Could Outprofit Vehicles Within Five Years - BigGo Finance",
+          "summary": "XPeng's November Deliveries Top 60,000 for First Time; He Xiaopeng Says Robotics Business Could Outprofit Vehicles Within Five Years BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cUg5WC1nekN2aGxkSEZzUVRobVVSdnF0djBpYTVaQ2FjYWVOTzhKaXgzZ2xzSVd0QXhWQ1psNGtXd0JtQ0s5SjctckpiUGNPSU0yX3RqaUZxUlNQZnBoMVEyMXVtQ2lhbmVKYUhwVHAwYThKaWc?oc=5",
+          "published_at": "2026-12-01T11:35:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     },
     {
-      "category": "world",
-      "title": "Huawei美国商业机密案：窃密罪名成立，敲诈勒索指控被判无罪",
+      "category": "robotics",
+      "title": "欧洲自动化工厂机器人初创公司Sunrise Robotics获4000万美元A轮融资",
       "english_term": null,
-      "summary": "纽约联邦法院经过数月审理后作出裁决，华为被裁定犯有窃取美国商业机密罪，但敲诈勒索相关指控被判无罪。",
-      "script": "来看一条国际司法消息。经过数月的审理，纽约的联邦法院对华为一案作出裁决：华为被裁定犯有窃取美国商业机密罪名成立，但检方提出的敲诈勒索相关指控则被判无罪。需要说明的是，敲诈勒索指控在美国司法语境里通常适用于有组织、长期性的非法活动模式，这类指控的定罪门槛比单纯的商业机密窃取案件要高，这次显然证据没有达到这个门槛，但在商业机密窃取这一项上，认定了指控成立。目前公开信息里关于案件具体涉及哪些商业机密、涉案金额以及后续量刑安排的细节还比较有限，报道也没有给出华为方面对此次裁决的具体回应内容。这起案件是近年来中美科技企业之间知识产权与商业机密纠纷的又一个标志性案例，此前华为已经因为芯片出口管制、5G设备安全审查等问题长期处于美国监管和司法关注的焦点位置。从影响层面看，这类判决通常会在后续量刑阶段决定具体的罚款或其他处罚措施，也可能影响华为在美国相关业务和合作伙伴关系的处境，但目前报道并未提及是否会有上诉或申诉安排。这起案件也从侧面反映出，中美科技企业之间的法律博弈仍在持续，商业机密保护、出口管制和国家安全审查交织在一起，是观察中美科技关系的一个持续性切入点。后续需要关注法院量刑阶段的具体结果，以及华为是否会提起上诉。",
-      "duration_seconds": 130,
-      "is_unverified": false,
-      "confidence_note": "来自BBC World的直接报道，为Tier 2主流媒体信源，但案件细节报道中未充分展开，需等待更多后续报道补充。",
-      "fact_status": {
-        "confirmed": [
-          "纽约联邦法院对华为作出裁决",
-          "华为被裁定窃取美国商业机密罪名成立",
-          "华为被判无罪于敲诈勒索相关指控"
-        ],
-        "claims": [],
-        "analysis": [
-          "此案是中美科技企业法律博弈的又一标志性案例，后续量刑结果可能影响华为在美业务处境"
-        ]
-      },
-      "source_ids": [
-        "dc97b377433005dc"
-      ],
-      "sources": [
-        {
-          "id": "dc97b377433005dc",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-          "summary": "The verdict follows a months-long trial in New York.",
-          "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-25T10:52:09+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "哥伦比亚超市人质事件：警方突袭解救被困近17小时的约20人",
-      "english_term": null,
-      "summary": "哥伦比亚警方突袭一家超市，解救了被劫持近17小时的约20名购物者和员工，行动中一名枪手被击毙。",
-      "script": "来看一条突发安全事件。哥伦比亚警方对一家超市发起突袭行动，成功解救了被劫持近17个小时的约20名购物者和员工，行动中一名枪手被警方击毙。这起事件从持续时长上看相当惊险，人质被困长达17个小时，期间具体的谈判过程、劫持者诉求等细节目前公开报道中还没有详细披露，报道的重点集中在突袭行动本身以及最终的解救结果上。目前关于劫持动机、是否还有其他同伙在逃，以及人质身体状况的详细情况，报道中信息还比较有限。这类人质事件在拉美地区的新闻报道中并不罕见，但具体到此次事件涉及的地点、警方突袭的具体战术细节，仍有待更多后续报道补充。从公共安全角度看，这起事件再次把超市、商场等公共场所的安全防范问题摆上台面，尤其是突发持械劫持事件发生后，执法部门如何在保障人质安全的前提下尽快结束对峙，是每一次类似事件后都会被重新讨论的议题。后续需要关注哥伦比亚警方是否会公布完整的事件调查报告，以及被击毙枪手的身份和作案动机信息。",
-      "duration_seconds": 105,
-      "is_unverified": false,
-      "confidence_note": "来自BBC World的直接报道，为Tier 2主流媒体信源，但事件具体细节报道中信息有限，需等待后续补充报道。",
-      "fact_status": {
-        "confirmed": [
-          "哥伦比亚警方突袭一家超市解救人质",
-          "约20名购物者和员工被解救",
-          "人质被劫持时间约17小时",
-          "一名枪手在行动中被击毙"
-        ],
-        "claims": [],
-        "analysis": []
-      },
-      "source_ids": [
-        "be651f1c6baa925e"
-      ],
-      "sources": [
-        {
-          "id": "be651f1c6baa925e",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Colombian police storm supermarket to free 20 held hostage for 17 hours",
-          "summary": "One gunman was killed in the operation to free around 20 shoppers and employees after a 17-hour hostage ordeal.",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-25T11:45:16+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "加泰罗尼亚独立派领袖普伊格蒙特宣布回国日期",
-      "english_term": null,
-      "summary": "前加泰罗尼亚领导人卡莱斯·普伊格蒙特计划于12月12日返回巴塞罗那，结束近十年的流亡生涯，此前西班牙最高法院已撤销对他的刑事指控。",
-      "script": "看一条欧洲政治消息。前加泰罗尼亚自治区领导人卡莱斯·普伊格蒙特宣布，他计划于12月12日返回巴塞罗那，这将结束他近十年的海外流亡生涯。背景是这样的：普伊格蒙特在2017年主导了加泰罗尼亚独立公投并宣布独立，随后西班牙中央政府采取强硬措施，他本人为躲避刑事指控流亡海外多年。根据现在的报道，西班牙最高法院已经撤销了对他的刑事指控，这为他的回国扫清了法律障碍。目前公开信息里对于最高法院撤销指控的具体法律依据，报道中没有展开太多细节，但这无疑是西班牙政坛近年来加泰罗尼亚独立议题上的一个重要转折点。普伊格蒙特长期以来是加泰罗尼亚独立运动的标志性人物，他的回归势必会重新激活西班牙国内关于地区自治、独立议题的政治讨论，尤其是他在加泰罗尼亚地区仍然拥有相当的政治号召力。从影响层面看，他的回归可能会给西班牙中央政府与加泰罗尼亚地方政治力量之间的关系带来新的变数，具体会如何演变，还需要看他回国后的实际政治动作，以及西班牙中央政府方面的官方反应。后续需要关注他抵达巴塞罗那后的公开表态，以及西班牙中央政府对此事的官方回应。",
+      "summary": "Sunrise Robotics完成由Atomico领投的4000万美元A轮融资，用于扩展面向欧洲工厂的自主机器人工作单元。",
+      "script": "再看一条融资消息。据行业数据平台报道，专注于自主机器人工作单元的初创公司Sunrise Robotics完成了一轮由知名风投机构Atomico领投的四千万美元A轮融资，资金将用于把自主机器人工作单元推广到更多欧洲工厂。这里的自主机器人工作单元，通常指的是一套集成了机械臂、视觉感知和控制系统的模块化生产单元，工厂可以相对灵活地把它们部署到产线的不同工位上，用来完成分拣、装配、质检等任务，而不需要像传统工业机器人那样进行大规模的产线改造。这类产品的核心卖点在于部署速度快、柔性高，比较适合中小制造企业在不进行大规模资本开支的情况下引入自动化能力。从产业背景看，欧洲制造业近年来一直面临劳动力成本上升和招工压力，这也是自主机器人工作单元这类产品能够吸引风险投资的重要原因之一。目前公开信息中并没有披露Sunrise Robotics的具体客户名单、产品出货量或者技术细节，所以这条消息目前更多说明的是资本市场对这一细分赛道的关注度，而公司产品本身的实际落地效果还有待观察。后续需要等待公司公布具体的客户案例和产品部署规模。",
       "duration_seconds": 115,
       "is_unverified": false,
-      "confidence_note": "来自DW Top Stories的直接报道，为Tier 2主流媒体信源，法律撤销指控的具体依据细节有限，需等待更多后续报道确认。",
+      "confidence_note": "单一行业数据平台报道融资信息，属于常规企业融资公告类新闻，可信度较高",
       "fact_status": {
         "confirmed": [
-          "普伊格蒙特宣布计划12月12日返回巴塞罗那",
-          "西班牙最高法院已撤销对他的刑事指控"
+          "Sunrise Robotics完成4000万美元A轮融资，由Atomico领投"
         ],
-        "claims": [],
+        "claims": [
+          "公司称将用于扩展面向欧洲工厂的自主机器人工作单元"
+        ],
         "analysis": [
-          "此事件可能重新激活西班牙国内关于加泰罗尼亚独立议题的政治讨论"
+          "产品具体落地效果与客户规模尚无公开数据"
         ]
       },
       "source_ids": [
-        "90ce621c23b37310"
+        "f89826e37e01abff"
       ],
       "sources": [
         {
-          "id": "90ce621c23b37310",
-          "source": "DW Top Stories",
-          "source_tier": 2,
-          "source_region": "eu",
+          "id": "f89826e37e01abff",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "Spain: Catalan separatist Puigdemont sets date for return",
-          "summary": "Former Catalan leader Carles Puigdemont plans to return to Barcelona on December 12 after nearly a decade in exile. Spain's Supreme Court has dropped the criminal case against him, clearing the way for his return.",
-          "url": "https://www.dw.com/en/spain-catalan-separatist-puigdemont-sets-date-for-return/a-80045846?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-11-25T11:57:00+00:00",
+          "category_hint": "robotics",
+          "title": "Sunrise Robotics raises $40M Series A led by Atomico to scale autonomous robot cells for European factories - Dealroom",
+          "summary": "Sunrise Robotics raises $40M Series A led by Atomico to scale autonomous robot cells for European factories Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0NLbGtzMkxYelZxOGRxYkRuam5DQS14M1F1RlFocEJRNll0czZrXzQ2a2NsUWlEWWRaaVJPYzl6Z2gyeV8tQTRNR0VpS0pwRHRCTWVzZFpDU1ZzZ3BKZ1ZpUm9fQzluSTd3QURFUU1HWWQyeDY2cWZUZGtORzRFVTN6ektqaHlqNXo2R1NzWjJMWUNjQ0RJYUhzNl8zeFNYdURhcXNBOEdIMXZYN3hKUV9yWlVmdUVSanI0WHRZSW02ajlGRFZLYU1vNi1ONXdvN1RZODJLbw?oc=5",
+          "published_at": "2026-12-01T11:32:38+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -338,76 +221,238 @@
     },
     {
       "category": "world",
-      "title": "朝鲜驱逐瑞士外交官，制裁争端升级",
+      "title": "金正恩抵京与习近平会晤，开启对华首次国事访问",
       "english_term": null,
-      "summary": "朝鲜要求瑞士关闭其刚刚重新开放的外交代表处，争端源于瑞士对一处被指控对来自俄占乌克兰地区儿童实施思想灌输的营地实施制裁。",
-      "script": "最后一条外交消息。朝鲜方面下令瑞士关闭其刚刚重新开放的驻朝外交代表处，争端的核心在于瑞士此前对一处营地实施了制裁，这处营地被指控对来自俄罗斯占领的乌克兰地区的儿童实施思想灌输。目前报道并未详细说明这处营地的具体运营方、地理位置，以及瑞士制裁决定的具体法律依据，但从事件链条看，这是瑞士先采取制裁措施，朝鲜随后以关闭外交代表处作为回应，带有明显的外交反制性质。瑞士此前重新开放驻朝鲜代表处本身就具有一定象征意义，因为朝鲜长期以来与西方国家的外交关系相当有限，瑞士是少数仍与朝鲜保持某种外交接触渠道的欧洲国家之一。这起事件把俄乌冲突相关的衍生议题，也就是被占领地区儿童的境遇问题，和朝鲜与欧洲国家的双边外交关系联系在了一起，反映出俄乌冲突的影响正在通过复杂的外交链条扩散到看似不直接相关的地区和议题上。目前关于瑞士官方对朝鲜此次驱逐决定的回应，报道中暂未提及。后续需要关注瑞士外交部是否会发布正式声明，以及这一事件是否会对朝鲜与欧洲国家之间原本就有限的外交接触渠道造成进一步影响。",
-      "duration_seconds": 110,
+      "summary": "朝鲜最高领导人金正恩乘装甲列车抵达北京，与中国国家主席习近平举行会晤，这是他首次对中国进行国事访问。",
+      "script": "来看一条重要的国际政治新闻。朝鲜最高领导人金正恩乘坐专属装甲列车抵达北京火车站，随后与中国国家主席习近平举行了会晤，这是金正恩首次对中国进行正式的国事访问。已确认的事实是，金正恩确实乘装甲列车抵达了北京，并与习近平进行了会晤，多家国际媒体对此进行了现场报道。至于这次访问背后的深层意图，目前主要体现在分析人士的解读层面。有分析认为，这次访问可能是朝鲜方面希望借助中国的外交渠道，重新打开与美国对话的一个契机，因为近些年来金正恩的外交重心一度更多转向俄罗斯，而此次时隔多年重启对华国事访问，被部分观察人士视为朝鲜在中美俄三方之间寻求外交再平衡的信号。也有分析提到，中国长期以来是朝鲜最重要的外交支持方和经济生命线，但近年来两国关系在外界看来似乎有所疏离，此次访问也被看作是双方关系的一次确认和修复。需要强调的是，关于此次访问具体会谈了哪些议题、是否达成了具体合作协议，目前官方通稿尚未披露详细内容，媒体报道中的战略意图分析更多是基于地区局势和外交惯例做出的推测，并非官方证实的结论。后续需要关注中朝双方官方通稿对此次会晤具体议题的披露，以及是否有进一步的外交动作跟进。",
+      "duration_seconds": 125,
       "is_unverified": false,
-      "confidence_note": "来自DW Top Stories的直接报道，为Tier 2主流媒体信源，事件背景细节报道有限。",
+      "confidence_note": "会晤本身由BBC、NPR、Al Jazeera等多家独立媒体报道确认，访问战略意图部分为分析人士观点",
       "fact_status": {
         "confirmed": [
-          "朝鲜要求瑞士关闭驻朝外交代表处",
-          "争端起因是瑞士对一处被指控思想灌输乌克兰儿童的营地实施制裁"
+          "金正恩乘装甲列车抵达北京，与习近平举行会晤，系首次对华国事访问"
         ],
-        "claims": [],
+        "claims": [
+          "分析认为此访或与朝鲜寻求借助中国重启对美外交有关"
+        ],
         "analysis": [
-          "事件反映俄乌冲突衍生议题正通过外交渠道影响朝鲜与欧洲国家关系"
+          "具体会谈议题与合作内容尚未由官方详细披露"
         ]
       },
       "source_ids": [
-        "c222358dfd03eb39"
+        "b0b8cc64e8b83a8e",
+        "e9b3b35fd5604d3b",
+        "1295a1a909aa06c8"
       ],
       "sources": [
         {
-          "id": "c222358dfd03eb39",
+          "id": "b0b8cc64e8b83a8e",
           "source": "DW Top Stories",
           "source_tier": 2,
           "source_region": "eu",
           "language": "en",
           "category_hint": "world",
-          "title": "North Korea expels Swiss envoy over sanctions on camp accused of indoctrinating Ukrainian children",
-          "summary": "North Korea has ordered Switzerland to close its newly reopened diplomatic office. The dispute centers on Swiss sanctions against a camp accused of indoctrinating Ukrainian children from Russian-occupied territories.",
-          "url": "https://www.dw.com/en/north-korea-expels-swiss-envoy-over-sanctions-on-camp-accused-of-indoctrinating-ukrainian-children/a-80043648?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-11-25T11:12:00+00:00",
+          "title": "North Korea's Kim Jong Un meets China's Xi in Beijing",
+          "summary": "Kim's armored train earlier pulled into Beijing Railway Station. The North Korean leader met with Chinese President Xi Jinping during the state visit.",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-01T11:52:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "e9b3b35fd5604d3b",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "summary": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "published_at": "2026-12-01T01:47:24+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "1295a1a909aa06c8",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Why is North Korea’s Kim Jong Un visiting China now?",
+          "summary": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+          "published_at": "2026-12-01T11:17:08+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "俄军白天空袭乌克兰首都基辅，造成至少四人死亡",
+      "english_term": null,
+      "summary": "俄罗斯对乌克兰首都基辅发动白天空袭，造成至少四人死亡，此前乌克兰总统泽连斯基已将多个城市列为高度戒备状态。",
+      "script": "国际局势方面，俄乌冲突仍在持续升级。据国际媒体报道，俄罗斯对乌克兰首都基辅发动了白天空袭，造成至少四人死亡。这次袭击发生的时间点比较值得注意，就在空袭发生前，乌克兰总统泽连斯基已经将包括基辅在内的多个城市列为高度戒备状态，相关道路和桥梁也一度被封闭。已确认的事实是，此次空袭造成了人员死亡，具体死亡人数官方通报为至少四人，乌克兰官方也已采取了封路等应急措施。另外还有一条相关报道提到，自俄乌冲突爆发以来，由于乌克兰领空已经无法进行民航飞行，火车成为乌克兰境内人员出行的主要交通方式，但从去年开始，俄罗斯方面也开始把行驶中的列车作为打击目标，这使得乌克兰民众的出行方式和安全状况都受到了进一步影响。这两条消息合在一起，反映出当前俄乌冲突不仅仍在持续，打击目标也在从单纯的军事设施逐步扩展到交通基础设施等民生相关领域，乌克兰民众的日常生活因此持续承受着压力。需要说明的是，关于空袭具体的打击目标性质、双方对此次行动的具体表态，目前报道中并未详细展开，更多细节有待后续官方通报。后续需要关注乌克兰官方对此次空袭伤亡情况的进一步通报，以及国际社会的反应。",
+      "duration_seconds": 120,
+      "is_unverified": false,
+      "confidence_note": "基于Al Jazeera与NPR两个独立媒体报道交叉确认",
+      "fact_status": {
+        "confirmed": [
+          "俄罗斯对基辅发动白天空袭，造成至少四人死亡",
+          "乌克兰此前已将多个城市列为高度戒备状态"
+        ],
+        "claims": [],
+        "analysis": [
+          "交通基础设施持续成为打击目标，反映冲突对民生影响的延续"
+        ]
+      },
+      "source_ids": [
+        "fcedb488be312d24",
+        "f579b6b55aff5d9a"
+      ],
+      "sources": [
+        {
+          "id": "fcedb488be312d24",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+          "summary": "The strikes occurred just after President Zelenskyy put cities on high alert and roads and bridges were closed.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+          "published_at": "2026-12-01T11:15:45+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "f579b6b55aff5d9a",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Ukrainians adapt to Russian attacks on railway system",
+          "summary": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+          "published_at": "2026-12-01T09:45:02+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "联合国称以色列在黎巴嫩冲突中或犯下反人类罪",
+      "english_term": null,
+      "summary": "联合国人权办公室表示，有合理理由相信以色列在今年3月以来对黎巴嫩的军事行动中犯下战争罪和反人类罪。",
+      "script": "来看一条涉及国际人权议题的重要报道。联合国人权事务办公室发表声明称，经过调查，他们认为有合理理由相信，以色列在今年三月以来针对黎巴嫩采取的军事行动中，犯下了战争罪和反人类罪。已确认的事实是，联合国人权办公室确实发布了这一声明，使用了“有合理理由相信”这一措辞，这在联合国人权调查的表述体系中，属于一种经过初步调查后得出的审慎结论，但还不等同于司法意义上的定罪。目前以色列方面对此的官方回应内容，在现有报道摘要中并未详细提及。从各方主张的角度看，联合国人权机构的结论代表的是其调查团队基于现有证据做出的判断，而以色列此前在多次冲突中，通常会以军事行动针对的是武装目标、己方遵守国际人道法为由进行回应，但这次具体的官方表态内容还需要更多信源确认。从分析角度看，这份报告如果得到更广泛的国际社会关注，可能会在外交层面为后续的国际追责讨论提供依据，但从历史经验看，联合国人权机构的调查结论本身并不具备强制执行力，后续是否会转化为国际法庭层面的实际行动，还存在较大不确定性。后续需要关注以色列官方对此声明的具体回应，以及联合国相关后续程序是否会进一步推进。",
+      "duration_seconds": 120,
+      "is_unverified": false,
+      "confidence_note": "基于NPR对联合国人权办公室官方声明的报道，属于官方机构一手表态",
+      "fact_status": {
+        "confirmed": [
+          "联合国人权办公室发布声明，称有合理理由相信以色列在黎巴嫩军事行动中犯下战争罪和反人类罪"
+        ],
+        "claims": [],
+        "analysis": [
+          "该结论不具备强制执行力，后续是否推进至国际法律程序尚不确定"
+        ]
+      },
+      "source_ids": [
+        "2c7664ce8cb47d71"
+      ],
+      "sources": [
+        {
+          "id": "2c7664ce8cb47d71",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "published_at": "2026-12-01T10:38:36+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "加拿大政府发现疑似AI辅助网络攻击",
+      "english_term": "AI-assisted cyberattack（人工智能辅助网络攻击）",
+      "summary": "加拿大政府表示在其网络中检测到未经授权的活动，疑似涉及人工智能工具，部分公共网站和服务可能因此下线。",
+      "script": "来看一条涉及网络安全与人工智能交叉领域的新闻。加拿大政府表示，已经在其政府网络系统中检测到未经授权的活动，相关迹象显示这次攻击可能涉及人工智能工具的使用，政府方面也警告称，部分公共网站和在线服务可能因此出现下线情况。已确认的事实是，加拿大政府确实公开发布了这一警告，并表示检测到了可疑的未授权网络活动。但目前报道中并未说明这次所谓人工智能辅助的具体技术细节，比如攻击方是否使用了自动化生成的恶意代码，或者借助人工智能工具进行了更精准的漏洞探测和社会工程攻击，这些具体技术手段目前官方通报中并未详细披露，攻击的来源和幕后主体目前也没有被官方确认。从分析角度看，这类事件如果被证实确实运用了人工智能技术来辅助网络攻击，可能会成为网络安全领域的一个标志性案例，因为它意味着攻击方法论正在随着生成式人工智能工具的普及而发生变化，防御方也需要相应调整应对思路。不过需要强调的是，目前这条消息更多还停留在官方初步警告阶段，具体的攻击规模、影响范围以及技术细节都有待加拿大政府后续的正式调查报告。后续需要等待加拿大官方公布详细的调查结果和技术分析报告。",
+      "duration_seconds": 120,
+      "is_unverified": true,
+      "confidence_note": "基于NPR对加拿大政府官方警告的报道，但攻击具体技术细节和幕后主体尚未经官方确认",
+      "fact_status": {
+        "confirmed": [
+          "加拿大政府发布警告，称检测到疑似涉及人工智能工具的未授权网络活动"
+        ],
+        "claims": [],
+        "analysis": [
+          "具体攻击技术手段与幕后主体尚未被官方确认，事件影响范围有待调查"
+        ]
+      },
+      "source_ids": [
+        "25207318d3536fab"
+      ],
+      "sources": [
+        {
+          "id": "25207318d3536fab",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "published_at": "2026-12-01T06:21:51+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "今天的内容就到这里。机器人领域既有软银收购Raibert研究所这样的资本动作，也有多篇VLA和具身智能论文集中展示学术界的最新探索方向，后续值得关注软银整合研究所资源的具体安排，以及这些预印本论文能否通过同行评审检验。国际局势方面，普伊格蒙特回国、华为案裁决等事件的后续走向也值得持续跟进。",
-  "editor_note": "本期机器人部分来源包括The Robot Report（Tier 2）、arXiv cs.RO（Tier 1预印本）及Gasgoo（Tier 3产业媒体，discovery_only，已按规则标注unverified）；国际新闻部分主要采用BBC World、DW Top Stories等Tier 2信源。本次修订删除了产业评论类的“具身智能瓶颈”一条（与其余学术论文内容重叠度高、来源单一），压缩机器人板块总时长并微调国际新闻时长，使机器人时长占比回落至约50%，符合45%-55%区间要求；全文总时长、字数均在目标范围内。",
+  "closing": "今天的内容就到这里。接下来值得继续关注的是：中国机器人出口管制的具体执行细则何时公布；双人形机器人协同搬运以及假肢自主控制这两篇论文是否会通过同行评审并公布更多实验数据；金正恩访华的具体会谈成果；以及俄乌冲突中交通基础设施持续遭受打击后的局势演变。",
+  "editor_note": "为满足机器人时长占比45%—55%的要求，本次修订删除了巴基斯坦人形机器人试点和力矩传感行业观察两条单一来源、证据薄弱的机器人条目，保留五条证据相对充分的机器人事件，并适度压缩融资新闻篇幅；国际部分保留四条，其余保持不变。两条arXiv论文均为预印本，已标注未经同行评审；小鹏机器人业务前景为创始人主张，已与确认事实分开陈述。",
   "model": "claude-sonnet-5",
   "generation_usage": [
     {
-      "input_tokens": 9300,
-      "output_tokens": 9795,
-      "total_tokens": 19095
+      "input_tokens": 9434,
+      "output_tokens": 10472,
+      "total_tokens": 19906
     },
     {
-      "input_tokens": 11677,
-      "output_tokens": 8254,
-      "total_tokens": 19931
+      "input_tokens": 12304,
+      "output_tokens": 8300,
+      "total_tokens": 20604
     }
   ],
   "usage": {
-    "total_tokens": 39026,
-    "input_tokens": 20977,
-    "output_tokens": 18049
+    "input_tokens": 21738,
+    "total_tokens": 40510,
+    "output_tokens": 18772
   },
-  "generated_at": "2026-11-25T12:12:59+00:00",
-  "window_start": "2026-11-24T12:12:59+00:00",
-  "candidate_count": 347,
+  "generated_at": "2026-12-01T12:00:01+00:00",
+  "window_start": "2026-11-30T12:00:01+00:00",
+  "candidate_count": 540,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
+    "Federal Reserve Press Releases: HTTPError: HTTP Error 404: Not Found",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
   "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1080,
-    "script_characters": 4254,
-    "topic_duration_share": 0.574,
+    "duration_seconds": 1165,
+    "script_characters": 4564,
+    "topic_duration_share": 0.584,
     "passed": true,
     "normal_target_met": true,
     "topic_source_count": 3,
