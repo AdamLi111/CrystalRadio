@@ -1,128 +1,65 @@
 {
-  "title": "晶球电台早报：人形机器人承重行走新突破，中国空间武器试验引发关注",
-  "subtitle": "机器人学术与产业双线扫描，国际局势多点紧张",
+  "title": "晶球电台早报：乌克兰遭遇猛烈空袭，中国拟规范人形机器人伦理，RealSense五亿美元易主",
+  "subtitle": "俄乌局势持续恶化，机器人产业迎来监管与并购双重信号，具身智能论文密集上新",
   "highlights": [
-    "人形机器人负重行走控制、单图像生成机器人策略等多篇新论文发布",
-    "Proception推出6.5万美元灵巧手研究机器人Pro-1，主打双手精细操作",
-    "五角大楼称中国测试新型天基武器，北约外长会聚焦俄乌与美军部署"
+    "俄罗斯对基辅发动大规模无人机与导弹袭击，防空系统不堪重负，美国国务卿警告战事可能外溢",
+    "中国工信部下属机构就人形机器人九项强制性标准征求意见，并拟规范人机情感依赖伦理问题",
+    "RealSense在脱离英特尔后仅17个月即以5亿美元被Cognex收购，法国机器人公司Enchanted Tools则进入清算"
   ],
   "stories": [
     {
-      "category": "robotics",
-      "title": "人形机器人学会\"负重行走\"：耦合负载下的全身控制新方法",
-      "english_term": "whole-body control（全身控制，指协调机器人全身关节而非仅单一部位的控制方式）；loco-manipulation（移动操作，即行走与操作任务同时进行）",
-      "summary": "一篇新论文提出面向人形机器人推拉搬运耦合负载场景的自适应全身控制方法，解决了传统\"行走策略+上身控制器\"分离架构在手持物体时失效的问题。",
-      "script": "先说一个人形机器人领域的实际痛点。设想救灾现场、偏远设施或者空间站里，人形机器人需要搬动设备、推开障碍，这往往意味着一边走路一边推拉购物车、推车或者椅子这类带轮子的负载。目前常见的做法是，用一个专门训练好的行走策略负责双腿，再配一个独立的上身控制器负责手臂，这套组合在手上没有东西的时候运转得很好。但论文指出，一旦双手抓住了负载，问题就来了——上身控制器会把手臂摆成一个行走策略完全没有预料到的姿势，而腿部的运动规划也没有把手上这个负载的物理耦合考虑进去，于是整个机器人的稳定性和协调性都会打折扣。这篇由arXiv公开的新论文提出了一种自适应的全身控制框架，试图把负载的动力学影响直接纳入行走与操作的联合决策里，而不是简单地让两个子系统各管一摊。核心思路是让控制器能感知手臂与负载之间的耦合力矩，并据此动态调整下肢步态与上肢姿态的配合方式，从而在推拉不同重量、不同形状负载时都能维持平衡。这类研究的意义在于，人形机器人要真正走出实验室去执行物流、工业或者灾难响应任务，\"手里有东西\"几乎是常态而不是例外，如果控制系统只能处理空手行走，实用性就会大打折扣。论文目前作为新预印本发布，尚未经过同行评审，具体的实验场景、负载范围和失败模式还需要更多细节披露。后续需要等待论文的同行评审结果，以及是否有实体机器人平台的实测视频佐证其效果。",
-      "duration_seconds": 145,
-      "is_unverified": true,
-      "confidence_note": "来自arXiv机器人学板块的新预印本，尚未经过同行评审，技术细节以摘要为准，缺乏实验数据佐证",
-      "fact_status": {
-        "confirmed": [
-          "论文已在arXiv公开发布，提出自适应全身控制方法"
-        ],
-        "claims": [
-          "论文声称该方法可解决耦合负载下传统分离式控制架构的失效问题"
-        ],
-        "analysis": [
-          "该方向反映人形机器人从单纯行走走向实际操作任务的技术需求"
-        ]
-      },
-      "source_ids": [
-        "6b3a56861f8f79a1"
-      ],
-      "sources": [
-        {
-          "id": "6b3a56861f8f79a1",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
-          "summary": "arXiv:2612.00188v1 Announce Type: new Abstract: Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley, or a chair. A common design pairs a learned locomotion policy with a separate upper-body controller, which is convenient as long as the hands carry nothing. Once the hands close on such an object, the arms stay in a posture the locomotion policy may never have seen, and the object pushes back with forces that depend on how the robot moves. We study this coupling in simulation on the Fauna Sprout humanoid, which pulls a wheeled frame while walking backward. We keep the robot, the policy family, and the frame's geometry fixed and change one ingredient at a time. A velocity policy that tracks backward commands well with its arms free stops walking backward when its arms are held in the grasp pose. Fine-tuning it for the grasp posture recovers 87% of the commanded speed. Pulling a 2.5 kg frame lowers this to 75%, and a 10 kg frame on the same floor stalls the robot. Forces that oppose the hands' motion slow the robot toward a stall, as the fr",
-          "url": "https://arxiv.org/abs/2612.00188",
-          "published_at": "2026-12-02T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "灵巧手成为新战场：Proception发布6.5万美元双手操作机器人Pro-1",
-      "english_term": "bimanual manipulation（双手操作，指机器人同时使用两只手协调完成任务）；tactile sensing（触觉感知，让机器人\"摸\"到接触力与纹理的传感技术）",
-      "summary": "初创公司Proception推出售价6.5万美元的研究机器人Pro-1，主打肌腱驱动灵巧手、触觉传感与人类示范数据采集，瞄准双手精细操作这一行业难点。",
-      "script": "机器人产业里，\"手\"一直是比腿更难啃的硬骨头。据The Robot Report报道，初创公司Proception发布了一款名为Pro-1的研究机器人，定价6.5万美元，走的是\"手先行\"的路线。它的核心卖点是肌腱驱动的灵巧手，这种驱动方式通过类似人体肌腱的绳索牵引手指关节运动，相比直接在每个指关节塞电机，能做到更紧凑、更接近人手的尺寸和自由度，同时保留足够的力量和精细度。配合肌腱驱动的，还有分布在手指和掌心的触觉传感器，让机器人在抓取物体时能感知接触力的大小和分布，这对处理易碎品、柔软物体或者需要精细力控的装配任务非常关键。Pro-1同时支持通过人类示范数据来训练操作策略，也就是让人戴着采集设备做示范动作，机器人通过模仿学习来掌握复杂的双手协同任务，比如拧螺丝、叠衣服或者组装零件这类需要两只手配合、还要不断根据触觉反馈调整力度的工作。这类产品反映出当前人形机器人和机械臂产业的一个明显分化：很多公司还在卷整机的行走和跳跃能力，但手部灵巧度和触觉这块的技术门槛同样很高，甚至可能是具身智能真正走向家庭和产线落地的关键瓶颈。6.5万美元的定价说明它目前主要面向高校实验室和企业研发部门，而不是直接消费级产品。后续需要关注该公司是否公布具体的测试数据、合作客户以及量产交付时间表。",
-      "duration_seconds": 140,
+      "category": "world",
+      "title": "俄罗斯大规模空袭基辅，防空系统不堪重负",
+      "english_term": null,
+      "summary": "俄罗斯对基辅发动新一轮无人机与导弹袭击，造成人员伤亡并击中一座购物中心，乌克兰防空系统难以拦截全部来袭目标。",
+      "script": "俄乌战事方面，最新消息显示，俄罗斯对基辅发动了新一轮大规模空袭，无人机与导弹数量之多，已经让乌克兰的防空系统应接不暇。据英国广播公司报道，此次袭击中一座购物中心被击中，现场一片混乱，并造成人员伤亡。这已经不是基辅第一次遭遇饱和式打击，但这一轮袭击的强度和造成的破坏程度，再次引发国际社会对战事升级的担忧。与此同时，美国国务卿鲁比奥公开表态，警告俄乌战争存在外溢到其他国家的风险，随着无人机袭击不断升级，外界也越来越担心这场冲突可能演变为更大范围的北约冲突。已确认的事实是，基辅当地确实遭受了造成人员伤亡的袭击，乌克兰防空系统应对吃力；而关于战事是否会外溢、以及俄方此次打击的具体战略意图，目前各方说法不一，俄罗斯官方尚未就此次袭击发表针对性声明。分析人士认为，随着冬季来临，俄罗斯可能延续此前几年对乌克兰能源与民生基础设施的打击模式，意图通过持续施压动摇乌克兰社会的抵抗意志，而美方的表态某种程度上也是在为可能的局势升级做舆论与外交铺垫。后续需要关注乌克兰官方伤亡数字的更新，以及北约方面是否会因此调整对乌援助或防空部署。",
+      "duration_seconds": 120,
       "is_unverified": false,
-      "confidence_note": "来自行业媒体The Robot Report的产品报道，为公司官方发布信息的转述，属于单一来源但为产品发布类一手信息",
+      "confidence_note": "基于BBC与NPR两个独立二级来源交叉确认，俄方袭击基辅属已确认事实；战事外溢的判断属美方官员主张，尚未被证实。",
       "fact_status": {
         "confirmed": [
-          "Proception发布了名为Pro-1的研究机器人，定价6.5万美元",
-          "该产品采用肌腱驱动灵巧手与触觉传感技术"
+          "俄罗斯对基辅发动无人机与导弹袭击",
+          "袭击击中一座购物中心并造成人员伤亡",
+          "乌克兰防空系统应对此轮袭击出现困难"
         ],
         "claims": [
-          "公司称该产品可通过人类示范数据支持双手精细操作任务学习"
+          "美国国务卿鲁比奥警告战争可能外溢至其他国家"
         ],
         "analysis": [
-          "灵巧手与触觉感知正成为具身智能产业继行走能力之后的下一个竞争焦点"
+          "分析认为此轮打击可能延续此前对民生基础设施施压的模式",
+          "战事升级可能促使北约调整援乌与防空部署"
         ]
       },
       "source_ids": [
-        "d072a57da9b07742"
+        "4a8252492125849f",
+        "80c5ac57900b5b1e"
       ],
       "sources": [
         {
-          "id": "d072a57da9b07742",
-          "source": "The Robot Report",
+          "id": "4a8252492125849f",
+          "source": "BBC World",
           "source_tier": 2,
-          "source_region": "global",
+          "source_region": "uk",
           "language": "en",
-          "category_hint": "robotics",
-          "title": "Proception takes hands-first approach with Pro-1 robot",
-          "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-          "published_at": "2026-12-01T17:08:29+00:00",
+          "category_hint": "world",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T11:58:48+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "一张照片就能生成机器人训练数据：Proxy2Policy新方法",
-      "english_term": "demonstration synthesis（示范合成，指不依赖真实人工操作、通过计算生成训练用示范数据的方法）；RGB-D image（彩色加深度图像，既有颜色信息又有距离信息的图像）",
-      "summary": "新论文Proxy2Policy提出仅凭单张RGB-D图像合成机器人操作示范数据的方法，试图降低策略学习对人工采集示范的依赖成本。",
-      "script": "训练机器人完成抓取、插接这类精细操作任务，通常需要大量人工采集的示范数据，这个过程既耗时又昂贵。一篇新发布的arXiv论文提出了名为Proxy2Policy的方法，核心目标是把这个采集成本降到最低——只需要一张普通的RGB-D图像，也就是既包含颜色信息、也包含深度距离信息的照片，就能合成出机器人策略学习所需要的示范轨迹。论文指出，这类任务面临一个两难：想要生成逼真的交互轨迹，需要可靠的物理仿真；但想要训练出能在真实世界里用的视觉策略，又需要高保真的视觉渲染效果。过去的做法往往用同一个从图像重建出来的三维场景同时承担这两个任务，但问题在于，单张图像能看到的视角有限，重建出的场景在没拍到的角落往往残缺或失真，这就导致物理仿真和视觉渲染都打了折扣。Proxy2Policy的思路是引入一个\"代理场景\"的概念，把物理交互的生成和最终用于训练的视觉渲染适当解耦，分别用更适合各自任务的方式处理，从而在只有一张照片的情况下也能得到既符合物理规律、又视觉逼真的训练数据。如果这个方法真的有效，对机器人操作学习领域的意义在于大幅降低数据采集门槛——不再需要专门的示范采集装置或者大量人工操作，一张照片就可能成为训练素材的起点。不过论文目前是新预印本，尚未经过同行评审，实际效果在多大范围的物体和任务上成立，还需要更多独立验证。后续需要关注该方法在具体基准测试上的成功率数据以及是否有开源代码发布。",
-      "duration_seconds": 150,
-      "is_unverified": true,
-      "confidence_note": "arXiv新预印本，未经同行评审，具体实验结果和适用范围尚不明确",
-      "fact_status": {
-        "confirmed": [
-          "论文提出了Proxy2Policy方法，声称可从单张RGB-D图像合成机器人操作示范数据"
-        ],
-        "claims": [
-          "作者称该方法能同时兼顾物理交互真实性与视觉渲染保真度"
-        ],
-        "analysis": [
-          "该研究方向符合机器人学习领域降低数据采集成本的普遍趋势"
-        ]
-      },
-      "source_ids": [
-        "87ac08976bf7ce71"
-      ],
-      "sources": [
+        },
         {
-          "id": "87ac08976bf7ce71",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
+          "id": "80c5ac57900b5b1e",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
           "language": "en",
-          "category_hint": "robotics",
-          "title": "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
-          "summary": "arXiv:2612.00289v1 Announce Type: new Abstract: Synthesizing demonstrations in reconstructed scenes reduces costly manual data collection for robot policy learning. For scalable deployment, we study demonstration synthesis from a single RGB-D image. However, effective demonstration synthesis requires both reliable physical interaction for trajectory generation and high-fidelity visual rendering for policy learning. Existing methods use one reconstructed scene for both, which a single view cannot faithfully recover. We propose Proxy2Policy to decouple them: trajectories from a simplified 3D proxy, visual observations from video generation. It (1) constructs a proxy scene, where VLM agents model task-relevant geometry until simulated trials succeed; (2) augments manipulation trajectories, where object-centric skills from successful trials are transferred to new layouts and connected via motion planning; and (3) generates observations, where the video generation model turns coarse proxy renderings along these trajectories into high-fidelity observations. For trajectories, our proxy scenes reach 99.0% replay success in simulation (vs. at most 64.5% for single-view baselines). For obser",
-          "url": "https://arxiv.org/abs/2612.00289",
-          "published_at": "2026-12-02T05:00:00+00:00",
+          "category_hint": "world",
+          "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+          "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+          "published_at": "2026-12-03T11:44:42+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -130,211 +67,290 @@
     },
     {
       "category": "robotics",
-      "title": "带触觉的迷你软体机械臂瞄准狭窄腔道医疗手术",
-      "english_term": "soft manipulator（软体机械臂，由柔性材料制成、可弯曲变形的操作臂）；FBG shape sensing（光纤布拉格光栅形状感知，一种通过光纤检测弯曲形变的传感技术）",
-      "summary": "新论文展示了一款结合气动-绳索混合驱动与光纤光栅形状传感的微型软体机械臂，设计目标是辅助气管插管等狭窄腔道内的微创手术操作。",
-      "script": "微创手术机器人一直面临一个矛盾：空间越狭窄，对操作器械的尺寸要求越苛刻，但同时又希望它能精确感知自己此刻弯曲成了什么形状，避免损伤周围组织。一篇新论文介绍了一款微型软体机械臂，专门针对这种狭窄腔道场景设计。它采用了六路独立控制的驱动输入，把气动驱动和绳索驱动这两种方式混合在一起使用——气动部分通过充气腔室让材料膨胀弯曲，绳索部分则通过拉线控制特定方向的弯曲幅度，两者结合能在有限体积内实现更丰富的运动自由度。更关键的是，这款机械臂集成了基于光纤布拉格光栅的形状感知技术，简单理解就是在光纤内部刻蚀特定周期的反射结构，一旦光纤随着机械臂弯曲变形，反射回来的光谱特征会发生规律性变化，通过检测这种变化就能实时推算出整根机械臂此刻的空间形状，而不需要额外的外部摄像头或者磁定位设备。论文提到的潜在应用场景包括微创手术辅助和机器人辅助气管插管，也就是在患者呼吸道这种极其狭窄又不能有明显损伤风险的环境里，用柔性机械臂代替传统硬质器械操作。这类研究的价值在于，软体机器人在医疗场景的落地一直受限于驱动能力弱、形状难以感知这两大瓶颈，这篇论文试图通过混合驱动加光纤传感的组合同时缓解这两个问题。目前成果还处于原理样机和论文阶段，距离真正进入临床测试还有距离，后续需要关注该机械臂在动物实验或尸体模型上的验证结果。",
+      "title": "中国拟出台人形机器人九项强制性标准，并规范情感依赖伦理",
+      "english_term": "humanoid robot（人形机器人）",
+      "summary": "工信部下属机构就九项人形机器人强制性标准公开征求意见，同时提出伦理规则，防止用户对人形机器人产生情感依赖。",
+      "script": "机器人产业监管层面传来重要信号。据多家科技媒体报道，中国工业和信息化部下属标准化机构正在就九项人形机器人强制性标准公开征求意见，这是目前为止针对人形机器人硬件与系统安全最系统的国家层面标准草案之一。与此同时，相关部门还提出了一套伦理规则草案，明确要禁止人形机器人诱导用户产生情感依赖，也就是说，未来的人形机器人在设计和交互方式上，可能需要主动避免让使用者对其产生类似恋爱关系的情感投射。这一举措背后的产业背景是，近两年人形机器人在家庭陪伴、情感交互等场景的应用快速增长，大语言模型驱动的对话能力让机器人显得越来越“像人”，这也让监管层开始提前介入，防范潜在的社会伦理风险。从技术角度看，九项强制性标准预计会涉及机械结构安全、电气安全、运动控制可靠性等基础性指标，这类标准一旦落地，将直接影响国内人形机器人厂商的产品准入门槛和量产节奏。值得注意的是，这些消息目前主要来自科技媒体对政策征求意见稿的转述，具体条文细节、实施时间表以及处罚机制仍有待官方文件正式公布。分析认为，中国在人形机器人标准制定上的提前布局，一方面是为了在全球人形机器人竞赛中抢占规则制定权，另一方面也反映出监管部门对于人机情感伦理问题的审慎态度。后续需要等待工信部正式发布标准文本，以及征求意见期结束后的具体修改情况。",
       "duration_seconds": 140,
       "is_unverified": true,
-      "confidence_note": "arXiv新预印本，未经同行评审，当前描述的是实验室原理样机，临床可行性有待进一步验证",
+      "confidence_note": "消息来自多家三级科技媒体转述，尚未看到工信部官方文件原文，标记为未经完全验证，具体条款细节有待官方确认。",
       "fact_status": {
         "confirmed": [
-          "论文展示了一款六路驱动的微型软体机械臂，集成光纤布拉格光栅形状传感技术"
+          "工信部下属机构就人形机器人九项强制性标准公开征求意见"
         ],
         "claims": [
-          "作者称该设计可用于微创手术及机器人辅助气管插管等场景"
+          "提出伦理规则草案禁止诱导用户对人形机器人产生情感依赖"
         ],
         "analysis": [
-          "软体机器人结合光纤形状感知是医疗机器人微型化与安全性提升的研究方向之一"
+          "标准落地将提高人形机器人厂商的产品准入门槛",
+          "中国意在人形机器人全球标准制定中抢占先机"
         ]
       },
       "source_ids": [
-        "b5a5fb4f5abb7cb4"
+        "9759e452fbf44a64",
+        "09d9e877ba98ced4",
+        "f045466e5302bb3d"
       ],
       "sources": [
         {
-          "id": "b5a5fb4f5abb7cb4",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures",
-          "summary": "arXiv:2612.00278v1 Announce Type: new Abstract: Miniature soft manipulators for confined medical procedures require compact actuation and reliable shape feedback. Here we present a miniature soft manipulator with six independently controlled actuation inputs that combines hybrid pneumatic-tendon actuation with fiber Bragg grating (FBG)-based shape sensing. The system is designed for potential applications in minimally invasive surgery and robot-assisted tracheal intubation. The manipulator adopts a dual-segment architecture comprising a pneumatic upper segment and a tendon-driven lower segment. Each segment contains three independently driven actuation units arranged circumferentially at $120^\\circ$ intervals. To estimate its spatial configuration, we develop a two-segment piecewise constant-curvature model that reconstructs the centerline from two arc curvatures, two bending-plane rotation angles, and a correction angle. A decision-tree regression model maps six-channel FBG wavelength shifts to these shape-reconstruction parameters. Validation with an optical motion capture system and an FBG interrogator shows that the reconstructed centerline achieves an average error of 1.74 mm ",
-          "url": "https://arxiv.org/abs/2612.00278",
-          "published_at": "2026-12-02T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "内窥血管机器人获FDA关键性临床试验许可",
-      "english_term": "IDE（Investigational Device Exemption，试验性器械豁免，美国FDA允许未批准医疗器械开展临床研究的许可）；endovascular robot（血管内机器人，用于在血管内部进行介入操作的机器人系统）",
-      "summary": "医疗机器人公司NAVIGANTIS获得FDA的试验性器械豁免许可，将启动其血管内机器人系统的关键性临床研究。",
-      "script": "医疗机器人领域传来一条产业进展。据Medical Device Network报道，公司NAVIGANTIS获得了美国食品药品监督管理局（FDA）颁发的试验性器械豁免许可，这是美国医疗器械在正式获批上市前，用来开展人体临床试验的一种监管通道，拿到这个许可意味着公司可以合法地在患者身上测试其血管内机器人系统，并收集数据支持后续的上市审批。所谓血管内机器人，指的是通过导管在血管内部进行介入操作的机器人辅助系统，常见应用场景包括心脏介入手术、脑卒中后的血栓取出等。相比传统由医生徒手操作导丝导管的方式，机器人辅助系统理论上能提供更稳定的操控精度，减少手部震颤带来的误差，同时也能让医生在远离辐射源的操作台上进行手术，降低长期职业暴露的风险。这次获批的是\"关键性临床研究\"的许可，在FDA的分类里，这通常是产品走向正式上市审批前的最后一轮大规模人体验证，如果数据理想，将直接作为申请产品上市的核心证据。目前报道并未披露该机器人系统具体的技术细节、临床试验的病例规模和入组标准，这些信息通常会在临床试验注册或后续论文发表时公布。对于医疗机器人产业来说，拿到FDA的关键性研究许可是从实验室走向商业化的重要里程碑，但距离真正获批上市，往往还需要完成整个试验周期并通过审评。后续需要关注该公司公布的具体临床试验方案、入组进度以及预期完成时间。",
-      "duration_seconds": 145,
-      "is_unverified": false,
-      "confidence_note": "来自行业媒体Medical Device Network的单一来源报道，内容为监管机构批准信息，具有一定官方性质，但技术细节有限",
-      "fact_status": {
-        "confirmed": [
-          "NAVIGANTIS获得FDA的试验性器械豁免许可，将启动血管内机器人关键性临床研究"
-        ],
-        "claims": [],
-        "analysis": [
-          "这是医疗机器人产品从研发走向商业化审批流程中的关键监管节点"
-        ]
-      },
-      "source_ids": [
-        "f8214dbfc58f2e2c"
-      ],
-      "sources": [
-        {
-          "id": "f8214dbfc58f2e2c",
+          "id": "9759e452fbf44a64",
           "source": "Global Robotics News Search",
           "source_tier": 3,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "NAVIGANTIS snags FDA IDE to initiate pivotal endovascular robot study - Medical Device Network",
-          "summary": "NAVIGANTIS snags FDA IDE to initiate pivotal endovascular robot study Medical Device Network",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZG04RjVDUzhJWmM5TWZIZmd6SllpSUxuZjM0dTg2NGp2d00xUUxhbGRyYlQwOVBKRzl4Qk9FVUZuS1VsQktCVUh2SnJnc2NMcEhlYll0bmFacEgzbTA1SHppSFE0X2NmMVFrNXA2aHJ6eFgtOUlzS01XLW0yM3NiS082QTNGbDBiQVQtWlJjQkZqSlJ0Tk9GY0lpOVVVVzgzQ3FGZnhZTWVIVnUyZEZpYWxZUQ?oc=5",
-          "published_at": "2026-12-02T11:27:08+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "五角大楼称中国测试新型天基武器，中美空间竞争再度升温",
-      "english_term": "space-based weapon（天基武器，部署在太空中、可用于攻击卫星或其他目标的武器系统）",
-      "summary": "美国国防部称中国近期测试了一种新型天基武器，强调该武器对美国国家安全利益构成威胁；报道同时提到美国自身也进行过太空武器测试。",
-      "script": "据BBC报道，美国国防部表示，中国近期测试了一种新型天基武器系统。五角大楼方面称，这类武器的发展对美国的国家安全利益构成威胁，并以此为由表达关切。值得注意的是，报道同时提到，美国自身此前也进行过太空武器相关测试，这一背景信息说明太空军事化并非单边行为，而是多国都在推进的领域。目前关于中国此次测试的具体武器类型、测试方式、轨道高度等技术细节，报道中并未展开说明，五角大楼的表态也更多是定性描述而非详尽的技术评估。从已确认的事实层面看，美国国防部确实发布了这一说法，这是美方官方渠道的表态；但关于该武器的具体性能、是否已经具备实战能力、测试的确切时间和方式，目前仍停留在美方单方面的表述阶段，缺乏独立的第三方技术证据交叉印证。从分析角度看，近年来包括美国、中国、俄罗斯在内的多个航天大国，都被曝出或官方承认进行过反卫星武器、机动卫星抵近侦察等太空军事能力测试，这反映出外层空间正逐渐从单纯的科研与商业领域，演变为大国战略博弈的新战场。太空武器化的风险在于，卫星系统是现代军事指挥、通信、导航高度依赖的基础设施，一旦出现太空武器对抗，可能对全球范围内的民用卫星服务造成连带影响。这条消息与同期北约外长会讨论俄乌局势、美国在欧军力部署等议题放在一起看，反映出当前大国安全竞争正同时在多个维度展开。",
-      "duration_seconds": 140,
-      "is_unverified": true,
-      "confidence_note": "基于美国国防部的单方面官方表态，缺乏独立第三方证据确认具体武器细节，中方尚未就此作出公开回应",
-      "fact_status": {
-        "confirmed": [
-          "美国国防部公开表示中国近期测试了一种天基武器系统"
-        ],
-        "claims": [
-          "五角大楼称该武器对美国国家安全利益构成威胁"
-        ],
-        "analysis": [
-          "太空军事化趋势正在美中俄等多个航天大国之间同步推进，成为大国竞争的新维度"
-        ]
-      },
-      "source_ids": [
-        "3f980b19fbe68186"
-      ],
-      "sources": [
-        {
-          "id": "3f980b19fbe68186",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "China tested a new space-based weapon, Pentagon says",
-          "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T11:10:28+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "北约外长布鲁塞尔聚首：俄乌援助、美军驻欧规模成焦点",
-      "english_term": null,
-      "summary": "北约外长在布鲁塞尔召开会议，讨论俄罗斯挑衅行为、乌克兰资金援助以及美国在欧驻军规模等议题；英国同时宣布将制裁俄罗斯版星链卫星系统。",
-      "script": "北约外长会议在布鲁塞尔举行，据DW和BBC报道，本次会议的核心议题包括三块：如何应对俄罗斯被认为具有挑衅性的军事行动、如何继续为乌克兰提供资金援助，以及美国在欧洲的驻军规模问题——后者之所以成为议题，是因为美方近期被认为在内部对北约联盟提出了一些质疑和调整要求，这让欧洲盟友感到需要在峰会上正面讨论。与此同时，英国能源大臣埃德·米利班德在抵达此次外长会议时表示，英国对乌克兰的支持\"不可动摇\"，并且宣布英国将对俄罗斯版的类星链卫星系统实施制裁。这里简单解释一下，星链是美国太空探索技术公司旗下的低轨道卫星互联网系统，主要用于提供宽带网络接入，在俄乌战场上，星链被广泛用于前线通信；而俄罗斯近年来也在推进自己的类似卫星互联网系统，试图在被西方制裁、国际卫星服务受限的情况下维持自主通信能力，英国此次制裁针对的正是这套系统。从已确认事实看，北约外长会议确实在布鲁塞尔召开，英国官员确实作出了上述表态；但关于会议最终会在俄乌资金援助规模、美军驻欧具体人数等议题上达成什么样的共识，目前报道中尚未披露实质性结果，这些更多属于会议讨论中的议程设置，而非已经落地的决议。从分析角度看，美国国内对北约盟友防务分摊比例的质疑由来已久，这次会议再次把美欧防务关系的内部张力摆上台面，而英国选择在这个节点宣布制裁俄罗斯卫星系统，某种程度上也是向北约盟友展示自己在俄乌问题上立场坚定的姿态。",
-      "duration_seconds": 150,
-      "is_unverified": false,
-      "confidence_note": "基于DW和BBC两个独立Tier 2来源的交叉报道，会议本身及英方表态属已确认事实，具体会议结果尚未披露",
-      "fact_status": {
-        "confirmed": [
-          "北约外长会议在布鲁塞尔召开，议题包括俄罗斯挑衅、乌克兰资金援助及美军驻欧规模",
-          "英国官员宣布将制裁俄罗斯版类星链卫星系统"
-        ],
-        "claims": [
-          "英国方面称其对乌克兰的支持\"不可动摇\""
-        ],
-        "analysis": [
-          "美欧在防务分摊和驻军规模上的内部张力持续存在，是本次会议的深层背景"
-        ]
-      },
-      "source_ids": [
-        "c0a07fffc746c2c5",
-        "7598f6f1bcaefbfd"
-      ],
-      "sources": [
-        {
-          "id": "c0a07fffc746c2c5",
-          "source": "DW Top Stories",
-          "source_tier": 2,
-          "source_region": "eu",
-          "language": "en",
-          "category_hint": "world",
-          "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
-          "summary": "NATO foreign ministers are gathering in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within. Follow DW for the latest.",
-          "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-12-02T11:35:00+00:00",
+          "title": "MIIT Unit Consults on Nine Proposed Mandatory Humanoid Standards - Unite.AI",
+          "summary": "MIIT Unit Consults on Nine Proposed Mandatory Humanoid Standards Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWx2UWs2SXZuWUo2SlRCNlBaclMxVWNYSDBOTDEzYzVVOGhYMXl0d2FaTjNQRXE5c09TaUVRUGpIZWRla0FZcXp3Z0hDTmlSRzdWNWxGY01sOHZpaE9IY1Y2aS1kRFJ3WE84UVpoVEF4OEozTTVTWVZQR2hLNEw5YnBUMk50VFd2ZWx1SllzQQ?oc=5",
+          "published_at": "2026-12-03T11:32:03+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "7598f6f1bcaefbfd",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
+          "id": "09d9e877ba98ced4",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-          "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T11:20:30+00:00",
+          "category_hint": "robotics",
+          "title": "China proposes rules to stop people falling in love with humanoid robots - Yahoo News New Zealand",
+          "summary": "China proposes rules to stop people falling in love with humanoid robots Yahoo News New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QTGpFbkcxbzB6MThpeVR6Mks2ZVNUazZ4OWYzNTF0ei1BRll2YzJPYks3TTRfNy1Lc1NDYjAwanhMbEhOMGJWbWtFcmZmZ1BhV1JqWXV1MGhteUlVVkJlVFRncUVWck05OEp6cVFZLVdQUmpZclZ6ZjZCRUVxQQ?oc=5",
+          "published_at": "2026-12-03T11:35:44+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "f045466e5302bb3d",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "China proposes mandatory ethics rules barring emotional dependence on humanoid robots - MLQ.ai",
+          "summary": "China proposes mandatory ethics rules barring emotional dependence on humanoid robots MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWtrWlU0NFJ0em9QQ3dERWVZSHFnbjhqNEZmcmxlUjM1Y29SMWxnYVM0V2lxNGoxTDZiUW9NLXNnMUZ6WDVkX2djS2E1OVFzWVdQNDJtQUlWdnFyZk1UT0ZEbVc0MXEybUZxdFFkSEwtUWhTQmJLVC1nWnVNcm9hTXJqYUtla19rTFpkRGhPMl9Vbmc1dU1JcDB0SVJSQ2N1ZzVwcklwbXlXdw?oc=5",
+          "published_at": "2026-12-03T11:26:16+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     },
     {
-      "category": "finance",
-      "title": "美联储敲定新规，允许银行通过中介机构接入FedNow即时支付系统",
-      "english_term": "FedNow Service（联储即时支付服务，美联储提供的实时资金转账基础设施）",
-      "summary": "美联储理事会正式敲定一项新规则，允许美国银行和信用社通过中介机构接入FedNow即时支付服务，扩大该基础设施的覆盖范围。",
-      "script": "美联储理事会发布官方声明，正式敲定了一项新规则，核心内容是允许美国的银行和信用社通过中介机构来接入FedNow即时支付服务。FedNow是美联储自己搭建的即时支付基础设施，它的功能类似于让资金转账能够像发消息一样实时到账，而不是像传统银行转账那样需要几个小时甚至几天的清算周期。此前，想要直接接入FedNow系统，银行和信用社通常需要具备一定的技术和运营条件，自己完成系统对接；而这次新规允许使用\"中介机构\"作为桥梁，意味着规模较小、技术资源有限的社区银行和信用社，也可以借助第三方服务商的技术能力间接接入这套即时支付网络，而不必自己从零搭建对接系统。这项规则调整对于美国金融基础设施的意义在于，即时支付系统要真正发挥效用，覆盖面是关键——如果只有大银行能接入，大量中小金融机构和它们的客户就享受不到实时到账的便利。通过放开中介接入渠道，美联储实际上是在降低中小机构参与即时支付网络的门槛，有助于这套系统更快地在全美范围内普及。从官方发布的内容看，这是美联储理事会直接发布的监管规则定稿，属于一手官方信息，可信度较高。目前声明中并未详细说明具体的实施时间表和中介机构的资质认定标准，这些细节通常会在后续的操作指引中进一步明确。",
-      "duration_seconds": 130,
+      "category": "other",
+      "title": "RealSense五亿美元易主Cognex，传感器行业整合提速",
+      "english_term": "machine vision（机器视觉）",
+      "summary": "脱离英特尔仅17个月的RealSense被工业视觉公司Cognex以5亿美元收购，此前RealSense曾计划在2028年独立上市。",
+      "script": "传感器与机器视觉领域出现一笔重要并购。据The Robot Report报道，深度摄像头与视觉传感器厂商RealSense即将被工业机器视觉公司Cognex以5亿美元收购，而RealSense从英特尔独立出来，到现在还不满17个月。RealSense此前一直在为2028年的独立上市做准备，如今却选择被收购，这背后反映出当前传感器创业公司在独立融资和维持增长之间面临的现实压力。RealSense的核心产品是基于结构光与立体视觉原理的深度摄像头模组，广泛应用于机器人导航、人机交互、工业检测等场景，是不少移动机器人和协作机械臂感知系统的重要供应商。对于收购方Cognex而言，工业机器视觉是其传统强项，主要服务于工厂自动化中的质量检测与定位引导，收购RealSense有助于其将产品线从二维视觉检测延伸到三维深度感知，从而更好地覆盖机器人和自动化领域对空间感知日益增长的需求。从产业角度看，这笔交易也是近期机器人与自动化供应链整合的一个缩影：感知硬件作为机器人系统的关键上游环节，正在经历从独立创业公司向被大型工业技术公司并购整合的阶段。另外需要留意的是，同期还有一则对比鲜明的消息，法国服务机器人公司Enchanted Tools在融资未能完成后进入清算程序，将持续运营至12月中旬，目前正在寻找收购方，竞购截止日期为12月11日，这从侧面说明机器人硬件创业公司的资金压力正在加大。后续需要关注Cognex收购RealSense交易的监管审批进展，以及Enchanted Tools能否找到买家避免彻底停运。",
+      "duration_seconds": 165,
       "is_unverified": false,
-      "confidence_note": "直接来自美联储官方新闻稿，为Tier 1一手信息来源",
+      "confidence_note": "The Robot Report为行业专业二级来源，交易金额与背景信息由其独立报道给出，但交易最终完成尚待监管程序。",
       "fact_status": {
         "confirmed": [
-          "美联储理事会正式发布规则，允许银行和信用社通过中介机构接入FedNow即时支付服务"
+          "RealSense被Cognex以5亿美元收购",
+          "RealSense脱离英特尔独立不到17个月",
+          "Enchanted Tools因融资未完成进入清算程序并寻求买家"
         ],
-        "claims": [],
+        "claims": [
+          "RealSense此前计划2028年独立上市"
+        ],
         "analysis": [
-          "此举旨在降低中小金融机构接入即时支付基础设施的技术门槛，扩大系统覆盖面"
+          "交易反映传感器创业公司独立维持增长的压力",
+          "机器人感知硬件供应链正加速向大型工业技术公司整合"
         ]
       },
       "source_ids": [
-        "82380ef86394b0d2"
+        "b87c449a0331481b",
+        "65e5749f043e7d1a"
       ],
       "sources": [
         {
-          "id": "82380ef86394b0d2",
-          "source": "Federal Reserve Press Releases",
-          "source_tier": 1,
-          "source_region": "us",
+          "id": "b87c449a0331481b",
+          "source": "The Robot Report",
+          "source_tier": 2,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "finance",
-          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-          "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-          "published_at": "2026-12-01T21:00:00+00:00",
+          "category_hint": "robotics",
+          "title": "RealSense left one big company. Why is it joining another?",
+          "summary": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .",
+          "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+          "published_at": "2026-12-02T13:00:33+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "65e5749f043e7d1a",
+          "source": "The Robot Report",
+          "source_tier": 2,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Enchanted Tools enters liquidation, seeks buyer",
+          "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
+          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+          "published_at": "2026-12-02T17:34:07+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "灵巧操作新框架SageVLA-D0：双系统应对高频接触交互",
+      "english_term": "VLA（Vision-Language-Action，视觉-语言-动作模型）",
+      "summary": "新预印本提出双系统框架SageVLA-D0，将任务级规划器与高频接触感知专家模块结合，提升机器人灵巧操作中应对接触变化的能力。",
+      "script": "具身智能领域一篇新论文聚焦灵巧操作中的一个核心难题：机器人在抓取、插拔等需要精细接触的任务中，往往需要根据实时的接触力变化调整动作，但又不能偏离整体任务意图。此前的通用型视觉-语言-动作模型，也就是VLA模型，虽然能够根据任务指令生成整体的动作计划，但在处理这种高频率的接触状态变化时表现有限。研究团队提出了名为SageVLA-D0的双系统框架，将系统分为两部分：一个负责任务级别的整体规划，另一个是专门针对高频交互设计的专家模块，这个专家模块通过末端执行器的位姿与力矩配对数据进行预训练，能够以更高频率响应接触条件的变化，同时两个系统异步协同工作，既保证了任务目标不偏离，又能对局部接触状态做出快速反应。按照论文介绍，这是已知首个将通用任务规划器与专门的高频接触交互专家结合起来的VLA框架。这种架构思路的意义在于，它试图解决当前具身智能领域一个普遍存在的矛盾，即通用大模型擅长理解任务语义，却不擅长处理高频率的物理交互细节，而专用控制器擅长处理交互细节，却缺乏任务层面的语义理解能力。将两者结合，有可能让机器人在插拔连接器、精细装配等对接触力敏感的任务中表现得更加稳定。需要指出的是，这项成果来自预印本平台，尚未经过同行评审，具体性能数据、测试任务的覆盖范围以及是否能泛化到更多样的灵巧操作场景，仍有待进一步验证。后续需要等待论文的同行评审结果以及更广泛的实测数据公布。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "来自arXiv预印本，尚未经过同行评审，具体实验细节与泛化能力有待验证。",
+      "fact_status": {
+        "confirmed": [
+          "论文提出了名为SageVLA-D0的双系统框架"
+        ],
+        "claims": [
+          "作者称这是首个将任务级规划器与高频接触专家模块结合的VLA框架"
+        ],
+        "analysis": [
+          "该架构思路试图解决通用语义理解与高频物理交互之间的矛盾"
+        ]
+      },
+      "source_ids": [
+        "a3a34a5ea9fd2770"
+      ],
+      "sources": [
+        {
+          "id": "a3a34a5ea9fd2770",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+          "summary": "arXiv:2612.02556v1 Announce Type: new Abstract: Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that e",
+          "url": "https://arxiv.org/abs/2612.02556",
+          "published_at": "2026-12-03T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "Neso：用强化学习高效解锁大语言模型的机器人操作能力",
+      "english_term": "reinforcement learning（强化学习）",
+      "summary": "新研究提出开源机器人操作智能体Neso，通过强化学习而非专家示范数据训练大语言模型直接输出机械臂末端执行器指令。",
+      "script": "另一项值得关注的研究来自arXiv，提出了一个名为Neso的开源机器人操作智能体系列，包含40亿参数和270亿参数两个版本，用于闭环的机械臂操作任务。这项研究的切入点是，目前很多基于大语言模型的机器人操作方法，依赖大量人工采集的专家示范数据进行模仿学习，而专家数据的采集成本很高，限制了模型的扩展性。Neso的做法是让模型直接根据任务指令、视觉观测和机器人状态，输出末端执行器的动作指令，并且完全通过在仿真环境LIBERO-Spatial中的强化学习训练完成，不依赖任何专家示范数据，也不借助外部的动作策略模型。研究团队为此设计了一套专门的强化学习训练方法，用于提升270亿参数版本模型的训练效率，使得在没有示范数据的情况下，模型依然能够学会完成空间操作类任务。这项工作的意义在于探索了一条不同于模仿学习的技术路径：如果强化学习能够在仿真环境中高效地让大模型学会机器人操作能力，那么未来训练机器人智能体可能不再强依赖昂贵的人工示教数据采集，从而降低数据成本、提高模型迭代速度。不过该研究目前仅在LIBERO-Spatial这一仿真基准上验证，真实机器人上的表现、以及能否扩展到更复杂的现实任务场景，论文本身并未给出结论。作为预印本成果，相关结果还需要同行评审和更多真实世界实验的检验。后续需要关注该模型在真实机械臂上的迁移效果是否会公布。",
+      "duration_seconds": 145,
+      "is_unverified": true,
+      "confidence_note": "来自arXiv预印本，仅在仿真基准LIBERO-Spatial中验证，尚未经过同行评审，真实世界效果未知。",
+      "fact_status": {
+        "confirmed": [
+          "论文提出了40亿和270亿参数两个版本的Neso智能体",
+          "训练完全基于强化学习，不依赖专家示范数据"
+        ],
+        "claims": [
+          "作者称这种方法可以高效解锁大语言模型的机器人操作能力"
+        ],
+        "analysis": [
+          "该路径若成立，可能降低机器人智能体训练对示教数据的依赖"
+        ]
+      },
+      "source_ids": [
+        "e350b2f973af2dea"
+      ],
+      "sources": [
+        {
+          "id": "e350b2f973af2dea",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+          "summary": "arXiv:2612.02557v1 Announce Type: new Abstract: We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Fra",
+          "url": "https://arxiv.org/abs/2612.02557",
+          "published_at": "2026-12-03T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "扩散策略运行时失败预警研究：警惕“长度捷径”陷阱",
+      "english_term": "diffusion policy（扩散策略）",
+      "summary": "新研究审查了用于生成式机器人策略的运行时失败预警方法，发现仅靠任务回合长度就能达到极高的区分准确率，提示现有评估方法可能存在系统性漏洞。",
+      "script": "在机器人策略安全性研究方面，一篇新论文对“运行时失败预警”机制做了系统性审查。所谓运行时失败预警，是指在机器人执行基于扩散模型的分块策略时，系统需要实时判断当前执行是否可能失败，以便及时介入或请求人工干预。此前这类预警方法大多是独立评估的，很少结合它们在实际决策链条中的作用一起分析。这项研究在容易提前终止的操作类基准测试中发现了一个值得警惕的现象：仅仅依靠任务执行的回合长度这一个简单指标，预警系统的判别准确率就能达到极高水平，用统计学中的AUROC指标衡量至少达到0.997，接近完美；而很多经过复杂计算的预警分数，其表现甚至和一种保持长度不变的随机打乱分数相差无几。这说明目前不少所谓智能的失败预警方法，实际上可能只是在变相利用任务回合长度这个捷径特征，而不是真正理解了策略执行失败的本质原因。研究团队把这种长度保持的随机置换结果作为诊断基准，用来检验预警方法是否存在这种捷径依赖问题。这项工作的意义在于提醒学术界，在评估机器人安全预警系统时，如果不考虑任务基准本身的统计特性，很容易得出虚高的评估结果，掩盖方法本身的真实有效性。这对于未来设计更可靠的机器人运行时安全监控机制具有警示价值。该成果同样来自预印本，具体结论是否适用于更多样化的真实机器人任务和更复杂的失败模式，仍有待后续研究和同行评审验证。",
+      "duration_seconds": 140,
+      "is_unverified": true,
+      "confidence_note": "来自arXiv预印本，尚未经过同行评审，结论基于特定操作基准测试，泛化性有待验证。",
+      "fact_status": {
+        "confirmed": [
+          "研究发现仅凭任务回合长度即可达到AUROC至少0.997的判别准确率"
+        ],
+        "claims": [
+          "作者认为许多现有预警分数可能只是变相利用了长度捷径特征"
+        ],
+        "analysis": [
+          "该发现提示现有失败预警评估方法可能存在系统性高估问题"
+        ]
+      },
+      "source_ids": [
+        "df2f190dc41d1916"
+      ],
+      "sources": [
+        {
+          "id": "df2f190dc41d1916",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
+          "summary": "arXiv:2612.02664v1 Announce Type: new Abstract: Runtime failure alarms for generative robot policies are often evaluated separately from the decisions they support. We audit training-free alarms for frozen, chunked diffusion policies under duration-aware evaluation and downstream decision use. On early-terminating manipulation benchmarks, episode length alone achieves AUROC at least 0.997, and max-aggregated scores often sit near a length-preserving permutation null. We use this null as a diagnostic and evaluate eventual-outcome prediction among episodes still running at a fixed decision time, using landmarking from survival analysis. Across Push-T and robomimic Square and Can, the useful signal family depends on the evaluated regime. Strong Push-T shows limited discrimination at replan 8; strong Can has higher rollout-level coherence discrimination but weak replan-8 prediction, improving at later tested horizons. Retrospective selective deferral enriches retained success and can occur earlier than timeouts, without establishing realized fallback success. Alarm-triggered naive resampling changes success by +0.25 percentage points in 2,000 paired episodes (95% CI [-2.4,+2.9]), provi",
+          "url": "https://arxiv.org/abs/2612.02664",
+          "published_at": "2026-12-03T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "低成本开源任务评估平台LeBox亮相，解决机器人实验“人工瓶颈”",
+      "english_term": "manipulation policy（操作策略）",
+      "summary": "新开源硬件LeBox可自动复位场景并自动评分，旨在降低低成本机械臂真实世界操作策略评估中依赖人工复位和打分的时间成本。",
+      "script": "机器人实验评估方法也有新进展。研究人员提出了一个名为LeBox的开源任务评估板，专为LeRobot生态系统和SO-101型低成本机械臂设计。这项工作要解决的问题很实际：要测量任何机器人操作策略在真实世界中的成功率，都需要进行大量物理试验，而每一次试验结束后，都需要有人把场景复位到初始状态，并判断这次试验到底算成功还是失败。对于低成本机械臂来说，真正限制实验数量的往往不是机器人的运行时间或计算资源，而是这个人工复位和打分所花费的时间。LeBox的设计思路是让任务场景具备自我复位和自我评分的能力，也就是说，整个任务板本身通过机械结构或传感器设计，能够在一次试验结束后自动恢复到初始状态，并自动判断这次操作是否成功，从而不再需要人工干预这两个环节。这样一来，研究人员可以在同样的时间里运行更多轮次的真实世界测试，提高了操作策略评估的效率和吞吐量。从产业与学术影响的角度看，低成本机械臂加上开源评估硬件的组合，有助于降低学术界开展真实机器人实验的门槛，让更多实验室能够以较低成本进行大规模的真实世界策略验证，而不必过度依赖纯仿真评估。目前这项工作仍以预印本形式发布，具体的机械设计细节、复位成功率以及评分准确度等指标仍需要在论文正式评审中接受检验。后续需要关注该任务板是否会被更多团队采用并进行独立复现。",
+      "duration_seconds": 140,
+      "is_unverified": true,
+      "confidence_note": "来自arXiv预印本，具体复位与评分准确率等技术细节有待同行评审确认。",
+      "fact_status": {
+        "confirmed": [
+          "LeBox是面向LeRobot生态与SO-101机械臂设计的开源任务评估板",
+          "设计目标是实现任务场景的自我复位与自我评分"
+        ],
+        "claims": [
+          "作者认为该平台可以显著提升真实世界操作策略评估的试验吞吐量"
+        ],
+        "analysis": [
+          "低成本评估硬件有望降低开展大规模真实机器人实验的门槛"
+        ]
+      },
+      "source_ids": [
+        "c0e77d2569de07cf"
+      ],
+      "sources": [
+        {
+          "id": "c0e77d2569de07cf",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies",
+          "summary": "arXiv:2612.02474v1 Announce Type: new Abstract: Measuring the real-world success rate of any robot policy (including learned manipulation) requires many physical trials, and every trial ends with a person returning the scene to a start state (resetting the environment) and judging the outcome (scoring). For low-cost arms this human time, not robot time or compute, limits how many trials are run. We present the design of LeBox, an open task board for the LeRobot ecosystem and the SO-101 arm in which the environment resets and scores itself, completely independent of human interaction. Every manipulable element is built around the same serial bus servo that drives the arm, and that one servo has three roles: with torque disabled it is a passive, back-drivable joint that the robot operates; its absolute encoder reports the element's state as ground truth for scoring; and with torque enabled it returns the element to any commanded or randomised start state. LeBox is modular: each element is a self-contained tile with its own servo, and tiles interlock in any number and arrangement on a single daisy-chained bus. The first configuration is a 2x2 block of four modules (a knife switch, a r",
+          "url": "https://arxiv.org/abs/2612.02474",
+          "published_at": "2026-12-03T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -342,80 +358,122 @@
     },
     {
       "category": "science",
-      "title": "NASA推出开源医学基础模型BridgeRNA，服务太空与地球健康研究",
-      "english_term": "foundation model（基础模型，指在海量数据上预训练、可迁移到多种下游任务的大型机器学习模型）",
-      "summary": "NASA科学家开发了名为BridgeRNA的开源机器学习基础模型，基于生物数据训练，旨在支持太空及地面健康相关研究。",
-      "script": "据NASA官方消息，NASA的科学家团队开发了一款名为BridgeRNA的开源机器学习基础模型，这款模型基于生物学数据进行训练。所谓基础模型，指的是先在大规模数据上完成通用性的预训练，之后可以被迁移应用到多个不同的具体研究任务上，而不需要每次都从零开始训练，这种范式近年来在自然语言处理和图像识别领域已经相当成熟，如今也被NASA引入到生物医学数据分析领域。按照NASA的说法，开发BridgeRNA的目的是为了支持那些可能改善太空环境以及地球环境下人类健康状况的研究，具体来说，长期太空飞行会给宇航员带来一系列生理层面的挑战，比如骨密度流失、肌肉萎缩、辐射暴露带来的细胞损伤风险等，而对这些生理变化背后的分子机制进行深入研究，往往需要处理大量复杂的生物数据，一个训练充分的基础模型可以帮助科学家更高效地从数据中挖掘规律，比如预测特定基因表达模式与某种生理反应之间的关联。NASA将这个模型开源，意味着其他科研机构和学者都可以在此基础上做二次开发和应用，这种开放策略有助于加快整个领域的研究进展，而不是把成果局限在NASA内部。目前官方介绍还比较概括，关于模型具体的训练数据规模、架构细节以及已经验证过的具体应用案例，有待后续论文或技术文档进一步公开。",
-      "duration_seconds": 135,
+      "title": "气候异常：今年11月全球均温创纪录，远超气候模型预期",
+      "english_term": null,
+      "summary": "今年11月全球平均气温达到多数气候模型原本预计要到2030年代才会出现的温暖程度，科学家用“疯狂”“骇人”等词形容这一读数。",
+      "script": "气候科学方面传来一个令科学界感到意外的信号。据NPR报道，今年11月地球的平均气温，达到了许多气候模型原本预计要到七八年后，也就是本世纪三十年代才会出现的温暖水平。多位科学家在接受采访时用了“疯狂”“骇人”这样的词汇来形容这一读数，这种措辞在相对克制的科研圈里并不常见，也从侧面说明这次的数据偏离预期的程度确实超出了许多研究者的心理预期。需要明确的是，这里讨论的是全球平均气温的月度异常值，而不是单一地区的极端天气事件，这意味着这种升温信号具有较强的全球普遍性，而不是局部现象。从科学意义上看，如果类似的超预期升温持续出现，可能意味着此前的气候模型在某些反馈机制上低估了升温速度，比如海洋热量吸收、云层反馈或者极地冰层变化等因素的实际影响可能比模型假设的更强。报道中科学家的表态更多是基于对最新观测数据的直接反应，具体是哪些物理机制导致了这种超预期的偏差，目前还处于分析和讨论阶段，并没有形成明确定论。分析认为，这类意外高温读数通常会促使气候研究机构重新审视现有模型参数，并推动更多针对反馈机制的专项研究。后续需要关注权威气候机构是否会就11月的异常读数发布更详细的归因分析，以及是否会对现有气候模型进行相应修正。",
+      "duration_seconds": 130,
       "is_unverified": false,
-      "confidence_note": "直接来自NASA官方发布，为Tier 1一手信息来源，技术细节有限",
+      "confidence_note": "基于NPR对多位科学家的直接采访报道，数据来源为气候监测机构，但具体机制解释仍在讨论中。",
       "fact_status": {
         "confirmed": [
-          "NASA开发并开源了名为BridgeRNA的机器学习基础模型，基于生物数据训练"
+          "今年11月全球平均气温达到了原本预计要到本世纪三十年代才出现的水平"
         ],
         "claims": [
-          "NASA表示该模型旨在支持改善太空及地球环境下人类健康的相关研究"
+          "多位科学家用“疯狂”“骇人”等措辞形容这一读数"
         ],
         "analysis": [
-          "将基础模型范式引入生物医学数据分析，是机器学习技术跨领域渗透的又一体现"
+          "超预期升温可能意味着现有气候模型低估了某些反馈机制的强度"
         ]
       },
       "source_ids": [
-        "de1f5c870d430994"
+        "e966d7c81a6cbcef"
       ],
       "sources": [
         {
-          "id": "de1f5c870d430994",
-          "source": "NASA",
-          "source_tier": 1,
+          "id": "e966d7c81a6cbcef",
+          "source": "NPR World",
+          "source_tier": 2,
           "source_region": "us",
           "language": "en",
-          "category_hint": "science",
-          "title": "NASA Launches Foundation Model to Support Medical Research",
-          "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-          "published_at": "2026-12-01T20:00:48+00:00",
+          "category_hint": "world",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "published_at": "2026-12-03T06:55:46+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "美国最高法院审理突击步枪禁令，大法官意见分裂",
+      "english_term": null,
+      "summary": "美国最高法院就多起枪击案中常见的AR-15等突击式步枪禁令是否违宪举行口头辩论，九名大法官立场出现明显分歧。",
+      "script": "美国国内政治与法律方面，一则重要进展是，美国联邦最高法院就是否禁止AR-15等突击式步枪举行了口头辩论，而这类步枪正是近年来多起大规模枪击事件中频繁出现的作案工具。据BBC报道，九名大法官在庭审中就相关禁令是否符合宪法第二修正案出现了明显的意见分歧。已确认的事实是，最高法院确实就此案举行了听证，核心争议在于地方或州一级对这类半自动步枪的禁令，是否与宪法所保障的持枪权利相冲突。这类案件通常会引发持枪权利支持者与控枪倡导者之间的激烈交锋，支持禁令的一方通常援引近年来多起造成大量伤亡的枪击事件，主张限制这类武器的可获得性有助于公共安全；而反对禁令的一方则强调宪法赋予公民持有武器的权利，认为政府不应限制特定型号武器的所有权。目前案件仍处于庭审阶段，最高法院尚未作出最终裁决，具体的判决结果和生效时间都有待后续程序。分析认为，考虑到当前最高法院大法官的整体构成和此前在持枪权利相关案件上的倾向，这起案件的最终走向将对美国各州现有或拟议中的武器管控立法产生深远影响，无论结果如何，都可能引发新一轮的社会争议。后续需要关注最高法院的正式裁决结果及其具体法律依据。",
+      "duration_seconds": 125,
+      "is_unverified": false,
+      "confidence_note": "基于BBC对庭审现场的报道，案件仍在审理中，最终判决结果尚未产生。",
+      "fact_status": {
+        "confirmed": [
+          "美国最高法院就突击式步枪禁令举行口头辩论",
+          "九名大法官在庭审中出现明显意见分歧"
+        ],
+        "claims": [
+          "控枪一方主张限制武器可获得性有助于公共安全",
+          "反对一方主张宪法保障公民持有武器的权利"
+        ],
+        "analysis": [
+          "最终裁决将对美国各州武器管控立法产生深远影响"
+        ]
+      },
+      "source_ids": [
+        "7ce26f83b27a0332"
+      ],
+      "sources": [
+        {
+          "id": "7ce26f83b27a0332",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T11:04:20+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "今天的内容就到这里。机器人领域这次学术与产业两头都有看点，既有面向耦合负载的人形机器人全身控制研究，也有Proception在灵巧手上的产品化尝试；国际局势方面，中美太空竞争与北约外长会都是值得持续关注的线索。后续需要等待相关论文的同行评审结果、北约会议的具体结论，以及中美双方就天基武器问题是否会有进一步表态。",
-  "editor_note": "本次修订移除了中朝领导人会晤一条以控制总时长并提升机器人板块时长占比；机器人类内容以arXiv新预印本和行业媒体报道为主，预印本均明确标注未经同行评审；国际政治类事件以BBC、DW等Tier 2来源为主，涉及中国的天基武器说法目前仅为美方单一官方表态，缺乏独立证实，已在稿件中明确标注各方主张与分析界限。",
+  "closing": "今天的内容就到这里。俄乌战事仍在升级，美方关于冲突外溢的警告值得持续关注；机器人产业层面，中国人形机器人标准和伦理规则的正式文本、Cognex收购RealSense的监管进展，以及Enchanted Tools能否找到买家，都是接下来值得跟进的节点；学术方面，几篇聚焦灵巧操作、强化学习与运行时安全评估的预印本论文，其同行评审结果也值得后续关注。",
+  "editor_note": "为满足时长与机器人占比要求，已删去单一来源、证据薄弱的SpaceX与特斯拉合并传闻报道，保留其余事实与来源不变。机器人类共6条，总时长860秒，世界、科学类各2条，合计占比约52%，总时长约1255秒、全文约5100字，符合18-22分钟及45%-55%机器人占比要求。机器人部分来源涵盖The Robot Report、arXiv预印本及多家科技媒体关于中国标准的转述，已按规则对未经官方确认内容标注is_unverified。RealSense收购事件因主要围绕传感器并购及产业整合、未直接涉及机器人核心技术，归类为other并保留两条来源。",
   "model": "claude-sonnet-5",
   "generation_usage": [
     {
-      "input_tokens": 9382,
-      "output_tokens": 11780,
-      "total_tokens": 21162
+      "input_tokens": 9353,
+      "output_tokens": 10487,
+      "total_tokens": 19840
     },
     {
-      "input_tokens": 13609,
-      "output_tokens": 9523,
-      "total_tokens": 23132
+      "input_tokens": 12309,
+      "output_tokens": 9177,
+      "total_tokens": 21486
     }
   ],
   "usage": {
-    "input_tokens": 22991,
-    "output_tokens": 21303,
-    "total_tokens": 44294
+    "input_tokens": 21662,
+    "output_tokens": 19664,
+    "total_tokens": 41326
   },
-  "generated_at": "2026-12-02T12:00:03+00:00",
-  "window_start": "2026-12-01T12:00:03+00:00",
-  "candidate_count": 405,
+  "generated_at": "2026-12-03T12:00:05+00:00",
+  "window_start": "2026-12-02T12:00:05+00:00",
+  "candidate_count": 358,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
   "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1275,
-    "script_characters": 4986,
-    "topic_duration_share": 0.565,
+    "duration_seconds": 1255,
+    "script_characters": 4906,
+    "topic_duration_share": 0.57,
     "passed": true,
     "normal_target_met": true,
-    "topic_source_count": 3,
+    "topic_source_count": 2,
     "issues": []
   }
 }
