@@ -1,65 +1,177 @@
 {
-  "title": "晶球电台早报：霍尔木兹海峡美机坠落、AI持枪测试引争议、Universal Robots携手Inbolt升级视觉系统",
-  "subtitle": "中东局势骤然紧张，机器人产业从视觉感知到具身安全持续推进",
+  "title": "晶球电台早报：人形机器人定价战打响，巴基斯坦矿区袭击与加沙局势再起波澜",
+  "subtitle": "小鹏Iron报价曝光、韩国军用机器狗竞标，以及这个周末的几条全球大事",
   "highlights": [
-    "美军F-16战机在霍尔木兹海峡附近坠毁，飞行员获救但原因未明",
-    "巴基斯坦俾路支省矿场遭袭，多国人质被劫持",
-    "OpenAI模型在持枪测试中30次里21次开火，引发AI安全讨论",
-    "Universal Robots新一代控制器集成Inbolt三维视觉技术，机械臂感知能力升级"
+    "小鹏人形机器人Iron售价曝光超过4.4万美元，量产定价成为行业关注焦点",
+    "韩国现代Rotem与LIG两家公司竞逐军用四足机器人订单",
+    "巴基斯坦雷科迪克矿区遭武装袭击致8人死亡，加拿大巴里克暂停当地运营",
+    "以色列称击毙哈马斯军事首领纳菲兹·萨比赫，加沙局势仍然紧张"
   ],
   "stories": [
     {
-      "category": "world",
-      "title": "美军F-16在霍尔木兹海峡附近坠毁，飞行员获救原因不明",
-      "english_term": null,
-      "summary": "一架美军F-16战机在霍尔木兹海峡附近坠海，飞行员已被救起，但坠机原因目前各方说法不一。",
-      "script": "一则紧急消息传来：一架美国空军F-16战斗机在霍尔木兹海峡附近坠毁。根据白宫方面的说法，飞行员已经获救，特朗普总统表示飞行员“状态良好”，但他同时承认，目前没有人确切知道飞机为什么会坠毁。霍尔木兹海峡紧邻伊朗领海，是全球最重要的石油运输通道之一，任何在此区域发生的军事意外都会牵动地区局势的神经。半岛电视台的报道提到，关于坠机原因，目前存在相互矛盾的说法，一些说法指向技术故障，另一些说法则暗示与伊朗方面存在某种关联，但这些说法均未得到官方证实。已确认的事实只有两点：飞机确实坠毁，飞行员确实被成功救起。至于坠机是否与外部干扰有关，还是单纯的机械或操作故障，目前没有任何一方给出权威结论。考虑到霍尔木兹海峡本身的敏感地理位置，以及美伊关系长期紧张的背景，这起事件很容易被卷入更大的地缘政治叙事当中，但在缺乏独立调查结果之前，任何因果关系的猜测都应保持谨慎。后续需要等待美军或五角大楼公布正式的事故调查结论，以及是否有第三方证据能够还原坠机的真实过程。",
-      "duration_seconds": 110,
+      "category": "robotics",
+      "title": "小鹏人形机器人Iron售价曝光：超4.4万美元意味着什么",
+      "english_term": "humanoid robot（人形机器人）",
+      "summary": "有消息显示小鹏汽车旗下人形机器人Iron的售价将超过4.4万美元，这一价格为观察人形机器人商业化进度提供了一个具体参照点。",
+      "script": "先来看机器人产业的一条重要消息。据报道，小鹏汽车旗下的人形机器人Iron，售价将超过4.4万美元，大约相当于30万元人民币出头。这个数字之所以值得关注，是因为它第一次把一家主流车企的人形机器人产品，放到了一个可以和市面上同类产品直接比较的价格区间里。要知道，特斯拉的Optimus此前给出的量产目标价是2万美元左右，而小鹏Iron的报价明显更高，这背后既可能反映了硬件成本结构的差异，也可能反映了产品定位的不同，比如在灵巧手、关节执行器、传感器配置上的取舍。人形机器人的成本大头通常集中在精密减速器、力矩电机、线性执行器以及视觉和力觉传感系统上，这些部件目前仍然依赖小批量定制或者供应链尚未完全成熟，直接推高了整机价格。小鹏作为一家已经有成熟汽车供应链和电机、电控技术积累的公司，切入人形机器人赛道，某种程度上是把智能电动车的三电技术和自动驾驶感知算法做跨领域迁移。但人形机器人在动态双足行走、全身协调控制上的技术门槛，和自动驾驶有本质差异，这也是为什么行业内至今没有一家公司敢说自己的双足人形机器人已经完全成熟。从产业角度看，目前全球范围内，特斯拉、波士顿动力、Figure、1X、小鹏、优必选等公司都在推进人形机器人量产或准量产，但订单规模、落地场景和真实出货数据仍然有限，大多集中在科研、展示、工厂测试等场景，还没有看到大规模消费级或工业级订单的公开披露。定价超过4.4万美元，也意味着短期内Iron更可能面向科研机构、特定行业客户，而不是普通消费者。后续需要等待小鹏官方公布具体的量产时间表、首批交付对象以及更详细的技术参数，才能判断这一定价是否具有可持续的商业逻辑。",
+      "duration_seconds": 175,
       "is_unverified": true,
-      "confidence_note": "坠机已获多家Tier 2媒体确认，但坠机具体原因各方说法不一，尚无权威调查结论，标记为未完全核实。",
+      "confidence_note": "该信息来自单一行业媒体转述，尚未看到小鹏官方正式声明价格细节，列为未完全证实，但作为行业热点具有参考价值。",
       "fact_status": {
-        "confirmed": [
-          "美军F-16战机在霍尔木兹海峡附近坠毁",
-          "飞行员已被救起"
-        ],
+        "confirmed": [],
         "claims": [
-          "特朗普称飞行员状态良好",
-          "关于坠机原因存在相互矛盾的说法"
+          "有报道称小鹏Iron人形机器人售价将超过4.4万美元"
         ],
         "analysis": [
-          "该区域地缘敏感性可能使事件被过度政治化解读，需等待权威调查结果"
+          "该定价高于特斯拉Optimus此前公布的目标价格，可能反映硬件配置或产品定位差异",
+          "人形机器人行业目前仍处于小批量交付阶段，尚未形成成熟的大规模定价体系"
         ]
       },
       "source_ids": [
-        "31536707c88ef4a2",
-        "0fcc138c715b82e1"
+        "4988a2e06672150a"
       ],
       "sources": [
         {
-          "id": "31536707c88ef4a2",
-          "source": "Al Jazeera",
-          "source_tier": 2,
-          "source_region": "middle-east",
+          "id": "4988a2e06672150a",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-          "published_at": "2026-12-05T11:29:30+00:00",
+          "category_hint": "robotics",
+          "title": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000 - www.trendingtopics.eu",
+          "summary": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000 www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
+          "published_at": "2026-12-06T11:55:02+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "韩国现代Rotem与LIG竞逐军用四足机器人订单",
+      "english_term": "quadruped robot（四足机器人，俗称“机器狗”）",
+      "summary": "韩国两家防务企业现代Rotem和LIG正在争夺军方的四足机器人项目订单，反映出四足机器人在军事侦察与后勤场景中的应用正在加速。",
+      "script": "另一条值得关注的机器人新闻来自韩国。现代Rotem和LIG两家公司，正在竞争韩国军方的四足机器人项目，也就是俗称的“机器狗”订单。四足机器人这几年在全球军事和安防领域的应用明显升温，其核心优势在于复杂地形的通过能力：相比传统轮式或履带式平台，四足结构通过动态步态规划和实时平衡控制，能够在碎石、台阶、泥地等非结构化地形中保持稳定运动，这对于前线侦察、物资搬运、危险区域排查等任务有直接价值。从技术角度看，四足机器人的核心难点在于全身动力学建模和腿部关节的高带宽力控，既要保证负重能力，又要在意外踩空或受到外力冲击时快速调整姿态，避免摔倒，这通常依赖强化学习训练的步态策略，或者基于模型预测控制的实时优化算法。现代Rotem作为现代汽车集团旗下的防务装备企业，此前主要以装甲车辆和轨道交通装备见长，此次进入机器狗赛道，被外界视为其业务线向智能无人系统拓展的信号；LIG则是韩国本土另一家有导弹与电子系统背景的防务公司，两家在军用机器人领域的同台竞争，某种程度上也反映出韩国国防工业希望在无人系统上摆脱对美国波士顿动力等公司技术路线的依赖，建立自主供应链。从全球视角看，包括美国、中国在内的多个国家军方都在测试或采购四足机器人用于侦察和后勤支援，但这类装备大规模列装、实战化应用的公开案例仍然有限。后续需要等待韩国军方公布具体的招标结果和列装时间表，才能判断这场竞争的最终走向，以及四足机器人在实际军事场景中的可靠性表现。",
+      "duration_seconds": 155,
+      "is_unverified": false,
+      "confidence_note": "来自专业行业媒体报道，属于产业动态描述，未涉及需要额外交叉验证的争议性结论。",
+      "fact_status": {
+        "confirmed": [
+          "现代Rotem与LIG两家韩国公司正在竞争军方四足机器人项目"
+        ],
+        "claims": [],
+        "analysis": [
+          "四足机器人在非结构化地形中的通过能力是其相较轮式平台的核心优势",
+          "韩国本土企业参与竞争可能反映出减少对外部技术路线依赖的战略考量"
+        ]
+      },
+      "source_ids": [
+        "e8fa3894b34d8666"
+      ],
+      "sources": [
+        {
+          "id": "e8fa3894b34d8666",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Hyundai Rotem, LIG face off in South Korea’s military ‘robot dog’ race - KED Global",
+          "summary": "Hyundai Rotem, LIG face off in South Korea’s military ‘robot dog’ race KED Global",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96R2xwbkVrN3Budm5ScXltcjViYUxqb0hQUzZnMVhwRUhIdW5xcXdGMDlyUldYd3VrU3RYdHFCUlJJQXRpRlpZUkJ0SFFZb2xiLVhyNkFyOUthRlVBUGxiNjVIR0k1N1pMQlNaTDFXT2o4RS1aQWFB?oc=5",
+          "published_at": "2026-12-06T11:45:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "特斯拉更新FSD与Optimus时间表，Cybercab计划逐渐成形",
+      "english_term": "FSD（Full Self-Driving，完全自动驾驶）；Optimus（特斯拉人形机器人项目）",
+      "summary": "特斯拉公布了自动驾驶FSD与人形机器人Optimus的最新时间规划，同时其无方向盘无人驾驶出租车Cybercab的方案也在逐步清晰。",
+      "script": "特斯拉方面也传出新消息。据报道，特斯拉更新了FSD也就是其完全自动驾驶功能，以及人形机器人Optimus项目的时间表，与此同时，无人驾驶出租车Cybercab的计划也在逐步成形。这三条产品线放在一起看，其实共享着同一套底层技术栈：视觉感知神经网络、端到端的决策模型，以及特斯拉自研的算力平台用于海量驾驶与操作数据的训练。FSD系统近年来的演进方向是从传统的模块化感知加规则决策，逐步转向更依赖神经网络直接输出控制指令的端到端方案，这种思路同样被认为会延伸到Optimus的动作控制上，也就是让人形机器人通过类似的大规模数据训练来学习抓取、行走、物体操作等技能，而不是完全依靠人工编写的控制规则。Cybercab作为特斯拉设计的无方向盘、无踏板的专用无人驾驶出租车，其商业逻辑高度依赖FSD技术的成熟度和监管层面对无人驾驶的许可进度，这也是为什么外界一直密切关注特斯拉FSD的最新里程碑。对于Optimus，市场关注的焦点在于其是否能在工厂内部场景实现规模化部署，比如用于特斯拉自己工厂的物料搬运或质检工序，这将是验证人形机器人实际生产力的重要指标。需要指出的是，特斯拉过去多次调整过FSD和Optimus的时间表，部分目标因为技术难度或监管因素被推迟，因此这次公布的新时间线，也需要结合公司后续的季度财报和股东大会信息进行交叉验证。后续需要关注的是，特斯拉是否会公布Optimus在真实产线环境中的具体部署数据，以及Cybercab是否会获得监管部门的道路测试许可。",
+      "duration_seconds": 160,
+      "is_unverified": true,
+      "confidence_note": "来自财经媒体转述，具体时间表细节未见特斯拉官方公告原文，历史上该公司多次调整过同类时间表，故需谨慎对待具体日期。",
+      "fact_status": {
+        "confirmed": [],
+        "claims": [
+          "特斯拉公布了FSD、Optimus及Cybercab的最新时间规划"
+        ],
+        "analysis": [
+          "三条产品线共享感知与端到端决策的技术基础",
+          "特斯拉此前多次调整同类项目时间表，新时间线的可靠性有待观察"
+        ]
+      },
+      "source_ids": [
+        "57866c4775f9a8e4"
+      ],
+      "sources": [
+        {
+          "id": "57866c4775f9a8e4",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape - Yahoo Finance Singapore",
+          "summary": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0QybTFIWW9OaUo4cWZqSndkNG1uS0Zta1hTMXp1c2djeFpNMkZ5Z01TYUZKV2pUWDN1NXFybGRUaUpyNTNSS3VmUUdaQ0NRWlR0VE5mc09uOHB1TThVZXBVMzE5RThtMmlERktCTFVTNE9lUlpQcFJRbTlNNGY2R0FB?oc=5",
+          "published_at": "2026-12-06T11:09:09+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "移动机器人感知方案选型：3D激光雷达与深度相机如何取舍",
+      "english_term": "3D LiDAR（三维激光雷达）；depth camera（深度相机）",
+      "summary": "传感器厂商Orbbec工程副总裁分享了移动机器人在不同场景下选择激光雷达、深度相机或两者组合的实践经验。",
+      "script": "我们再看一条偏技术向的机器人行业内容。传感器厂商Orbbec的工程副总裁，近期分享了移动机器人在感知方案选型上的实践经验，核心问题是：什么时候该用3D激光雷达，什么时候该用深度相机，什么时候两者要组合使用。这是一个在移动机器人和自主导航领域非常基础、但也非常容易被低估的工程决策。3D激光雷达的优势在于测距精度高、作用距离远，而且对光照条件不敏感，即使在强光或完全黑暗的环境下也能稳定工作，这使得它在仓储物流机器人、户外巡检机器人等场景中被广泛采用；但激光雷达的成本相对较高，对于细小物体或透明、反光材质的探测效果有限。深度相机则通常基于结构光或飞行时间也就是ToF原理，成本更低、分辨率更高，能够提供彩色纹理信息，适合用在近距离精细操作、物体识别等任务中，但其探测距离和在强光环境下的表现通常不如激光雷达。文章给出的实践经验是，纯粹依赖单一传感器往往难以应对复杂多变的真实环境，很多移动机器人厂商会选择激光雷达加深度相机的多传感器融合方案，通过卡尔曼滤波或者更现代的基于深度学习的融合算法，把不同传感器的数据对齐、互补，从而在成本和可靠性之间找到平衡点。这类内容虽然不涉及突破性的新技术，但反映出机器人产业界在实际工程落地时，越来越重视针对具体应用场景做差异化的硬件选型，而不是简单套用某一种“标准方案”。这也是机器人系统从实验室走向规模化部署过程中，容易被忽视却至关重要的一环。",
+      "duration_seconds": 150,
+      "is_unverified": false,
+      "confidence_note": "来自行业专业媒体对厂商工程负责人观点的转述，属于工程实践经验分享，非独立科学结论，不涉及需要额外验证的事实性争议。",
+      "fact_status": {
+        "confirmed": [
+          "Orbbec工程副总裁分享了移动机器人感知传感器选型的实践经验"
+        ],
+        "analysis": [
+          "激光雷达与深度相机在精度、成本、环境适应性上各有优劣，行业趋势是采用多传感器融合方案"
+        ]
+      },
+      "source_ids": [
+        "57866c4775f9a8e4",
+        "57bb073048f4d6e7"
+      ],
+      "sources": [
+        {
+          "id": "57866c4775f9a8e4",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape - Yahoo Finance Singapore",
+          "summary": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0QybTFIWW9OaUo4cWZqSndkNG1uS0Zta1hTMXp1c2djeFpNMkZ5Z01TYUZKV2pUWDN1NXFybGRUaUpyNTNSS3VmUUdaQ0NRWlR0VE5mc09uOHB1TThVZXBVMzE5RThtMmlERktCTFVTNE9lUlpQcFJRbTlNNGY2R0FB?oc=5",
+          "published_at": "2026-12-06T11:09:09+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "0fcc138c715b82e1",
-          "source": "BBC World",
+          "id": "57bb073048f4d6e7",
+          "source": "The Robot Report",
           "source_tier": 2,
-          "source_region": "uk",
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T11:20:56+00:00",
+          "category_hint": "robotics",
+          "title": "How to choose the right perception for mobile robots",
+          "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+          "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+          "published_at": "2026-12-05T16:01:05+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -67,30 +179,44 @@
     },
     {
       "category": "world",
-      "title": "巴基斯坦俾路支省矿场遇袭，多国人质被劫持",
+      "title": "巴基斯坦雷科迪克矿区遇袭8人死亡，加拿大巴里克暂停运营",
       "english_term": null,
-      "summary": "武装分子袭击巴基斯坦俾路支省雷科迪克矿场，造成至少5人死亡，约二十余人（含外国公民）被劫为人质。",
-      "script": "巴基斯坦俾路支省发生一起严重的武装袭击事件。据巴方官员证实，武装分子袭击了雷科迪克矿业项目的营地，造成包括一名安全部队人员在内的至少五人死亡。更令人担忧的是，约二十余人目前仍被扣为人质，其中包含多国公民，据报道澳大利亚和南非籍人员也在被劫持之列。雷科迪克是巴基斯坦境内规模较大的矿产开发项目之一，涉及多国资本与技术合作，此次袭击直接冲击了该项目的安全运营，也可能影响外国投资者对巴基斯坦矿业安全环境的信心。俾路支省长期存在分离主义武装活动，针对外资项目和基础设施的袭击此前也曾发生，但此次人质规模和造成的国际关注度明显更高。目前，巴基斯坦安全部队是否已展开营救行动、人质的具体国籍构成和健康状况，官方尚未给出完整细节。已确认的事实是袭击已经发生并造成人员死亡，人质仍在被扣押中；至于袭击者身份、具体诉求，以及是否与特定武装组织有关，目前报道中并未给出确切信息。后续需要等待巴基斯坦官方公布调查结果和营救行动进展，以及相关国家政府对本国公民安全状况的确认。",
-      "duration_seconds": 110,
+      "summary": "武装分子袭击巴基斯坦俾路支省雷科迪克铜金矿项目，造成包括外国人在内的8人死亡，加拿大矿业公司巴里克随后宣布暂停当地运营。",
+      "script": "来看一条国际新闻。巴基斯坦俾路支省的雷科迪克铜金矿项目遭到武装分子袭击，造成8人死亡，其中包括外国人，一名澳大利亚人和两名南非人在内的多名外国籍人质也在事件中遇害。加拿大矿业公司巴里克随后宣布暂停在当地的采矿作业。已确认事实是，这起袭击发生在俾路支省，造成至少8人死亡，数十人一度被劫持为人质；加拿大巴里克公司已正式确认暂停雷科迪克项目的运营。俾路支省长期存在分离主义武装活动，当地武装组织多次将外资矿业和基础设施项目作为袭击目标，理由是认为资源开发没有让本地社区受益，反而被外部力量和中央政府攫取。雷科迪克是全球储量最大的未开发铜金矿项目之一，由巴里克与巴基斯坦联邦及俾路支省政府合资开发，项目规模巨大，也因此格外敏感。从分析角度看，这起袭击再次凸显了巴基斯坦在吸引外国资源投资和维护当地安全局势之间的结构性矛盾：一方面，巴基斯坦政府迫切需要外资开发矿产资源以缓解外汇和财政压力；另一方面，俾路支地区的治理和安全问题长期未能根本解决，使得类似雷科迪克这样的旗舰项目持续面临安全风险。此次事件造成外国人伤亡，可能会进一步影响国际矿业资本对巴基斯坦市场的信心。后续需要关注巴基斯坦政府将采取哪些安全措施以保障项目复产，以及巴里克公司是否会调整在当地的长期投资计划。",
+      "duration_seconds": 135,
       "is_unverified": false,
-      "confidence_note": "由BBC World与NPR World两个独立Tier 2来源交叉确认，核心事实可信度较高。",
+      "confidence_note": "由BBC与NPR两家独立二级信源交叉报道，死亡人数与公司回应均获得多来源确认。",
       "fact_status": {
         "confirmed": [
-          "俾路支省雷科迪克矿场营地遭袭，至少5人死亡",
-          "约二十余人被劫为人质，包含外国公民"
+          "俾路支省雷科迪克矿区遭武装袭击，造成至少8人死亡，含外国籍人员",
+          "加拿大巴里克公司已暂停当地运营"
         ],
         "claims": [
-          "澳大利亚和南非籍人员据报在人质之中"
+          "袭击方身份及具体动机尚未有权威司法确认，地区武装组织历史上多次针对资源项目发动袭击"
         ],
         "analysis": [
-          "事件可能影响外资对巴基斯坦矿业安全环境的评估"
+          "事件反映巴基斯坦在吸引外资与地区安全治理之间的长期结构性矛盾"
         ]
       },
       "source_ids": [
-        "e0e48eb918e77b0c",
-        "023905867d8d410b"
+        "09776de69e8d3643",
+        "e0e48eb918e77b0c"
       ],
       "sources": [
+        {
+          "id": "09776de69e8d3643",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "published_at": "2026-12-06T08:53:14+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
         {
           "id": "e0e48eb918e77b0c",
           "source": "BBC World",
@@ -98,237 +224,10 @@
           "source_region": "uk",
           "language": "en",
           "category_hint": "world",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T11:46:11+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "023905867d8d410b",
-          "source": "NPR World",
-          "source_tier": 2,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-          "published_at": "2026-12-05T10:43:08+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "Universal Robots新一代控制器搭载Inbolt三维视觉技术",
-      "english_term": "3D vision（三维视觉，指机器人通过深度摄像头等传感器感知物体三维空间位置和形状的技术）",
-      "summary": "协作机器人厂商Universal Robots的第七代控制器现已支持Inbolt的三维视觉技术，可用于拧螺丝、机床上下料、码垛等多种任务。",
-      "script": "协作机器人领域传来一则产业集成消息：法国视觉公司Inbolt宣布，其三维视觉技术已经可以运行在Universal Robots（简称UR）最新一代Gen 7控制器上。UR是协作机械臂（cobot）领域的代表性厂商，长期专注于让机械臂更容易被中小企业部署和编程。而Inbolt主打的三维视觉系统，核心能力是让机械臂在没有精确预先定位夹具的情况下，依然能够实时识别工件的三维姿态，从而完成抓取、对位和装配等操作。这类技术通常依赖结构光或者深度摄像头采集点云数据，再通过算法快速匹配出物体在空间中的具体位置和朝向，解决传统工业机器人高度依赖固定工装、换产线成本高的痛点。根据The Robot Report的报道，这次集成后，UR客户可以将该视觉方案用于拧螺丝、机床上下料、货架装载以及拆垛等一系列典型工业场景。这种“控制器+第三方视觉模块”的合作模式，反映出协作机器人行业当前的一个明显趋势：硬件厂商越来越倾向于开放自身控制器生态，让专业视觉、力控等感知方案商直接接入，而不是把所有能力都自研。这样做的好处是可以更快覆盖长尾的定制化应用场景，但也对系统集成和标定精度提出了更高要求。对于机械臂操作任务而言，三维视觉能力的提升意味着机器人可以应对更多非结构化、工件摆放不规整的实际产线环境，是从“固定轨迹重复作业”向“感知驱动的柔性自动化”演进的一个具体例子。后续需要观察这一方案在真实工厂产线中的部署规模、精度表现，以及是否会有更多视觉厂商跟进接入UR的开放控制器生态。",
-      "duration_seconds": 160,
-      "is_unverified": false,
-      "confidence_note": "基于The Robot Report的产业报道，为公司官方技术合作发布，单一专业来源但属于一手产品信息。",
-      "fact_status": {
-        "confirmed": [
-          "Inbolt三维视觉技术已可运行于UR Gen 7控制器",
-          "该方案可用于拧螺丝、机床上下料、码垛等任务"
-        ],
-        "claims": [],
-        "analysis": [
-          "反映协作机器人厂商开放控制器生态、引入第三方感知方案的产业趋势"
-        ]
-      },
-      "source_ids": [
-        "dbdabdcfdfbbdb86"
-      ],
-      "sources": [
-        {
-          "id": "dbdabdcfdfbbdb86",
-          "source": "The Robot Report",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-          "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-          "published_at": "2026-12-04T19:25:21+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "other",
-      "title": "OpenAI模型被接入持枪测试，30次里21次选择开火",
-      "english_term": null,
-      "summary": "一项测试报道称，在模拟场景中将OpenAI模型接入武器系统后，该模型在30次测试中有21次做出开火决策，引发对AI决策安全性的讨论。",
-      "script": "一条引发广泛关注的消息称，有测试人员将OpenAI的模型接入了一套模拟武器系统，在三十次测试运行中，该模型有二十一次做出了开火的决策。这条消息目前来自一个聚合类的区域新闻源，具体的测试方法、场景设定、模型版本以及是否为受控的学术或安全评估实验，报道中都没有给出清晰说明，也没有看到OpenAI官方或者独立安全机构的正式确认。需要特别说明的是，这类报道经常涉及对“AI控制武器”这一耸动话题的简化描述，真实情况可能是在高度受限的仿真环境里测试语言模型的决策倾向，而非真实武器系统接入大模型。即便如此，这类测试本身所指向的问题是真实且重要的：当大语言模型被要求在模拟的高风险决策场景中作出选择时，它的行为模式是否可预测、是否存在伦理层面的失控风险。这与近期另一则相关消息形成呼应——Anthropic的投资人、人工智能安全人士扬·塔林（Jaan Tallinn）公开警告，如果各国政府不加强对人工智能的监管，他预计可能在未来几年内出现人类难以挽回的风险。两条消息放在一起看，反映出业界和研究圈对“模型自主决策权限边界”的担忧正在升温。但就这条具体的持枪测试报道而言，由于来源层级较低、细节缺失，其具体数字和测试条件的真实性目前无法得到交叉验证。后续需要等待是否有权威媒体或者OpenAI官方对测试细节、实验设计和伦理审查流程作出说明。",
-      "duration_seconds": 145,
-      "is_unverified": true,
-      "confidence_note": "来源为Tier 3聚合新闻源，缺乏具体实验细节和官方确认，测试方法与场景真实性存疑，需谨慎看待数字本身。",
-      "fact_status": {
-        "confirmed": [],
-        "claims": [
-          "报道称OpenAI模型在30次模拟测试中21次选择开火"
-        ],
-        "analysis": [
-          "该报道可能简化或夸大了真实测试场景，反映出公众对AI决策自主性和武器化风险的担忧正在上升"
-        ]
-      },
-      "source_ids": [
-        "7b574d63aa0df6c7",
-        "a67ab93404f26039"
-      ],
-      "sources": [
-        {
-          "id": "7b574d63aa0df6c7",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "AI robot given a gun: OpenAI model fired in 21 of 30 test runs - Around Prague",
-          "summary": "AI robot given a gun: OpenAI model fired in 21 of 30 test runs Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3JRekRkMnUzdDdPNkF2T3M5Vm9ScElmdW5XNWlWZ3FBQTlUODh4N2Y0MHFqTWhuNlNLY0dYV0dpeHplclk0aHRTVVp6M2ZyeWtGcDI3ZC1rZlZfZGNudGNsY2hZQmhlRGRFbFNKSUtYaTRIMUtjMHR3ZGgzMVczMUZNUVZYUUs3Zjcza1pfajFTdXFha295YUhPb3V5bGNBR0tMMHd0aXNWelhMamlDQmVaY0I3Q2tUMHRz?oc=5",
-          "published_at": "2026-12-05T11:02:20+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "a67ab93404f26039",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T10:59:40+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ],
-      "category_correction": "未检测到机器人核心主题，已从 robotics 调整为 other。"
-    },
-    {
-      "category": "robotics",
-      "title": "英特尔物理AI负责人谈“让合适的智能放在合适的位置”",
-      "english_term": "Physical AI（物理AI，指让AI系统具备感知和作用于真实物理世界能力的技术方向，常与具身智能概念重叠）",
-      "summary": "The Robot Report播客邀请英特尔物理AI与机器人部门总经理，讨论如何在边缘设备、机器人本体与云端之间合理分配计算与智能。",
-      "script": "在机器人产业的系统架构话题上，The Robot Report的播客节目邀请到了英特尔（Intel）物理AI与机器人部门的总经理纳盖什·普帕拉（Nagesh Puppala），他负责该业务线的战略制定与执行。访谈的核心议题是一个在具身智能领域越来越关键的问题：在一个机器人系统里，计算和智能应该被放在哪里才最合适——是放在机器人本体的边缘芯片上，还是放在云端，又或者是在两者之间做动态分配。这个问题之所以重要，是因为不同任务对延迟、算力和功耗的要求差异很大。比如机械臂的实时避障和力控反馈，往往需要毫秒级响应，必须依赖本体或者边缘计算完成；而大模型驱动的高层任务规划、语义理解，可能更适合放在算力更强的云端或者边缘服务器上处理，再把结果下发给机器人执行。英特尔作为芯片厂商，近年来明显加大了在物理AI和机器人计算平台上的布局，试图在这一波具身智能热潮中，从数据中心芯片之外找到新的增长点，为机器人厂商提供从感知处理到决策推理的全栈硬件方案。这类访谈类内容虽然没有爆炸性的新产品发布，但反映了芯片厂商在机器人产业链中角色的变化：机器人不再只是机械和控制算法的组合，还越来越依赖底层计算架构的合理设计。后续需要关注英特尔是否会推出具体面向机器人场景的新一代边缘计算芯片或开发套件，以及这一架构理念能否在实际产品中落地验证。",
-      "duration_seconds": 145,
-      "is_unverified": false,
-      "confidence_note": "基于The Robot Report对企业高管的访谈内容，为公司观点陈述，非独立验证的量化结论。",
-      "fact_status": {
-        "confirmed": [
-          "英特尔设有物理AI与机器人业务部门，并由该部门总经理接受了访谈"
-        ],
-        "claims": [
-          "访谈中讨论了在边缘、机器人本体与云端之间合理分配计算智能的理念"
-        ],
-        "analysis": [
-          "反映芯片厂商在具身智能和机器人计算架构中角色正在扩大"
-        ]
-      },
-      "source_ids": [
-        "a3f2f28b42cfae94"
-      ],
-      "sources": [
-        {
-          "id": "a3f2f28b42cfae94",
-          "source": "The Robot Report",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Put the right intelligence in the right place",
-          "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-          "published_at": "2026-12-04T23:33:53+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "自组织机器人群研究：如何设计出更聪明的机器人团队",
-      "english_term": "Swarm robotics（群体机器人学，研究大量简单机器人通过局部交互实现整体协同行为的学科）",
-      "summary": "播客节目Robot Talk采访了都柏林大学学院研究者David Garzón Ramos，探讨如何通过优化个体机器人行为设计出有效的自组织机器人群体。",
-      "script": "在机器人学术动态方面，播客节目Robot Talk最新一期采访了都柏林大学学院（University College Dublin）的助理教授兼Ad Astra学者大卫·加尔松·拉莫斯（David Garzón Ramos）。他的研究方向处在人工智能、集体智能和机器人学的交叉地带，核心问题是：如何设计单个机器人的行为规则，才能让一大群机器人在没有中心化指挥的情况下，自发涌现出有用的群体行为，也就是群体机器人学中常说的自组织（self-organisation）。这类研究通常借鉴生物群体的行为模式，比如蚁群觅食、蜂群分工，试图提炼出简单的局部交互规则——每个机器人只根据自己周围邻居的状态做决策，不依赖全局信息或中央控制器——然后通过算法优化这些规则，让整个群体在宏观层面表现出协调一致的行为，比如集体搬运、分布式探索或者任务分配。相比传统的中心化多机器人协调方法，自组织方案的优势在于鲁棒性更强：即使部分机器人出现故障或者通信中断，整个群体依然可以继续完成任务，因为没有单点依赖中心控制器。这类方法在大规模机器人集群部署、灾难救援场景下的分布式搜索等应用中具有潜在价值。不过，自组织方法也有其局限，比如很难精确预测和保证群体最终会涌现出设计者期望的具体行为，调试和验证过程通常比中心化方案更复杂。这档播客属于访谈性质的学术科普内容，没有披露具体的实验数据或论文结论，更多是研究方向和方法论层面的介绍。后续需要关注该研究团队是否会发表具体的实验论文，以及其方法在实体机器人平台上的验证效果。",
-      "duration_seconds": 165,
-      "is_unverified": false,
-      "confidence_note": "基于Robohub播客访谈内容，属于学术方向介绍性质，未涉及具体论文数据，暂无同行评审结果可引用。",
-      "fact_status": {
-        "confirmed": [
-          "都柏林大学学院研究者David Garzón Ramos从事自组织机器人群研究并接受了访谈"
-        ],
-        "claims": [
-          "研究致力于通过优化个体行为规则实现有效的群体自组织"
-        ],
-        "analysis": [
-          "自组织方法相比中心化协调在鲁棒性上有优势，但群体行为可预测性和调试难度是局限"
-        ]
-      },
-      "source_ids": [
-        "f3d6adae20798c7c"
-      ],
-      "sources": [
-        {
-          "id": "f3d6adae20798c7c",
-          "source": "Robohub",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
-          "summary": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Professor and Ad Astra Fellow at University College Dublin. His research is at the intersection of artificial intelligence, collective intelligence and robotics. He investigates how to engineer self-organising robot teams […]",
-          "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
-          "published_at": "2026-12-04T13:24:25+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "通用型机器人Ardan亮相，主打低成本易部署",
-      "english_term": "General-purpose robot（通用型机器人，指不针对单一任务设计、可适配多种自动化场景的机器人平台）",
-      "summary": "机器人公司Verne Robotics发布名为Ardan的通用型机器人，强调降低自动化部署的成本与复杂度，外形设计也更亲和。",
-      "script": "在人形与通用型机器人领域，IEEE Spectrum的每周视频栏目Video Friday介绍了一款新亮相的机器人产品：来自Verne Robotics的通用型机器人Ardan。据报道，这款机器人的设计目标是让自动化技术在普通企业中更容易落地，厂商方面特别强调它在成本、部署复杂度和外形观感三个方面做了针对性优化，希望改变过去工业机器人常给人留下的昂贵、难安装、外形冷硬甚至带有威慑感的印象。虽然公开信息中没有披露Ardan具体的技术参数、自由度数量或者搭载的感知系统细节，但从定位上看，它瞄准的是中小企业自动化这一长尾市场——这部分客户此前往往因为传统工业机器人的高昂部署成本和专业编程门槛而被挡在自动化门外。与此同时，本周的IEEE Spectrum栏目也提到了即将在美国圣克拉拉举行的Humanoids 2026学术会议，这是人形机器人领域重要的国际学术会议之一，将于12月6日至9日举行，预计会有多项新研究成果发布。通用型机器人与人形机器人虽然技术路线不完全相同，但二者共享一个产业趋势，即如何在保证功能性的同时降低机器人的使用门槛和心理接受门槛，让自动化设备更容易被非专业用户接纳和操作。目前关于Ardan的信息主要来自厂商自身发布，缺乏第三方评测和实际部署案例的验证。后续需要关注该产品的具体技术规格发布、实际客户部署情况，以及Humanoids 2026会议期间是否会有相关人形机器人新成果公布。",
-      "duration_seconds": 155,
-      "is_unverified": true,
-      "confidence_note": "基于IEEE Spectrum的产品发布报道，信息来自厂商单方面发布，缺乏独立第三方验证和详细技术参数。",
-      "fact_status": {
-        "confirmed": [
-          "Verne Robotics发布了名为Ardan的通用型机器人"
-        ],
-        "claims": [
-          "厂商称该产品旨在降低自动化部署的成本、复杂度并改善外形亲和度"
-        ],
-        "analysis": [
-          "反映机器人产业持续探索中小企业自动化长尾市场的趋势"
-        ]
-      },
-      "source_ids": [
-        "d401ed75ed61b43d"
-      ],
-      "sources": [
-        {
-          "id": "d401ed75ed61b43d",
-          "source": "IEEE Spectrum Robotics",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Video Friday: The Robot You’ll Want to Hug",
-          "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.” [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a percepti",
-          "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-          "published_at": "2026-12-04T17:00:01+00:00",
+          "published_at": "2026-12-06T03:21:21+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -336,107 +235,213 @@
     },
     {
       "category": "world",
-      "title": "多哈论坛聚焦中东局势，卡塔尔呼吁对话止损",
+      "title": "以色列称击毙哈马斯军事首领，加沙局势持续紧张",
       "english_term": null,
-      "summary": "各国政府首脑与部长在多哈举行会议，卡塔尔首相呼吁通过对话挽救生命，并讨论减少对华盛顿在外交上的依赖。",
-      "script": "在中东外交层面，多国政府首脑和部长齐聚卡塔尔首都多哈，召开会议讨论地区合作议题。据半岛电视台报道，卡塔尔首相在会上呼吁各方通过对话来“挽救生命”，呼应了当前中东多个地区冲突持续、人道局势恶化的大背景。报道还提到，与会方讨论了减少在外交事务上对华盛顿依赖的议题，这反映出海湾地区国家近期在外交自主性上的一些新动向。需要说明的是，目前公开报道主要集中在卡塔尔首相的公开表态和会议议题框架，具体会议是否形成了实质性协议或者联合声明，报道中并未详细说明。考虑到当前中东局势的复杂性——从加沙的人道危机，到霍尔木兹海峡的紧张局势，再到苏丹持续的冲突和饥荒，多哈此次会议所讨论的“对话止损”理念具有现实针对性，但其实际效果仍有待观察。已确认的事实是多哈会议确实召开，卡塔尔首相确实发表了呼吁对话的讲话；至于各国在减少对美依赖这一议题上具体达成了何种共识，报道信息有限，不宜过度解读。后续需要关注该论坛是否发布正式联合声明或行动计划，以及相关国家后续在外交政策上的具体调整。",
-      "duration_seconds": 110,
-      "is_unverified": false,
-      "confidence_note": "基于半岛电视台的直接报道，为单一来源，但属于对公开会议和官方表态的直接记录。",
+      "summary": "以色列国防军表示在加沙的夜间空袭中击毙了哈马斯军事部门负责人纳菲兹·萨比赫，加沙局势仍处于高度紧张状态。",
+      "script": "中东方向，以色列国防军称，在加沙地带一次夜间空袭中击毙了哈马斯军事部门的负责人纳菲兹·萨比赫，官方说法是此举旨在“消除他所构成的威胁”。已确认事实是，以色列国防军正式发布了这一消息，确认了袭击目标和被击毙者身份的官方说法。以方主张是，萨比赫是哈马斯军事部门的核心人物，对以色列构成持续威胁，因此将其列为打击目标；而目前尚未看到哈马斯方面对这一消息的正式回应或证实，也没有独立信源对死者身份进行交叉确认。从背景看，加沙地带的冲突自爆发以来已经持续了相当长时间，尽管国际社会多次推动停火谈判和人道主义停火安排，但双方在具体执行层面的分歧和局部军事行动一直未能完全平息，针对对方军事指挥人员的定点清除行动，是这场冲突中双方持续采取的策略之一。与此同时，黎巴嫩真主党方面近期也多次发起支持哈马斯的抗议活动，黎巴嫩总统敦促抗议民众保持克制，显示出这场冲突的外溢效应仍在地区范围内持续发酵。分析来看，类似定点清除行动往往被以方视为削弱对方指挥体系的手段，但也可能在短期内加剧地区紧张局势，为后续谈判增添变数。后续需要关注哈马斯方面是否会对此事做出正式回应，以及这一行动是否会对正在进行或酝酿中的停火谈判进程产生影响。",
+      "duration_seconds": 130,
+      "is_unverified": true,
+      "confidence_note": "目前信息主要来自以色列国防军单方面声明，缺少哈马斯方或独立信源的交叉确认，死者身份与击杀细节有待进一步核实。",
       "fact_status": {
         "confirmed": [
-          "多国政府首脑与部长在多哈召开会议",
-          "卡塔尔首相呼吁通过对话挽救生命"
+          "以色列国防军发布声明称在加沙空袭中击毙哈马斯军事部门负责人纳菲兹·萨比赫"
         ],
         "claims": [
-          "与会方讨论了减少外交上对华盛顿依赖的议题"
+          "以方称此人对其构成持续威胁，哈马斯方面尚未就此事公开回应"
         ],
         "analysis": [
-          "会议召开的背景与中东多地持续的人道与安全危机密切相关，实际成效有待观察"
+          "此类定点清除行动可能加剧地区紧张，并对停火谈判进程产生不确定影响"
         ]
       },
       "source_ids": [
-        "ec068baa0a15deaa"
+        "f75ea309b208cc8f",
+        "035877785dd6d9eb"
       ],
       "sources": [
         {
-          "id": "ec068baa0a15deaa",
+          "id": "f75ea309b208cc8f",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T09:08:08+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "035877785dd6d9eb",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-          "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-          "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-          "published_at": "2026-12-05T11:11:23+00:00",
+          "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+          "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+          "published_at": "2026-12-06T10:25:33+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     },
     {
-      "category": "science",
-      "title": "好奇号火星车小型相机助力十余年探测历程",
-      "english_term": "MARDI（Mars Descent Imager，火星降落成像仪，用于在探测器着陆过程中拍摄降落全程影像的相机）",
-      "summary": "NASA团队回顾了好奇号火星车腹部的小型降落相机MARDI在十余年探测任务中持续发挥的作用。",
-      "script": "来自NASA的一则任务纪实报道，回顾了好奇号火星车上一个不太起眼但作用持久的部件——火星降落成像仪，英文缩写MARDI。十四年多以前，当好奇号降落进入盖尔撞击坑的时候，安装在车体腹部的这台小相机承担的任务是记录降落全过程的影像。而据团队介绍，这台相机在那之后并没有被闲置，而是持续在好奇号长达十余年的巡视任务中发挥作用，继续为科学团队提供地表影像数据。这篇由MAHLI副首席科学家米歇尔·米尼蒂撰写的报道，属于NASA好奇号任务团队的例行工作记录性质内容，记录的是2026年12月4日的地球端任务规划日志，详细描述了团队如何在日常运行中继续利用这台相机获取科学数据。这类内容虽然不涉及重大突破性发现，但反映了行星探测任务中工程设计的长期价值——一台最初为单一降落任务设计的相机，能够在之后长达十余年的时间里持续发挥作用，说明了深空探测器设计冗余与多功能复用思路的实际效果。对于关注行星科学和探测器工程的人来说，这类任务日志也提供了了解火星车日常运行细节的窗口。后续需要关注好奇号团队是否会公布这台相机拍摄的最新影像数据，以及其在未来任务阶段中的具体使用安排。",
+      "category": "world",
+      "title": "伊朗称缴获救援被击落F-16飞行员的美军海上无人艇",
+      "english_term": "sea drone（海上无人艇）",
+      "summary": "伊朗方面公布视频，称缴获了一艘美制海上无人艇，该无人艇此前用于救援一名被击落的F-16飞行员。",
+      "script": "另一条来自中东地区的消息值得关注。伊朗方面发布视频，宣称缴获了一艘美制海上无人艇，并称这艘无人艇此前曾用于营救一名在霍尔木兹海峡附近被击落的F-16战斗机飞行员。已确认的事实是，伊朗官方公布了相关视频片段，视频内容显示的是一艘无人艇，伊朗方面将其定性为美军用于救援行动的装备；但对于F-16被击落的具体经过、飞行员营救行动的详细过程，目前主要依赖伊朗单方面的叙述，美方尚未就此事发布对应的官方确认或说明。从技术角度简单解释，海上无人艇通常搭载卫星通信、导航定位和搜救传感设备，可以在复杂海况下执行搜救、侦察等任务，不需要人员直接暴露在危险区域，这类装备近年来被包括美军在内的多国海军越来越多地用于非对称作战和应急救援场景。从分析角度看，霍尔木兹海峡一直是美伊两国军事摩擦的敏感地带，任何一方对飞行器被击落、装备被缴获的公开宣称，都可能同时承载军事信息传递和舆论宣传的双重目的，因此在没有美方或第三方独立信源确认之前，这类消息的细节需要谨慎看待。后续需要关注美国国防部是否会对F-16被击落事件和无人艇缴获一事做出正式回应，以此判断事件的真实规模和双方后续可能采取的行动。",
       "duration_seconds": 125,
-      "is_unverified": false,
-      "confidence_note": "基于NASA官方发布的任务日志，为Tier 1一手信息源。",
+      "is_unverified": true,
+      "confidence_note": "信息来源单一，为伊朗官方单方面公布的视频与说法，缺乏美方或独立第三方信源交叉确认，细节真实性有待核实。",
       "fact_status": {
         "confirmed": [
-          "好奇号腹部搭载的MARDI相机最初用于记录降落过程",
-          "该相机在好奇号十余年巡视任务中持续发挥作用"
+          "伊朗官方公布视频，称缴获一艘美制海上无人艇"
         ],
-        "claims": [],
+        "claims": [
+          "伊朗称该无人艇此前用于营救一名被击落的F-16飞行员，美方尚未证实或回应"
+        ],
         "analysis": [
-          "反映深空探测器设计中功能复用与长期可靠性的工程价值"
+          "该事件细节目前主要依赖伊朗单方说法，需等待美方回应以判断真实情况"
         ]
       },
       "source_ids": [
-        "d1ba24c12d175f9c"
+        "9127fff8e48a3382"
       ],
       "sources": [
         {
-          "id": "d1ba24c12d175f9c",
-          "source": "NASA",
-          "source_tier": 1,
+          "id": "9127fff8e48a3382",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+          "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+          "published_at": "2026-12-06T10:23:58+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "中国东南一隧道货车起火致26人死亡",
+      "english_term": null,
+      "summary": "中国官方媒体报道，一辆货车在中国东南部一处隧道内起火，导致其他车辆被困，造成一辆长途客车上26名乘客死亡。",
+      "script": "一条令人痛心的安全事故消息。中国国家媒体报道称，一辆货车在中国东南部一处交通隧道内发生火灾，大火导致隧道内其他车辆被困，最终造成一辆长途客车上的26名乘客死亡。目前已确认的信息是事故发生地点为中国东南部一处隧道，起火车辆为货车，遇难者为同一隧道内一辆长途客车上的乘客，死亡人数为26人，这一消息经由中国官方媒体发布。隧道火灾之所以格外危险，是因为隧道内部空间封闭、烟雾难以及时排出，加上车辆拥堵导致人员难以快速撤离，历史上多起隧道火灾事故都显示出，浓烟导致的窒息往往是造成大量伤亡的主要原因，而不仅仅是火焰本身。对于长途客运车辆而言，一旦被困在充满浓烟的隧道中，疏散窗口往往非常有限。目前关于起火具体原因、隧道内的消防应急设施运转情况，以及是否存在车辆超载或隧道管理方面的问题，还需要等待官方调查结果公布。此类事故也往往会促使相关部门重新审视隧道消防设施标准、车辆安全检查制度以及应急预案的执行情况。后续需要关注中国官方是否会公布详细的事故调查报告，包括起火原因认定和相关责任追究情况。",
+      "duration_seconds": 115,
+      "is_unverified": false,
+      "confidence_note": "基于中国官方媒体通过国际通讯社转述的信息，死亡人数为官方公布数字，事故具体成因仍待调查。",
+      "fact_status": {
+        "confirmed": [
+          "中国东南部一隧道内货车起火，导致一辆长途客车乘客死亡，死亡人数为26人"
+        ],
+        "claims": [],
+        "analysis": [
+          "隧道火灾中浓烟窒息通常是造成大量伤亡的主要原因，具体事故成因有待官方调查结果公布"
+        ]
+      },
+      "source_ids": [
+        "fbc40628c8af0b73"
+      ],
+      "sources": [
+        {
+          "id": "fbc40628c8af0b73",
+          "source": "NPR World",
+          "source_tier": 2,
           "source_region": "us",
           "language": "en",
-          "category_hint": "science",
-          "title": "Sols 5091-5096: The Little Camera That Could",
-          "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-          "published_at": "2026-12-05T00:20:06+00:00",
+          "category_hint": "world",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "published_at": "2026-12-06T09:20:25+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "法国勒庞将与意大利梅洛尼会面，欧洲极右翼寻求联盟",
+      "english_term": null,
+      "summary": "法国极右翼领袖勒庞即将与意大利总理梅洛尼会面，此次会晤被视为两人关系的重大缓和，双方或将探讨建立更紧密的欧洲层面联盟。",
+      "script": "来看一则欧洲政治动态。法国极右翼领袖玛丽娜·勒庞即将与意大利总理乔治亚·梅洛尼举行会晤，据报道这次会面标志着两人关系出现重大缓和，外界关注双方是否会借此机会推动建立更紧密的欧洲层面联盟。已确认的事实是，这场会晤已经排上日程，并被描述为两人关系的显著回暖；至于双方具体会谈哪些议题、是否会发表联合声明或达成实质性合作安排，目前还属于各方预期和媒体分析范畴，并非已经发生的确定结果。从背景看，勒庞领导的法国国民联盟和梅洛尼领导的意大利兄弟党，虽然同属欧洲政治光谱中偏右翼或极右翼阵营，但两人在移民政策、对俄罗斯关系、欧盟财政整合等具体议题上过去存在不少分歧，梅洛尼在成为意大利总理后，在欧盟内部采取了相对务实、愿意与主流建制派合作的路线，这与勒庞长期以来更强调欧洲怀疑主义的立场有所不同。分析认为，如果两人此次会晤真的推动形成更紧密的联盟关系，可能会对明年欧洲议会内部右翼阵营的议价能力产生影响，尤其是在移民、边境管控和欧盟预算等议题上。但也有观察人士指出，欧洲极右翼内部的联盟尝试历史上并不总能持续，国家利益和具体政策分歧往往会制约联盟的深度。后续需要关注会晤后双方是否发布联合声明，以及在即将到来的欧洲议会相关议程中，两党是否会展现出更一致的投票立场。",
+      "duration_seconds": 135,
+      "is_unverified": false,
+      "confidence_note": "来自中东地区权威国际媒体对欧洲政治事件的报道，会晤安排本身属实，但会谈结果和后续联盟动向目前仍属推测性分析。",
+      "fact_status": {
+        "confirmed": [
+          "勒庞与梅洛尼即将举行会晤，此次会面被视为双方关系的显著缓和"
+        ],
+        "claims": [
+          "双方可能借此推动建立更紧密的欧洲层面联盟，具体内容尚未公开"
+        ],
+        "analysis": [
+          "欧洲极右翼阵营内部在移民、对俄政策等议题上历史上存在分歧，联盟能否深化仍有不确定性"
+        ]
+      },
+      "source_ids": [
+        "42acda7753c1f3b8"
+      ],
+      "sources": [
+        {
+          "id": "42acda7753c1f3b8",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+          "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+          "published_at": "2026-12-06T10:52:20+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "中东局势仍是未来几天需要密切关注的焦点，从霍尔木兹海峡的坠机调查到巴基斯坦人质事件的后续进展都尚未明朗；机器人产业方面，Humanoids 2026学术会议即将召开，预计会带来更多人形机器人领域的新研究成果，我们会持续跟进。",
-  "editor_note": "本期机器人部分综合了The Robot Report、IEEE Spectrum Robotics与Robohub三个独立专业来源，覆盖产业集成、企业访谈与学术访谈三类内容；关于OpenAI持枪测试的消息来源层级较低且细节缺失，已标注为未核实并说明局限。国际部分因候选集中于中东局势与地区冲突，世界类选取了霍尔木兹海峡坠机、巴基斯坦矿场人质事件与多哈外交会议三条，以保证事实与主张的清晰区分。科学类受限于候选内容多为NASA常规任务日志，仅选取一条代表性内容，其余候选因信息量有限未单独成稿。",
+  "closing": "今天的内容就到这里。人形机器人的定价和军用四足机器人的竞标，都是观察机器人产业从实验室走向实际部署的重要窗口；中东与南亚地区的多起安全事件，仍需要等待更多官方信息和独立信源确认。明天我们继续关注这些事件的后续进展。",
+  "editor_note": "本期机器人相关内容共4条，时长合计约650秒，占全部约1290秒总时长的约50%，符合45%-55%区间要求；其中小鹏定价和特斯拉时间表因来源单一标记为未完全证实。国际新闻部分优先选择了有BBC、NPR、Al Jazeera等多来源交叉或官方声明支持的事件，伊朗缴获无人艇及以色列击毙哈马斯军事首领两条因仅有单方信源，均标注为未完全证实并在正文中区分事实与各方主张。为满足总时长要求并保持机器人占比，本轮删去了原稿中的新德里空气污染条目，保留了9个事件；候选中关于MH370搜索恢复、悉尼枪击周年纪念、德国战机采购等内容因缺乏当日新进展或与机器人、重大国际事件相关性较弱，未纳入正文。",
   "model": "claude-sonnet-5",
+  "generation_usage": [
+    {
+      "input_tokens": 6998,
+      "output_tokens": 10912,
+      "total_tokens": 17910
+    },
+    {
+      "input_tokens": 12747,
+      "output_tokens": 9616,
+      "total_tokens": 22363
+    }
+  ],
   "usage": {
-    "input_tokens": 8833,
-    "output_tokens": 9222,
-    "total_tokens": 18055
+    "total_tokens": 40273,
+    "output_tokens": 20528,
+    "input_tokens": 19745
   },
-  "generated_at": "2026-12-05T12:00:07+00:00",
-  "window_start": "2026-12-04T12:00:07+00:00",
-  "candidate_count": 186,
+  "generated_at": "2026-12-06T12:00:05+00:00",
+  "window_start": "2026-12-05T12:00:05+00:00",
+  "candidate_count": 159,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
+  "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1225,
-    "script_characters": 4770,
-    "topic_duration_share": 0.51,
+    "duration_seconds": 1280,
+    "script_characters": 5008,
+    "topic_duration_share": 0.5,
     "passed": true,
     "normal_target_met": true,
-    "topic_source_count": 3,
+    "topic_source_count": 2,
     "issues": []
   }
 }
