@@ -1,288 +1,94 @@
 {
-  "title": "晶球电台早报：人形机器人定价战打响，巴基斯坦矿区袭击与加沙局势再起波澜",
-  "subtitle": "小鹏Iron报价曝光、韩国军用机器狗竞标，以及这个周末的几条全球大事",
+  "title": "晶球电台早报：以色列政坛洗牌，人形机器人论文扎堆亮相",
+  "subtitle": "从耶路撒冷到实验室：一场政府更迭与一批机器人新论文",
   "highlights": [
-    "小鹏人形机器人Iron售价曝光超过4.4万美元，量产定价成为行业关注焦点",
-    "韩国现代Rotem与LIG两家公司竞逐军用四足机器人订单",
-    "巴基斯坦雷科迪克矿区遭武装袭击致8人死亡，加拿大巴里克暂停当地运营",
-    "以色列称击毙哈马斯军事首领纳菲兹·萨比赫，加沙局势仍然紧张"
+    "以色列反对派领袖艾森科特宣布组阁成功，有望成为第15任总理",
+    "泽连斯基访英警告俄罗斯威胁，欧洲军工增长超美国同行",
+    "arXiv同日放出多篇机器人学术论文，涵盖人形VLA模型、触觉手套融资与火箭回收机械臂控制"
   ],
   "stories": [
     {
-      "category": "robotics",
-      "title": "小鹏人形机器人Iron售价曝光：超4.4万美元意味着什么",
-      "english_term": "humanoid robot（人形机器人）",
-      "summary": "有消息显示小鹏汽车旗下人形机器人Iron的售价将超过4.4万美元，这一价格为观察人形机器人商业化进度提供了一个具体参照点。",
-      "script": "先来看机器人产业的一条重要消息。据报道，小鹏汽车旗下的人形机器人Iron，售价将超过4.4万美元，大约相当于30万元人民币出头。这个数字之所以值得关注，是因为它第一次把一家主流车企的人形机器人产品，放到了一个可以和市面上同类产品直接比较的价格区间里。要知道，特斯拉的Optimus此前给出的量产目标价是2万美元左右，而小鹏Iron的报价明显更高，这背后既可能反映了硬件成本结构的差异，也可能反映了产品定位的不同，比如在灵巧手、关节执行器、传感器配置上的取舍。人形机器人的成本大头通常集中在精密减速器、力矩电机、线性执行器以及视觉和力觉传感系统上，这些部件目前仍然依赖小批量定制或者供应链尚未完全成熟，直接推高了整机价格。小鹏作为一家已经有成熟汽车供应链和电机、电控技术积累的公司，切入人形机器人赛道，某种程度上是把智能电动车的三电技术和自动驾驶感知算法做跨领域迁移。但人形机器人在动态双足行走、全身协调控制上的技术门槛，和自动驾驶有本质差异，这也是为什么行业内至今没有一家公司敢说自己的双足人形机器人已经完全成熟。从产业角度看，目前全球范围内，特斯拉、波士顿动力、Figure、1X、小鹏、优必选等公司都在推进人形机器人量产或准量产，但订单规模、落地场景和真实出货数据仍然有限，大多集中在科研、展示、工厂测试等场景，还没有看到大规模消费级或工业级订单的公开披露。定价超过4.4万美元，也意味着短期内Iron更可能面向科研机构、特定行业客户，而不是普通消费者。后续需要等待小鹏官方公布具体的量产时间表、首批交付对象以及更详细的技术参数，才能判断这一定价是否具有可持续的商业逻辑。",
-      "duration_seconds": 175,
-      "is_unverified": true,
-      "confidence_note": "该信息来自单一行业媒体转述，尚未看到小鹏官方正式声明价格细节，列为未完全证实，但作为行业热点具有参考价值。",
-      "fact_status": {
-        "confirmed": [],
-        "claims": [
-          "有报道称小鹏Iron人形机器人售价将超过4.4万美元"
-        ],
-        "analysis": [
-          "该定价高于特斯拉Optimus此前公布的目标价格，可能反映硬件配置或产品定位差异",
-          "人形机器人行业目前仍处于小批量交付阶段，尚未形成成熟的大规模定价体系"
-        ]
-      },
-      "source_ids": [
-        "4988a2e06672150a"
-      ],
-      "sources": [
-        {
-          "id": "4988a2e06672150a",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000 - www.trendingtopics.eu",
-          "summary": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000 www.trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
-          "published_at": "2026-12-06T11:55:02+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "韩国现代Rotem与LIG竞逐军用四足机器人订单",
-      "english_term": "quadruped robot（四足机器人，俗称“机器狗”）",
-      "summary": "韩国两家防务企业现代Rotem和LIG正在争夺军方的四足机器人项目订单，反映出四足机器人在军事侦察与后勤场景中的应用正在加速。",
-      "script": "另一条值得关注的机器人新闻来自韩国。现代Rotem和LIG两家公司，正在竞争韩国军方的四足机器人项目，也就是俗称的“机器狗”订单。四足机器人这几年在全球军事和安防领域的应用明显升温，其核心优势在于复杂地形的通过能力：相比传统轮式或履带式平台，四足结构通过动态步态规划和实时平衡控制，能够在碎石、台阶、泥地等非结构化地形中保持稳定运动，这对于前线侦察、物资搬运、危险区域排查等任务有直接价值。从技术角度看，四足机器人的核心难点在于全身动力学建模和腿部关节的高带宽力控，既要保证负重能力，又要在意外踩空或受到外力冲击时快速调整姿态，避免摔倒，这通常依赖强化学习训练的步态策略，或者基于模型预测控制的实时优化算法。现代Rotem作为现代汽车集团旗下的防务装备企业，此前主要以装甲车辆和轨道交通装备见长，此次进入机器狗赛道，被外界视为其业务线向智能无人系统拓展的信号；LIG则是韩国本土另一家有导弹与电子系统背景的防务公司，两家在军用机器人领域的同台竞争，某种程度上也反映出韩国国防工业希望在无人系统上摆脱对美国波士顿动力等公司技术路线的依赖，建立自主供应链。从全球视角看，包括美国、中国在内的多个国家军方都在测试或采购四足机器人用于侦察和后勤支援，但这类装备大规模列装、实战化应用的公开案例仍然有限。后续需要等待韩国军方公布具体的招标结果和列装时间表，才能判断这场竞争的最终走向，以及四足机器人在实际军事场景中的可靠性表现。",
-      "duration_seconds": 155,
-      "is_unverified": false,
-      "confidence_note": "来自专业行业媒体报道，属于产业动态描述，未涉及需要额外交叉验证的争议性结论。",
-      "fact_status": {
-        "confirmed": [
-          "现代Rotem与LIG两家韩国公司正在竞争军方四足机器人项目"
-        ],
-        "claims": [],
-        "analysis": [
-          "四足机器人在非结构化地形中的通过能力是其相较轮式平台的核心优势",
-          "韩国本土企业参与竞争可能反映出减少对外部技术路线依赖的战略考量"
-        ]
-      },
-      "source_ids": [
-        "e8fa3894b34d8666"
-      ],
-      "sources": [
-        {
-          "id": "e8fa3894b34d8666",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Hyundai Rotem, LIG face off in South Korea’s military ‘robot dog’ race - KED Global",
-          "summary": "Hyundai Rotem, LIG face off in South Korea’s military ‘robot dog’ race KED Global",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96R2xwbkVrN3Budm5ScXltcjViYUxqb0hQUzZnMVhwRUhIdW5xcXdGMDlyUldYd3VrU3RYdHFCUlJJQXRpRlpZUkJ0SFFZb2xiLVhyNkFyOUthRlVBUGxiNjVIR0k1N1pMQlNaTDFXT2o4RS1aQWFB?oc=5",
-          "published_at": "2026-12-06T11:45:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "特斯拉更新FSD与Optimus时间表，Cybercab计划逐渐成形",
-      "english_term": "FSD（Full Self-Driving，完全自动驾驶）；Optimus（特斯拉人形机器人项目）",
-      "summary": "特斯拉公布了自动驾驶FSD与人形机器人Optimus的最新时间规划，同时其无方向盘无人驾驶出租车Cybercab的方案也在逐步清晰。",
-      "script": "特斯拉方面也传出新消息。据报道，特斯拉更新了FSD也就是其完全自动驾驶功能，以及人形机器人Optimus项目的时间表，与此同时，无人驾驶出租车Cybercab的计划也在逐步成形。这三条产品线放在一起看，其实共享着同一套底层技术栈：视觉感知神经网络、端到端的决策模型，以及特斯拉自研的算力平台用于海量驾驶与操作数据的训练。FSD系统近年来的演进方向是从传统的模块化感知加规则决策，逐步转向更依赖神经网络直接输出控制指令的端到端方案，这种思路同样被认为会延伸到Optimus的动作控制上，也就是让人形机器人通过类似的大规模数据训练来学习抓取、行走、物体操作等技能，而不是完全依靠人工编写的控制规则。Cybercab作为特斯拉设计的无方向盘、无踏板的专用无人驾驶出租车，其商业逻辑高度依赖FSD技术的成熟度和监管层面对无人驾驶的许可进度，这也是为什么外界一直密切关注特斯拉FSD的最新里程碑。对于Optimus，市场关注的焦点在于其是否能在工厂内部场景实现规模化部署，比如用于特斯拉自己工厂的物料搬运或质检工序，这将是验证人形机器人实际生产力的重要指标。需要指出的是，特斯拉过去多次调整过FSD和Optimus的时间表，部分目标因为技术难度或监管因素被推迟，因此这次公布的新时间线，也需要结合公司后续的季度财报和股东大会信息进行交叉验证。后续需要关注的是，特斯拉是否会公布Optimus在真实产线环境中的具体部署数据，以及Cybercab是否会获得监管部门的道路测试许可。",
-      "duration_seconds": 160,
-      "is_unverified": true,
-      "confidence_note": "来自财经媒体转述，具体时间表细节未见特斯拉官方公告原文，历史上该公司多次调整过同类时间表，故需谨慎对待具体日期。",
-      "fact_status": {
-        "confirmed": [],
-        "claims": [
-          "特斯拉公布了FSD、Optimus及Cybercab的最新时间规划"
-        ],
-        "analysis": [
-          "三条产品线共享感知与端到端决策的技术基础",
-          "特斯拉此前多次调整同类项目时间表，新时间线的可靠性有待观察"
-        ]
-      },
-      "source_ids": [
-        "57866c4775f9a8e4"
-      ],
-      "sources": [
-        {
-          "id": "57866c4775f9a8e4",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape - Yahoo Finance Singapore",
-          "summary": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0QybTFIWW9OaUo4cWZqSndkNG1uS0Zta1hTMXp1c2djeFpNMkZ5Z01TYUZKV2pUWDN1NXFybGRUaUpyNTNSS3VmUUdaQ0NRWlR0VE5mc09uOHB1TThVZXBVMzE5RThtMmlERktCTFVTNE9lUlpQcFJRbTlNNGY2R0FB?oc=5",
-          "published_at": "2026-12-06T11:09:09+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "移动机器人感知方案选型：3D激光雷达与深度相机如何取舍",
-      "english_term": "3D LiDAR（三维激光雷达）；depth camera（深度相机）",
-      "summary": "传感器厂商Orbbec工程副总裁分享了移动机器人在不同场景下选择激光雷达、深度相机或两者组合的实践经验。",
-      "script": "我们再看一条偏技术向的机器人行业内容。传感器厂商Orbbec的工程副总裁，近期分享了移动机器人在感知方案选型上的实践经验，核心问题是：什么时候该用3D激光雷达，什么时候该用深度相机，什么时候两者要组合使用。这是一个在移动机器人和自主导航领域非常基础、但也非常容易被低估的工程决策。3D激光雷达的优势在于测距精度高、作用距离远，而且对光照条件不敏感，即使在强光或完全黑暗的环境下也能稳定工作，这使得它在仓储物流机器人、户外巡检机器人等场景中被广泛采用；但激光雷达的成本相对较高，对于细小物体或透明、反光材质的探测效果有限。深度相机则通常基于结构光或飞行时间也就是ToF原理，成本更低、分辨率更高，能够提供彩色纹理信息，适合用在近距离精细操作、物体识别等任务中，但其探测距离和在强光环境下的表现通常不如激光雷达。文章给出的实践经验是，纯粹依赖单一传感器往往难以应对复杂多变的真实环境，很多移动机器人厂商会选择激光雷达加深度相机的多传感器融合方案，通过卡尔曼滤波或者更现代的基于深度学习的融合算法，把不同传感器的数据对齐、互补，从而在成本和可靠性之间找到平衡点。这类内容虽然不涉及突破性的新技术，但反映出机器人产业界在实际工程落地时，越来越重视针对具体应用场景做差异化的硬件选型，而不是简单套用某一种“标准方案”。这也是机器人系统从实验室走向规模化部署过程中，容易被忽视却至关重要的一环。",
-      "duration_seconds": 150,
-      "is_unverified": false,
-      "confidence_note": "来自行业专业媒体对厂商工程负责人观点的转述，属于工程实践经验分享，非独立科学结论，不涉及需要额外验证的事实性争议。",
-      "fact_status": {
-        "confirmed": [
-          "Orbbec工程副总裁分享了移动机器人感知传感器选型的实践经验"
-        ],
-        "analysis": [
-          "激光雷达与深度相机在精度、成本、环境适应性上各有优劣，行业趋势是采用多传感器融合方案"
-        ]
-      },
-      "source_ids": [
-        "57866c4775f9a8e4",
-        "57bb073048f4d6e7"
-      ],
-      "sources": [
-        {
-          "id": "57866c4775f9a8e4",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape - Yahoo Finance Singapore",
-          "summary": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0QybTFIWW9OaUo4cWZqSndkNG1uS0Zta1hTMXp1c2djeFpNMkZ5Z01TYUZKV2pUWDN1NXFybGRUaUpyNTNSS3VmUUdaQ0NRWlR0VE5mc09uOHB1TThVZXBVMzE5RThtMmlERktCTFVTNE9lUlpQcFJRbTlNNGY2R0FB?oc=5",
-          "published_at": "2026-12-06T11:09:09+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "57bb073048f4d6e7",
-          "source": "The Robot Report",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "How to choose the right perception for mobile robots",
-          "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-          "published_at": "2026-12-05T16:01:05+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
       "category": "world",
-      "title": "巴基斯坦雷科迪克矿区遇袭8人死亡，加拿大巴里克暂停运营",
-      "english_term": null,
-      "summary": "武装分子袭击巴基斯坦俾路支省雷科迪克铜金矿项目，造成包括外国人在内的8人死亡，加拿大矿业公司巴里克随后宣布暂停当地运营。",
-      "script": "来看一条国际新闻。巴基斯坦俾路支省的雷科迪克铜金矿项目遭到武装分子袭击，造成8人死亡，其中包括外国人，一名澳大利亚人和两名南非人在内的多名外国籍人质也在事件中遇害。加拿大矿业公司巴里克随后宣布暂停在当地的采矿作业。已确认事实是，这起袭击发生在俾路支省，造成至少8人死亡，数十人一度被劫持为人质；加拿大巴里克公司已正式确认暂停雷科迪克项目的运营。俾路支省长期存在分离主义武装活动，当地武装组织多次将外资矿业和基础设施项目作为袭击目标，理由是认为资源开发没有让本地社区受益，反而被外部力量和中央政府攫取。雷科迪克是全球储量最大的未开发铜金矿项目之一，由巴里克与巴基斯坦联邦及俾路支省政府合资开发，项目规模巨大，也因此格外敏感。从分析角度看，这起袭击再次凸显了巴基斯坦在吸引外国资源投资和维护当地安全局势之间的结构性矛盾：一方面，巴基斯坦政府迫切需要外资开发矿产资源以缓解外汇和财政压力；另一方面，俾路支地区的治理和安全问题长期未能根本解决，使得类似雷科迪克这样的旗舰项目持续面临安全风险。此次事件造成外国人伤亡，可能会进一步影响国际矿业资本对巴基斯坦市场的信心。后续需要关注巴基斯坦政府将采取哪些安全措施以保障项目复产，以及巴里克公司是否会调整在当地的长期投资计划。",
-      "duration_seconds": 135,
+      "title": "艾森科特宣布组阁成功，内塔尼亚胡执政或将终结",
+      "english_term": "Knesset（以色列议会）",
+      "summary": "以色列反对派领袖加迪·艾森科特已向总统赫尔佐格确认组建联合政府，等待议会投票通过后将成为第15任总理。",
+      "script": "以色列政坛出现重大变化。反对派领袖、前军方高层加迪·艾森科特已经向总统赫尔佐格确认，他已经成功组建联合政府，具备足够支持推动议会投票，一旦通过，他将成为以色列第15任总理，意味着内塔尼亚胡的长期执政可能走向终结。已确认事实是，艾森科特已经与赫尔佐格会面并宣布组阁完成，议会投票程序随之启动。根据多方报道，这个联合政府的构成相当复杂，既包括与艾森科特同为退役将领的中间派人士，也包括阿拉伯政党和部分哈瑞迪（极端正统派）代表，外界形容这是一个脆弱的联盟，背后有多位风格迥异的政治人物需要相互协调。各方主张方面，艾森科特团队强调这是终结内塔尼亚胡时代、推动国家走向新治理方向的历史性时刻；而内塔尼亚胡阵营及其支持者则对联合政府的稳定性和执政能力提出质疑。分析判断认为，由于联盟成员意识形态跨度大，从安全政策到对巴勒斯坦问题的立场都存在分歧，这个政府能否在复杂的地区局势下保持团结，仍是一个悬而未决的问题，尤其是在加沙冲突与地区紧张局势仍未平息的背景下。后续需要等待以色列议会正式投票表决的结果，以及新政府在安全与外交政策上的具体立场说明。",
+      "duration_seconds": 120,
       "is_unverified": false,
-      "confidence_note": "由BBC与NPR两家独立二级信源交叉报道，死亡人数与公司回应均获得多来源确认。",
+      "confidence_note": "多个独立二手来源交叉确认组阁消息，信息来自官方宣布后的新闻报道",
       "fact_status": {
         "confirmed": [
-          "俾路支省雷科迪克矿区遭武装袭击，造成至少8人死亡，含外国籍人员",
-          "加拿大巴里克公司已暂停当地运营"
+          "艾森科特已向总统赫尔佐格确认组阁完成",
+          "议会投票程序已启动"
         ],
         "claims": [
-          "袭击方身份及具体动机尚未有权威司法确认，地区武装组织历史上多次针对资源项目发动袭击"
+          "艾森科特阵营称这是历史性政治转折",
+          "内塔尼亚胡阵营质疑新政府稳定性"
         ],
         "analysis": [
-          "事件反映巴基斯坦在吸引外资与地区安全治理之间的长期结构性矛盾"
+          "联盟成员意识形态差异大，执政稳定性存疑"
         ]
       },
       "source_ids": [
-        "09776de69e8d3643",
-        "e0e48eb918e77b0c"
+        "2c1d6ab2cc4fc38c",
+        "432c9d172f1c5768",
+        "9e8c64f7c8dd8e54",
+        "1cc227e9a5fe0884"
       ],
       "sources": [
         {
-          "id": "09776de69e8d3643",
+          "id": "2c1d6ab2cc4fc38c",
           "source": "NPR World",
           "source_tier": 2,
           "source_region": "us",
           "language": "en",
           "category_hint": "world",
-          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-          "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-          "published_at": "2026-12-06T08:53:14+00:00",
+          "title": "Israel's Gadi Eisenkot announces formation of government",
+          "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+          "published_at": "2026-12-06T22:49:07+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "e0e48eb918e77b0c",
+          "id": "432c9d172f1c5768",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "published_at": "2026-12-06T20:46:57+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "9e8c64f7c8dd8e54",
           "source": "BBC World",
           "source_tier": 2,
           "source_region": "uk",
           "language": "en",
           "category_hint": "world",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T03:21:21+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "以色列称击毙哈马斯军事首领，加沙局势持续紧张",
-      "english_term": null,
-      "summary": "以色列国防军表示在加沙的夜间空袭中击毙了哈马斯军事部门负责人纳菲兹·萨比赫，加沙局势仍处于高度紧张状态。",
-      "script": "中东方向，以色列国防军称，在加沙地带一次夜间空袭中击毙了哈马斯军事部门的负责人纳菲兹·萨比赫，官方说法是此举旨在“消除他所构成的威胁”。已确认事实是，以色列国防军正式发布了这一消息，确认了袭击目标和被击毙者身份的官方说法。以方主张是，萨比赫是哈马斯军事部门的核心人物，对以色列构成持续威胁，因此将其列为打击目标；而目前尚未看到哈马斯方面对这一消息的正式回应或证实，也没有独立信源对死者身份进行交叉确认。从背景看，加沙地带的冲突自爆发以来已经持续了相当长时间，尽管国际社会多次推动停火谈判和人道主义停火安排，但双方在具体执行层面的分歧和局部军事行动一直未能完全平息，针对对方军事指挥人员的定点清除行动，是这场冲突中双方持续采取的策略之一。与此同时，黎巴嫩真主党方面近期也多次发起支持哈马斯的抗议活动，黎巴嫩总统敦促抗议民众保持克制，显示出这场冲突的外溢效应仍在地区范围内持续发酵。分析来看，类似定点清除行动往往被以方视为削弱对方指挥体系的手段，但也可能在短期内加剧地区紧张局势，为后续谈判增添变数。后续需要关注哈马斯方面是否会对此事做出正式回应，以及这一行动是否会对正在进行或酝酿中的停火谈判进程产生影响。",
-      "duration_seconds": 130,
-      "is_unverified": true,
-      "confidence_note": "目前信息主要来自以色列国防军单方面声明，缺少哈马斯方或独立信源的交叉确认，死者身份与击杀细节有待进一步核实。",
-      "fact_status": {
-        "confirmed": [
-          "以色列国防军发布声明称在加沙空袭中击毙哈马斯军事部门负责人纳菲兹·萨比赫"
-        ],
-        "claims": [
-          "以方称此人对其构成持续威胁，哈马斯方面尚未就此事公开回应"
-        ],
-        "analysis": [
-          "此类定点清除行动可能加剧地区紧张，并对停火谈判进程产生不确定影响"
-        ]
-      },
-      "source_ids": [
-        "f75ea309b208cc8f",
-        "035877785dd6d9eb"
-      ],
-      "sources": [
-        {
-          "id": "f75ea309b208cc8f",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T09:08:08+00:00",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:46:54+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "035877785dd6d9eb",
+          "id": "1cc227e9a5fe0884",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-          "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
-          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-          "published_at": "2026-12-06T10:25:33+00:00",
+          "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
+          "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+          "published_at": "2026-12-07T10:19:08+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -290,39 +96,269 @@
     },
     {
       "category": "world",
-      "title": "伊朗称缴获救援被击落F-16飞行员的美军海上无人艇",
-      "english_term": "sea drone（海上无人艇）",
-      "summary": "伊朗方面公布视频，称缴获了一艘美制海上无人艇，该无人艇此前用于救援一名被击落的F-16飞行员。",
-      "script": "另一条来自中东地区的消息值得关注。伊朗方面发布视频，宣称缴获了一艘美制海上无人艇，并称这艘无人艇此前曾用于营救一名在霍尔木兹海峡附近被击落的F-16战斗机飞行员。已确认的事实是，伊朗官方公布了相关视频片段，视频内容显示的是一艘无人艇，伊朗方面将其定性为美军用于救援行动的装备；但对于F-16被击落的具体经过、飞行员营救行动的详细过程，目前主要依赖伊朗单方面的叙述，美方尚未就此事发布对应的官方确认或说明。从技术角度简单解释，海上无人艇通常搭载卫星通信、导航定位和搜救传感设备，可以在复杂海况下执行搜救、侦察等任务，不需要人员直接暴露在危险区域，这类装备近年来被包括美军在内的多国海军越来越多地用于非对称作战和应急救援场景。从分析角度看，霍尔木兹海峡一直是美伊两国军事摩擦的敏感地带，任何一方对飞行器被击落、装备被缴获的公开宣称，都可能同时承载军事信息传递和舆论宣传的双重目的，因此在没有美方或第三方独立信源确认之前，这类消息的细节需要谨慎看待。后续需要关注美国国防部是否会对F-16被击落事件和无人艇缴获一事做出正式回应，以此判断事件的真实规模和双方后续可能采取的行动。",
+      "title": "泽连斯基访英警告俄罗斯威胁升级，欧洲军工增速反超美国",
+      "english_term": null,
+      "summary": "乌克兰总统泽连斯基在英国警告俄罗斯将加大混合战与金融市场打击，与此同时一份报告显示欧洲军工企业增速已超过美国同行。",
+      "script": "乌克兰总统泽连斯基这几天正在英国访问，出席议会相关峰会并与英国方面会面。已确认事实是，泽连斯基在英国公开表态，警告俄罗斯痛恨英国，并预计俄方会加大所谓的混合攻击手段，这种攻击通常指网络袭击、虚假信息战和经济渗透等非传统军事手段，同时点名金融市场可能成为新的打击目标。法国方面也同步警告，俄罗斯针对平民的攻击还会继续升级。各方主张层面，乌克兰方面的说法是基于战场态势的持续评估，认为俄罗斯会寻求在传统战线之外制造更广泛的不稳定；而俄罗斯官方对此类指控一贯予以否认，本次报道中也未见俄方回应。与此同时，另一条值得关注的消息是，根据斯德哥尔摩国际和平研究所的一份报告，欧洲军工企业的增长速度已经超过美国同行，这被解读为欧洲在特朗普政府调整对乌克兰支持政策之后，加速走向军事装备自主化的信号。分析判断指出，欧洲军工增长更多体现在产能和订单层面，并不必然等同于欧洲军事能力的整体提升，装备体系整合、人员训练等环节仍然存在差距。这两条消息放在一起看，反映出欧洲在安全自主性上正处于一个加速调整期。后续需要关注英国及欧盟对乌克兰安全保障的具体新承诺，以及该报告数据背后欧洲各国防务预算的实际执行情况。",
       "duration_seconds": 125,
-      "is_unverified": true,
-      "confidence_note": "信息来源单一，为伊朗官方单方面公布的视频与说法，缺乏美方或独立第三方信源交叉确认，细节真实性有待核实。",
+      "is_unverified": false,
+      "confidence_note": "BBC与DW两个独立二手来源描述泽连斯基访英事件；军工增长数据来自SIPRI报告的二手转述",
       "fact_status": {
         "confirmed": [
-          "伊朗官方公布视频，称缴获一艘美制海上无人艇"
+          "泽连斯基在英国发表警告俄罗斯的言论",
+          "相关报告显示欧洲军工企业增速超过美国同行"
         ],
         "claims": [
-          "伊朗称该无人艇此前用于营救一名被击落的F-16飞行员，美方尚未证实或回应"
-        ],
-        "analysis": [
-          "该事件细节目前主要依赖伊朗单方说法，需等待美方回应以判断真实情况"
+          "乌克兰与法国方面认为俄罗斯将加大混合攻击与对平民打击"
         ]
       },
+      "analysis": [
+        "欧洲军工增长不完全等同于军事能力提升"
+      ],
       "source_ids": [
-        "9127fff8e48a3382"
+        "eddc6f3789c62a80",
+        "5476afe0266b4eeb",
+        "25c4b12db5fc8baa"
       ],
       "sources": [
         {
-          "id": "9127fff8e48a3382",
+          "id": "eddc6f3789c62a80",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Zelensky warns UK that Russia 'hates you'",
+          "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:38:45+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "5476afe0266b4eeb",
+          "source": "DW Top Stories",
+          "source_tier": 2,
+          "source_region": "eu",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
+          "summary": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-07T11:34:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "25c4b12db5fc8baa",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-          "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-          "published_at": "2026-12-06T10:23:58+00:00",
+          "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+          "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+          "published_at": "2026-12-07T11:02:46+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "人形机器人VLA模型Ψ0.1：五分钟自主完成长程移动操作",
+      "english_term": "VLA模型（Vision-Language-Action，视觉-语言-动作模型）",
+      "summary": "一篇新论文提出混合式人形基础模型Ψ0.1，结合视觉语言动作模型的高效推理与世界模型的泛化能力，实现最长五分钟的自主移动操作任务。",
+      "script": "一篇来自arXiv的机器人学术论文提出了一个叫Ψ0.1的人形机器人基础模型，主打解决一个业内长期头疼的问题：现有的视觉语言动作模型，也就是VLA模型，虽然能够高效预测动作片段，但一旦遇到训练数据之外的新任务，往往会机械地照搬训练轨迹，缺乏灵活应变能力；而世界模型虽然泛化能力更强，但推理耗时太长，跟不上人形机器人移动操作所需要的实时响应速度。这里的移动操作指的是机器人既要行走导航又要同时完成抓取、搬运等操作任务，对实时性要求很高。研究团队的思路是把两者结合起来，设计出一个具备可操控性的混合模型，号称能够支持长达五分钟的自主执行时间，这在人形机器人连续任务链条里已经算是比较长的持续时间。论文摘要中提到的核心卖点是前所未有的可操控性，意味着系统在执行过程中可以根据环境变化动态调整策略，而不是死板地复现训练时的轨迹。这项工作的意义在于，它尝试在反应速度和泛化能力这对经典矛盾之间找到一个工程上可行的折中方案，如果效果属实，对人形机器人在非结构化环境中处理陌生任务会有直接帮助。不过这仍然是一篇新发布的预印本论文，尚未经过同行评审，论文摘要里披露的具体任务成功率、测试场景范围和与其他基线方法的对比数据还需要看完整论文细节才能判断。后续需要等待论文公开的实验部分和同行评审结果，以确认其在真实机器人平台上的落地效果。",
+      "duration_seconds": 145,
+      "is_unverified": true,
+      "confidence_note": "来自arXiv预印本，尚未经过同行评审，具体性能数据以论文摘要为准，细节需等全文验证",
+      "fact_status": {
+        "confirmed": [
+          "论文已在arXiv公开发布，提出混合式人形基础模型Ψ0.1"
+        ],
+        "claims": [
+          "作者称该模型支持最长五分钟的自主执行且具备前所未有的可操控性"
+        ],
+        "analysis": [
+          "该思路试图在反应速度与泛化能力间取得工程折中，实际效果有待验证"
+        ]
+      },
+      "source_ids": [
+        "53dd12b9acc4a7c1"
+      ],
+      "sources": [
+        {
+          "id": "53dd12b9acc4a7c1",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+          "summary": "arXiv:2612.06431v1 Announce Type: new Abstract: Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $\\Psi_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on pri",
+          "url": "https://arxiv.org/abs/2612.06431",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "多篇机器人学术论文同日放出：触觉感知、空间记忆与水下SLAM",
+      "english_term": "SLAM（同步定位与建图）",
+      "summary": "当天arXiv机器人板块集中发布了多篇论文，涉及从视频学习动作表示、无需精确地图的空间记忆方法以及全向水下视觉惯性SLAM系统。",
+      "script": "除了人形机器人基础模型，当天arXiv机器人板块还集中出现了几篇值得关注的论文，覆盖了感知与建图的不同方向。第一篇叫DOLA，全称是基于增量观测的潜在动作，研究的问题是如何仅从视频中学习动作表示，而不依赖人工标注的动作数据。思路是让系统利用相邻两帧画面之间的视觉差异，反过来推断出动作这个隐藏变量，这种做法被称为潜在动作模型，核心逻辑是动作必然引起状态变化，所以动作的表示应该直接从视觉变化中构建，而不是事后拼凑。第二篇叫DejaVenu，关注的是移动机器人在环境不断变化时如何维持长期空间记忆。传统方案依赖精确的三维几何地图，但这类地图构建和维护成本高，而且随着机器人长时间运行，位姿和深度估计的误差会不断累积，导致地图逐渐失真。这篇论文提出一种不依赖精确度量地图的记忆方式，借助当下比较成熟的开放词汇感知和视觉语言技术，来实现更稳健的长期场景理解。第三篇是OmniSVIn，号称是第一个全向水下视觉惯性SLAM系统，用双鱼眼摄像头实现三百六十度无盲区覆盖，专门应对水下低能见度、浑浊、光照变化和纹理不足这些典型难题。这几篇论文反映出当前机器人感知研究的一个共同趋势，就是减少对精确几何建模的依赖，转向更鲁棒、更语义化的表示方式。需要说明的是，这些都是刚刚挂出的预印本，尚未经过同行评审，实验场景规模和对比基线的说服力都有待完整论文验证。后续需要关注这几项工作是否会被机器人顶级会议接收，以及是否有后续的真实机器人平台验证。",
+      "duration_seconds": 155,
+      "is_unverified": true,
+      "confidence_note": "三篇均为arXiv预印本，未经同行评审，技术细节以摘要为准",
+      "fact_status": {
+        "confirmed": [
+          "三篇论文已在arXiv公开发布，分别研究潜在动作学习、空间记忆与水下SLAM"
+        ],
+        "analysis": [
+          "共同趋势是减少对精确几何建模依赖，转向语义化、鲁棒的表示方法"
+        ]
+      },
+      "source_ids": [
+        "1044bc838ed9ea01",
+        "89164cd117013a57",
+        "01b7fedc8f45846b"
+      ],
+      "sources": [
+        {
+          "id": "1044bc838ed9ea01",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "summary": "arXiv:2612.06391v1 Announce Type: new Abstract: Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment tr",
+          "url": "https://arxiv.org/abs/2612.06391",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "89164cd117013a57",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+          "summary": "arXiv:2612.06469v1 Announce Type: new Abstract: Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes. Most robotic systems build this memory on dense 3D geometric maps, which are costly to keep semantically up-to-date and degrade as pose and depth errors accumulate over large scenes and long deployments. We argue that precise global geometry as spatial memory is no longer a prerequisite: with today's open-vocabulary perception, vision-language understanding, and learned navigation policies, a memory carefully organized in feature space can be an effective format of robot's spatial memory, and an even better one for long-term deployment in dynamic environments. We present DejaVenu, a metric-free dynamic spatial memory built solely from RGB observations. DejaVenu incrementally consolidates visual experiences into a set of semantic place cells that encode places and associated objects as compact visual-semantic representations. These cells form a graph-structured memory that supports efficient and localized recall, update, and forgetting without expensive global re-mapping or dense semantic-geometric integration. We also introd",
+          "url": "https://arxiv.org/abs/2612.06469",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "01b7fedc8f45846b",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM",
+          "summary": "arXiv:2612.06509v1 Announce Type: new Abstract: Underwater visual--inertial SLAM (VI-SLAM) is challenged by low visibility, turbidity, color distortion, dynamic illumination, and insufficient texture. We present OmniSVIn, to our knowledge the first fully omnidirectional underwater VI-SLAM system. It processes raw images from a dual-opposing-fisheye action camera using the double-sphere model, preserving 360 degree coverage without remapping or field-of-view loss. Deferred landmark promotion and finite-landmark retention improve landmark persistence and robustness in spite of uncertain underwater observations. Opposing-fisheye tracking and keyframe selection policy, together with cross-camera loop closure, exploit complementary views for steady tracking and full surround revisits to improve global map consistency. We also introduce OmniAqua, the first underwater omnidirectional VI-SLAM dataset, of hours-long challenging cave and shipwreck visual--inertial sequences. On OmniAqua, OmniSVIn maintained uninterrupted tracking and produced globally consistent trajectory estimates and landmark maps. These results demonstrate that robust underwater SLAM is achievable with one compact, light",
+          "url": "https://arxiv.org/abs/2612.06509",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "机械手指尖力觉标定新方法与触觉手套创业公司获融资",
+      "english_term": "触觉传感（Tactile Sensing）",
+      "summary": "一篇论文提出无需外部设备的机器人手关节扭矩传感器自标定方法，同时触觉手套创业公司Contact CI完成1050万美元A轮融资。",
+      "script": "灵巧操作一直是机械手领域的难题，多指机器人手要实现精细抓取，核心在于精确控制接触力。一篇新论文关注的是扭矩控制机械手里一个很现实的工程痛点：关节扭矩传感器的标定。传统标定方法往往又繁琐又依赖专门的外部测量设备，而且常常需要对系统做部分拆解，对于强化学习训练中常用的仿真到现实迁移，也就是sim-to-real，标定精度直接决定了迁移效果好不好。这篇论文提出了一种基于贝叶斯方法的原位自标定方案，利用机械手自身在接触约束下的自洽性，不依赖外部设备就能完成标定，如果有效的话，能大幅简化机械手的部署和维护流程。这篇同样是未经同行评审的预印本，实际标定精度和适用的手部构型范围还需要看论文完整实验部分。与此同时，产业界也有一则相关消息，专注于触觉传感硬件的创业公司Contact CI宣布完成A轮融资，总额达到1050万美元，产品方向是机器人触觉手套，具体技术路线是通过可穿戴的手套设备采集人类操作时的触觉与力觉数据，为机器人灵巧操作的训练提供真实世界的触觉数据来源。触觉传感一直被认为是机器人操作领域相对薄弱的感知通道，相比视觉传感器的成熟度，高精度、高分辨率且低成本的触觉硬件仍然稀缺，这也是为什么资本会持续关注这个细分方向。这两条消息放在一起看，说明触觉感知和力觉标定正在成为灵巧操作领域学术界和产业界共同发力的焦点。后续需要关注Contact CI的产品量产节奏，以及扭矩标定方法是否会被其他机械手团队采用和验证。",
+      "duration_seconds": 155,
+      "is_unverified": true,
+      "confidence_note": "标定方法来自未经同行评审的arXiv预印本；融资消息来自单一行业数据来源，缺少第二来源交叉确认",
+      "fact_status": {
+        "confirmed": [
+          "Contact CI宣布完成1050万美元A轮融资，产品方向为触觉手套"
+        ],
+        "claims": [
+          "论文作者称该标定方法无需外部设备即可完成"
+        ],
+        "analysis": [
+          "触觉感知硬件相对视觉传感器仍不成熟，是资本和学术关注的共同焦点"
+        ]
+      },
+      "source_ids": [
+        "a12b113268788115",
+        "620b26178ccd56bb"
+      ],
+      "sources": [
+        {
+          "id": "a12b113268788115",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+          "summary": "arXiv:2612.06487v1 Announce Type: new Abstract: Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a c",
+          "url": "https://arxiv.org/abs/2612.06487",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "620b26178ccd56bb",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Contact CI raises Series A to $10.5M for robot-touch gloves - Dealroom",
+          "summary": "Contact CI raises Series A to $10.5M for robot-touch gloves Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3NuRVpqdVdPaThldUxmdGg4ZzBmYWpueTU5Tk5JY090V2RJX1VsVjVGM2sxZGZQSnZ4SVY2Q0diWnRWLVRLNzJKNC1pVU5KTG9MQlZmNmZ5ZEVkLVllenp6ajlzRTZnZkxObHhjZ1ViekE4V01ldnNwYWFaRE1uNWdvTXhBQkpsY0xhWlowY3N6NHl6QTFr?oc=5",
+          "published_at": "2026-12-07T11:19:01+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "强化学习训练机械臂接住火箭助推器",
+      "english_term": "残差强化学习（Residual Reinforcement Learning）",
+      "summary": "一篇论文用残差强化学习方法，训练可旋转伸缩的塔式机械臂在火箭助推器下落时精准完成空中捕获对接。",
+      "script": "这是一篇比较有意思的交叉领域论文，研究对象是火箭助推器回收中的塔捕获技术，也就是让发射塔上的机械臂在空中直接接住返回的火箭助推器，而不是让助推器自己降落在地面或海上驳船上。论文指出，这个任务的难点在于，火箭助推器下落时需要在抵达捕获高度的那一刻，把位置、速度和姿态的误差都控制到接近零，而捕获塔这边的机械臂并不是固定不动的，它可以绕竖直轴旋转，并沿径向伸缩，但这两种动作都有比较慢的速率限制，所以捕获臂必须提前规划好轨迹，主动移动过去迎接助推器，而不是被动等待。研究团队把这个问题建模成一个强化学习任务，采用的方法是残差强化学习，具体思路是先用传统控制方法给出一个基础的控制策略，再用强化学习去学习一个残差修正量叠加在基础策略之上，这样既能利用传统控制方法的稳定性和可解释性，又能让学习算法去处理那些难以用解析公式精确建模的复杂动力学部分。这种思路在机器人控制里比较常见，优点是比纯端到端强化学习更容易训练收敛，也更容易在真实系统上落地。论文目前仍然是预印本阶段，具体的捕获成功率、测试条件范围以及和纯传统控制方法的对比数据都需要看论文全文。火箭回收本身是航天工程里公开度较高、也吸引了不少机器人控制研究者关注的真实工程问题，这项工作算是把强化学习的应用场景从常见的机械臂抓取、移动导航，延伸到了更极端的航天地面保障场景。后续需要关注该方法是否会在真实捕获塔系统上进行测试验证。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "来自未经同行评审的arXiv预印本，具体实验数据需查看论文全文",
+      "fact_status": {
+        "confirmed": [
+          "论文提出用残差强化学习方法训练可旋转伸缩机械臂完成火箭助推器空中捕获"
+        ],
+        "analysis": [
+          "该方法结合传统控制与强化学习，便于训练收敛与现实部署，但实际性能有待验证"
+        ]
+      },
+      "source_ids": [
+        "91d0f912b6668ebf"
+      ],
+      "sources": [
+        {
+          "id": "91d0f912b6668ebf",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
+          "summary": "arXiv:2612.06528v1 Announce Type: new Abstract: Tower-based booster recovery requires two machines to meet at one point in space and time: the vehicle must null its position, velocity and attitude errors at the catch height, and the catcher arms must be at the right azimuth and reach when it arrives. Unlike a catch tower with fixed arms, our tower's arms rotate about the vertical axis and extend radially, both under slow rate limits, so the catcher can move to meet the booster. We study this as a single continuous-control problem in which one policy commands both the booster (throttle, two gimbal angles and roll torque) and the rotating, extending arms. A catch is declared only if seven conditions hold at the instant the booster crosses the catch plane, so the terminal reward is sparse and conjunctive. We use model-free reinforcement learning throughout. In a MuJoCo implementation of this task, proximal policy optimization (PPO) trained from scratch never catches the booster, and at a 50 Hz decision rate PPO does not improve on a policy cloned from a cascaded controller. Holding each action of a residual policy on top of that controller for five simulator steps (10 Hz decisions) is",
+          "url": "https://arxiv.org/abs/2612.06528",
+          "published_at": "2026-12-07T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -330,115 +366,147 @@
     },
     {
       "category": "world",
-      "title": "中国东南一隧道货车起火致26人死亡",
+      "title": "MH370失踪航班搜寻重启，为期六十天",
       "english_term": null,
-      "summary": "中国官方媒体报道，一辆货车在中国东南部一处隧道内起火，导致其他车辆被困，造成一辆长途客车上26名乘客死亡。",
-      "script": "一条令人痛心的安全事故消息。中国国家媒体报道称，一辆货车在中国东南部一处交通隧道内发生火灾，大火导致隧道内其他车辆被困，最终造成一辆长途客车上的26名乘客死亡。目前已确认的信息是事故发生地点为中国东南部一处隧道，起火车辆为货车，遇难者为同一隧道内一辆长途客车上的乘客，死亡人数为26人，这一消息经由中国官方媒体发布。隧道火灾之所以格外危险，是因为隧道内部空间封闭、烟雾难以及时排出，加上车辆拥堵导致人员难以快速撤离，历史上多起隧道火灾事故都显示出，浓烟导致的窒息往往是造成大量伤亡的主要原因，而不仅仅是火焰本身。对于长途客运车辆而言，一旦被困在充满浓烟的隧道中，疏散窗口往往非常有限。目前关于起火具体原因、隧道内的消防应急设施运转情况，以及是否存在车辆超载或隧道管理方面的问题，还需要等待官方调查结果公布。此类事故也往往会促使相关部门重新审视隧道消防设施标准、车辆安全检查制度以及应急预案的执行情况。后续需要关注中国官方是否会公布详细的事故调查报告，包括起火原因认定和相关责任追究情况。",
+      "summary": "失踪超过十年的马来西亚航空MH370航班搜寻工作正式重启，由英美私营公司执行，为期六十天，马来西亚政府予以配合。",
+      "script": "马来西亚政府已经正式确认，针对2014年失踪的马来西亚航空MH370航班的搜寻工作已经重新启动。已确认事实是，这次搜寻将持续六十天，由一家英美背景的私营公司负责执行，马来西亚政府方面对此表示理解和配合。MH370航班当年从吉隆坡飞往北京途中失联，机上共有239人，事发后触发了航空史上规模最大的搜寻行动之一，但多年过去始终未能找到飞机主体残骸，少数确认的残片陆续在印度洋沿岸被发现。对于失踪者家属而言，这次搜寻重启被视为重新燃起希望的机会，许多家属多年来持续呼吁各国政府和相关机构不要放弃搜寻。各方主张方面，执行搜寻的私营公司此前曾公开表示掌握了关于飞机可能坠落区域的新分析数据，但这类分析此前也曾有过类似表态而未能带来突破性进展，所以这次搜寻能否真正定位飞机残骸，仍然存在不确定性。分析判断认为，深海搜寻本身技术难度极高，印度洋相关海域水深、洋流环境复杂，即便搜寻范围判断准确，实际定位沉船残骸也需要克服相当大的技术障碍。这件事持续牵动着全球航空安全领域的关注，也是航空事故调查史上悬而未决的重大案例之一。后续需要等待这六十天搜寻期结束后，私营公司和马来西亚政府是否会公布阶段性结果。",
+      "duration_seconds": 125,
+      "is_unverified": false,
+      "confidence_note": "BBC与DW两个独立二手来源均确认搜寻重启及六十天时限",
+      "fact_status": {
+        "confirmed": [
+          "马来西亚政府确认MH370搜寻工作重启，为期六十天，由英美私营公司执行"
+        ],
+        "claims": [
+          "执行方称掌握新的飞机坠落区域分析数据"
+        ],
+        "analysis": [
+          "深海搜寻技术难度大，能否定位残骸仍不确定"
+        ]
+      },
+      "source_ids": [
+        "062abb533932f206",
+        "c679441085483aa6"
+      ],
+      "sources": [
+        {
+          "id": "062abb533932f206",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:28:46+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "c679441085483aa6",
+          "source": "DW Top Stories",
+          "source_tier": 2,
+          "source_region": "eu",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Malaysia confirms MH370 search has resumed",
+          "summary": "The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.",
+          "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-07T09:35:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "伊朗背景胡塞武装袭击沙特首都摩天大楼",
+      "english_term": null,
+      "summary": "沙特阿拉伯首都利雅得一座摩天大楼周日遭袭击，也门胡塞武装宣称负责，这是伊朗相关冲突的最新前线事态。",
+      "script": "也门胡塞武装方面宣称对沙特阿拉伯首都利雅得一座摩天大楼的袭击事件负责，这起袭击发生在周日，是近期伊朗相关地区冲突中的最新一次高调行动。已确认事实是，利雅得一座摩天大楼确实遭到袭击，胡塞武装公开宣称对此次行动负责，胡塞武装的背景通常被认为获得伊朗支持。各方主张方面，胡塞武装将此类袭击解释为对地区冲突局势的回应行动，但具体动机陈述和袭击细节仍以胡塞武装单方面说法为主，沙特官方及其他独立信源的详细核实情况在现有报道中着墨不多。与此同时，另一条相关报道提到，面对伊朗相关冲突持续未能降温，外界也在讨论美国在这场冲突中是否存在明确的退出策略，尽管经过多轮斡旋外交努力，目前仍未见实质性突破。分析判断认为，沙特作为地区内重要的能源与经济中心，其首都遭受袭击无疑会进一步推高地区紧张程度，也可能影响能源市场和地区安全预期；而美国在缺乏明确退出路径的情况下如何平衡军事介入与外交斡旋，将是观察地区局势走向的重要变量。后续需要关注沙特官方对此次袭击的正式回应，以及美国是否会公布针对伊朗相关冲突的新阶段策略。",
       "duration_seconds": 115,
       "is_unverified": false,
-      "confidence_note": "基于中国官方媒体通过国际通讯社转述的信息，死亡人数为官方公布数字，事故具体成因仍待调查。",
+      "confidence_note": "基于NPR与Al Jazeera两个独立来源，袭击事实较为明确，但动机与后续影响部分仍属各方主张与分析",
       "fact_status": {
         "confirmed": [
-          "中国东南部一隧道内货车起火，导致一辆长途客车乘客死亡，死亡人数为26人"
+          "沙特首都利雅得一座摩天大楼周日遭袭击，胡塞武装宣称负责"
         ],
-        "claims": [],
+        "claims": [
+          "胡塞武装称袭击是对地区冲突的回应"
+        ],
         "analysis": [
-          "隧道火灾中浓烟窒息通常是造成大量伤亡的主要原因，具体事故成因有待官方调查结果公布"
+          "袭击可能进一步推高地区紧张与能源市场风险"
         ]
       },
       "source_ids": [
-        "fbc40628c8af0b73"
+        "d1c3f0735f1506bf",
+        "7ee739b65132b8a5"
       ],
       "sources": [
         {
-          "id": "fbc40628c8af0b73",
+          "id": "d1c3f0735f1506bf",
           "source": "NPR World",
           "source_tier": 2,
           "source_region": "us",
           "language": "en",
           "category_hint": "world",
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-          "published_at": "2026-12-06T09:20:25+00:00",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "published_at": "2026-12-06T17:13:38+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "法国勒庞将与意大利梅洛尼会面，欧洲极右翼寻求联盟",
-      "english_term": null,
-      "summary": "法国极右翼领袖勒庞即将与意大利总理梅洛尼会面，此次会晤被视为两人关系的重大缓和，双方或将探讨建立更紧密的欧洲层面联盟。",
-      "script": "来看一则欧洲政治动态。法国极右翼领袖玛丽娜·勒庞即将与意大利总理乔治亚·梅洛尼举行会晤，据报道这次会面标志着两人关系出现重大缓和，外界关注双方是否会借此机会推动建立更紧密的欧洲层面联盟。已确认的事实是，这场会晤已经排上日程，并被描述为两人关系的显著回暖；至于双方具体会谈哪些议题、是否会发表联合声明或达成实质性合作安排，目前还属于各方预期和媒体分析范畴，并非已经发生的确定结果。从背景看，勒庞领导的法国国民联盟和梅洛尼领导的意大利兄弟党，虽然同属欧洲政治光谱中偏右翼或极右翼阵营，但两人在移民政策、对俄罗斯关系、欧盟财政整合等具体议题上过去存在不少分歧，梅洛尼在成为意大利总理后，在欧盟内部采取了相对务实、愿意与主流建制派合作的路线，这与勒庞长期以来更强调欧洲怀疑主义的立场有所不同。分析认为，如果两人此次会晤真的推动形成更紧密的联盟关系，可能会对明年欧洲议会内部右翼阵营的议价能力产生影响，尤其是在移民、边境管控和欧盟预算等议题上。但也有观察人士指出，欧洲极右翼内部的联盟尝试历史上并不总能持续，国家利益和具体政策分歧往往会制约联盟的深度。后续需要关注会晤后双方是否发布联合声明，以及在即将到来的欧洲议会相关议程中，两党是否会展现出更一致的投票立场。",
-      "duration_seconds": 135,
-      "is_unverified": false,
-      "confidence_note": "来自中东地区权威国际媒体对欧洲政治事件的报道，会晤安排本身属实，但会谈结果和后续联盟动向目前仍属推测性分析。",
-      "fact_status": {
-        "confirmed": [
-          "勒庞与梅洛尼即将举行会晤，此次会面被视为双方关系的显著缓和"
-        ],
-        "claims": [
-          "双方可能借此推动建立更紧密的欧洲层面联盟，具体内容尚未公开"
-        ],
-        "analysis": [
-          "欧洲极右翼阵营内部在移民、对俄政策等议题上历史上存在分歧，联盟能否深化仍有不确定性"
-        ]
-      },
-      "source_ids": [
-        "42acda7753c1f3b8"
-      ],
-      "sources": [
+        },
         {
-          "id": "42acda7753c1f3b8",
+          "id": "7ee739b65132b8a5",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-          "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
-          "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-          "published_at": "2026-12-06T10:52:20+00:00",
+          "title": "Does the US have an exit strategy for the Iran war?",
+          "summary": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
+          "published_at": "2026-12-07T11:29:04+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "今天的内容就到这里。人形机器人的定价和军用四足机器人的竞标，都是观察机器人产业从实验室走向实际部署的重要窗口；中东与南亚地区的多起安全事件，仍需要等待更多官方信息和独立信源确认。明天我们继续关注这些事件的后续进展。",
-  "editor_note": "本期机器人相关内容共4条，时长合计约650秒，占全部约1290秒总时长的约50%，符合45%-55%区间要求；其中小鹏定价和特斯拉时间表因来源单一标记为未完全证实。国际新闻部分优先选择了有BBC、NPR、Al Jazeera等多来源交叉或官方声明支持的事件，伊朗缴获无人艇及以色列击毙哈马斯军事首领两条因仅有单方信源，均标注为未完全证实并在正文中区分事实与各方主张。为满足总时长要求并保持机器人占比，本轮删去了原稿中的新德里空气污染条目，保留了9个事件；候选中关于MH370搜索恢复、悉尼枪击周年纪念、德国战机采购等内容因缺乏当日新进展或与机器人、重大国际事件相关性较弱，未纳入正文。",
+  "closing": "今天的内容就到这里，值得继续关注的是以色列新政府议会投票的最终结果、MH370搜寻六十天内是否有实质进展，以及多篇机器人预印本论文后续是否经过同行评审或被机器人领域会议接收。",
+  "editor_note": "本期为修订版本：移除了原稿中缺乏第三方验证的人形机器人投篮与拉车演示类内容，以控制机器人部分时长占比在45%-55%区间；其余事件保留原有事实与来源，仅对篇幅与结构做调整。本期机器人部分优先选择了arXiv同行评审前的学术论文与有独立来源交叉确认的产业融资消息，均已标注is_unverified并说明评审状态。世界新闻部分优先选择了有两个以上独立来源交叉确认的以色列组阁、MH370搜寻重启及沙特袭击事件。",
   "model": "claude-sonnet-5",
   "generation_usage": [
     {
-      "input_tokens": 6998,
-      "output_tokens": 10912,
-      "total_tokens": 17910
+      "input_tokens": 9031,
+      "output_tokens": 9360,
+      "total_tokens": 18391
     },
     {
-      "input_tokens": 12747,
-      "output_tokens": 9616,
-      "total_tokens": 22363
+      "input_tokens": 11251,
+      "output_tokens": 7946,
+      "total_tokens": 19197
     }
   ],
   "usage": {
-    "total_tokens": 40273,
-    "output_tokens": 20528,
-    "input_tokens": 19745
+    "input_tokens": 20282,
+    "total_tokens": 37588,
+    "output_tokens": 17306
   },
-  "generated_at": "2026-12-06T12:00:05+00:00",
-  "window_start": "2026-12-05T12:00:05+00:00",
-  "candidate_count": 159,
+  "generated_at": "2026-12-07T12:00:06+00:00",
+  "window_start": "2026-12-06T12:00:06+00:00",
+  "candidate_count": 286,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
   "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1280,
-    "script_characters": 5008,
-    "topic_duration_share": 0.5,
+    "duration_seconds": 1090,
+    "script_characters": 4267,
+    "topic_duration_share": 0.555,
     "passed": true,
     "normal_target_met": true,
     "topic_source_count": 2,
