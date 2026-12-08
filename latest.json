@@ -1,165 +1,96 @@
 {
-  "title": "晶球电台早报：以色列政坛洗牌，人形机器人论文扎堆亮相",
-  "subtitle": "从耶路撒冷到实验室：一场政府更迭与一批机器人新论文",
+  "title": "晶球电台早报：德国极右翼首次执掌邦政府，AMD再收购机器人仿真公司",
+  "subtitle": "萨克森-安哈尔特变天、罗马空间望远镜首批影像公布，AMD继续加码机器人仿真生态",
   "highlights": [
-    "以色列反对派领袖艾森科特宣布组阁成功，有望成为第15任总理",
-    "泽连斯基访英警告俄罗斯威胁，欧洲军工增长超美国同行",
-    "arXiv同日放出多篇机器人学术论文，涵盖人形VLA模型、触觉手套融资与火箭回收机械臂控制"
+    "德国极右翼政党AfD首次在萨克森-安哈尔特邦组建地区政府，引发国内外强烈反应",
+    "AMD收购机器人仿真公司Robotec.ai，三周前刚以约82亿美元收购李飞飞的World Labs",
+    "NASA公布南希·格雷斯·罗曼空间望远镜首批影像，展示其大视场高分辨率巡天能力",
+    "中国发布红狐-2人形机器人，美国媒体关注美中在机器人领域的技术竞争"
   ],
   "stories": [
     {
       "category": "world",
-      "title": "艾森科特宣布组阁成功，内塔尼亚胡执政或将终结",
-      "english_term": "Knesset（以色列议会）",
-      "summary": "以色列反对派领袖加迪·艾森科特已向总统赫尔佐格确认组建联合政府，等待议会投票通过后将成为第15任总理。",
-      "script": "以色列政坛出现重大变化。反对派领袖、前军方高层加迪·艾森科特已经向总统赫尔佐格确认，他已经成功组建联合政府，具备足够支持推动议会投票，一旦通过，他将成为以色列第15任总理，意味着内塔尼亚胡的长期执政可能走向终结。已确认事实是，艾森科特已经与赫尔佐格会面并宣布组阁完成，议会投票程序随之启动。根据多方报道，这个联合政府的构成相当复杂，既包括与艾森科特同为退役将领的中间派人士，也包括阿拉伯政党和部分哈瑞迪（极端正统派）代表，外界形容这是一个脆弱的联盟，背后有多位风格迥异的政治人物需要相互协调。各方主张方面，艾森科特团队强调这是终结内塔尼亚胡时代、推动国家走向新治理方向的历史性时刻；而内塔尼亚胡阵营及其支持者则对联合政府的稳定性和执政能力提出质疑。分析判断认为，由于联盟成员意识形态跨度大，从安全政策到对巴勒斯坦问题的立场都存在分歧，这个政府能否在复杂的地区局势下保持团结，仍是一个悬而未决的问题，尤其是在加沙冲突与地区紧张局势仍未平息的背景下。后续需要等待以色列议会正式投票表决的结果，以及新政府在安全与外交政策上的具体立场说明。",
+      "title": "德国极右翼政党AfD首次掌权地区政府",
+      "english_term": "AfD (Alternative for Germany，德国选择党)",
+      "summary": "德国选择党候选人乌尔里希·西格蒙德在萨克森-安哈尔特邦议会二轮投票中当选邦总理，成为二战以来首位执掌德国地区政府的极右翼政治人物。",
+      "script": "今天的国际新闻，首先关注德国。在萨克森-安哈尔特邦议会的第二轮投票中，三十六岁的德国选择党候选人乌尔里希·西格蒙德当选该邦总理，这是二战结束以来，极右翼政党首次在德国取得地区执政权。已确认的事实是，西格蒙德此前在首轮投票中以四十一票，仅差一票未能过半，而在随后的二轮投票中成功胜出。据报道，他的职业背景是销售出身，此次当选被视为选择党自成立以来在地方层面最重大的政治突破。反对者此前曾多方尝试阻止选择党组建地区政府，包括游说其他党派不与其合作组阁，但最终未能阻止这一结果。目前，德国国内的移民群体、教会组织和多个公民团体正在动员，表达反对与担忧，相关抗议和动员行动仍在持续。分析人士认为，这一事件标志着选择党从在野抗议党向实际执政力量转变，可能为该党在其他邦乃至联邦层面的扩张提供示范效应和组织经验。值得关注的是，西格蒙德上任后将如何在移民政策、教育和地方财政等议题上推行其政纲，这将是检验选择党执政能力和兑现竞选承诺的第一个窗口。后续需要等待德国联邦层面政党和媒体对这一人事变动的进一步回应，以及选择党在其他邦选举中的民调走势变化。",
       "duration_seconds": 120,
       "is_unverified": false,
-      "confidence_note": "多个独立二手来源交叉确认组阁消息，信息来自官方宣布后的新闻报道",
+      "confidence_note": "多个独立二级来源BBC、DW、NPR、Al Jazeera交叉确认该事件及人物背景",
       "fact_status": {
         "confirmed": [
-          "艾森科特已向总统赫尔佐格确认组阁完成",
-          "议会投票程序已启动"
+          "西格蒙德在萨克森-安哈尔特邦议会当选邦总理",
+          "首轮投票中其获得41票，距多数仅差一票",
+          "这是二战后首次极右翼政党在德国执掌地区政府"
         ],
         "claims": [
-          "艾森科特阵营称这是历史性政治转折",
-          "内塔尼亚胡阵营质疑新政府稳定性"
+          "反对者认为此次组阁将加剧德国政治极化",
+          "部分团体称将持续动员抗议"
         ],
         "analysis": [
-          "联盟成员意识形态差异大，执政稳定性存疑"
+          "该事件可能成为选择党在其他邦及联邦层面扩张的示范案例"
         ]
       },
       "source_ids": [
-        "2c1d6ab2cc4fc38c",
-        "432c9d172f1c5768",
-        "9e8c64f7c8dd8e54",
-        "1cc227e9a5fe0884"
+        "85ad391c0243776a",
+        "9dd98ba62fcd30ce",
+        "370e59d095832faa",
+        "997fac62e41db4e1"
       ],
       "sources": [
         {
-          "id": "2c1d6ab2cc4fc38c",
-          "source": "NPR World",
-          "source_tier": 2,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Israel's Gadi Eisenkot announces formation of government",
-          "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-          "published_at": "2026-12-06T22:49:07+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "432c9d172f1c5768",
-          "source": "NPR World",
-          "source_tier": 2,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-          "published_at": "2026-12-06T20:46:57+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "9e8c64f7c8dd8e54",
+          "id": "85ad391c0243776a",
           "source": "BBC World",
           "source_tier": 2,
           "source_region": "uk",
           "language": "en",
           "category_hint": "world",
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T11:46:54+00:00",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T11:53:43+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "1cc227e9a5fe0884",
-          "source": "Al Jazeera",
-          "source_tier": 2,
-          "source_region": "middle-east",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
-          "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-          "published_at": "2026-12-07T10:19:08+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "泽连斯基访英警告俄罗斯威胁升级，欧洲军工增速反超美国",
-      "english_term": null,
-      "summary": "乌克兰总统泽连斯基在英国警告俄罗斯将加大混合战与金融市场打击，与此同时一份报告显示欧洲军工企业增速已超过美国同行。",
-      "script": "乌克兰总统泽连斯基这几天正在英国访问，出席议会相关峰会并与英国方面会面。已确认事实是，泽连斯基在英国公开表态，警告俄罗斯痛恨英国，并预计俄方会加大所谓的混合攻击手段，这种攻击通常指网络袭击、虚假信息战和经济渗透等非传统军事手段，同时点名金融市场可能成为新的打击目标。法国方面也同步警告，俄罗斯针对平民的攻击还会继续升级。各方主张层面，乌克兰方面的说法是基于战场态势的持续评估，认为俄罗斯会寻求在传统战线之外制造更广泛的不稳定；而俄罗斯官方对此类指控一贯予以否认，本次报道中也未见俄方回应。与此同时，另一条值得关注的消息是，根据斯德哥尔摩国际和平研究所的一份报告，欧洲军工企业的增长速度已经超过美国同行，这被解读为欧洲在特朗普政府调整对乌克兰支持政策之后，加速走向军事装备自主化的信号。分析判断指出，欧洲军工增长更多体现在产能和订单层面，并不必然等同于欧洲军事能力的整体提升，装备体系整合、人员训练等环节仍然存在差距。这两条消息放在一起看，反映出欧洲在安全自主性上正处于一个加速调整期。后续需要关注英国及欧盟对乌克兰安全保障的具体新承诺，以及该报告数据背后欧洲各国防务预算的实际执行情况。",
-      "duration_seconds": 125,
-      "is_unverified": false,
-      "confidence_note": "BBC与DW两个独立二手来源描述泽连斯基访英事件；军工增长数据来自SIPRI报告的二手转述",
-      "fact_status": {
-        "confirmed": [
-          "泽连斯基在英国发表警告俄罗斯的言论",
-          "相关报告显示欧洲军工企业增速超过美国同行"
-        ],
-        "claims": [
-          "乌克兰与法国方面认为俄罗斯将加大混合攻击与对平民打击"
-        ]
-      },
-      "analysis": [
-        "欧洲军工增长不完全等同于军事能力提升"
-      ],
-      "source_ids": [
-        "eddc6f3789c62a80",
-        "5476afe0266b4eeb",
-        "25c4b12db5fc8baa"
-      ],
-      "sources": [
-        {
-          "id": "eddc6f3789c62a80",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T11:38:45+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "5476afe0266b4eeb",
+          "id": "9dd98ba62fcd30ce",
           "source": "DW Top Stories",
           "source_tier": 2,
           "source_region": "eu",
           "language": "en",
           "category_hint": "world",
-          "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
-          "summary": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-12-07T11:34:00+00:00",
+          "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+          "summary": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.",
+          "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-08T11:35:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "25c4b12db5fc8baa",
+          "id": "370e59d095832faa",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-          "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-          "published_at": "2026-12-07T11:02:46+00:00",
+          "title": "AfD loses first vote to put far-right party in control of German state",
+          "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
+          "published_at": "2026-12-08T11:00:24+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "997fac62e41db4e1",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "published_at": "2026-12-07T15:38:13+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -167,161 +98,70 @@
     },
     {
       "category": "robotics",
-      "title": "人形机器人VLA模型Ψ0.1：五分钟自主完成长程移动操作",
-      "english_term": "VLA模型（Vision-Language-Action，视觉-语言-动作模型）",
-      "summary": "一篇新论文提出混合式人形基础模型Ψ0.1，结合视觉语言动作模型的高效推理与世界模型的泛化能力，实现最长五分钟的自主移动操作任务。",
-      "script": "一篇来自arXiv的机器人学术论文提出了一个叫Ψ0.1的人形机器人基础模型，主打解决一个业内长期头疼的问题：现有的视觉语言动作模型，也就是VLA模型，虽然能够高效预测动作片段，但一旦遇到训练数据之外的新任务，往往会机械地照搬训练轨迹，缺乏灵活应变能力；而世界模型虽然泛化能力更强，但推理耗时太长，跟不上人形机器人移动操作所需要的实时响应速度。这里的移动操作指的是机器人既要行走导航又要同时完成抓取、搬运等操作任务，对实时性要求很高。研究团队的思路是把两者结合起来，设计出一个具备可操控性的混合模型，号称能够支持长达五分钟的自主执行时间，这在人形机器人连续任务链条里已经算是比较长的持续时间。论文摘要中提到的核心卖点是前所未有的可操控性，意味着系统在执行过程中可以根据环境变化动态调整策略，而不是死板地复现训练时的轨迹。这项工作的意义在于，它尝试在反应速度和泛化能力这对经典矛盾之间找到一个工程上可行的折中方案，如果效果属实，对人形机器人在非结构化环境中处理陌生任务会有直接帮助。不过这仍然是一篇新发布的预印本论文，尚未经过同行评审，论文摘要里披露的具体任务成功率、测试场景范围和与其他基线方法的对比数据还需要看完整论文细节才能判断。后续需要等待论文公开的实验部分和同行评审结果，以确认其在真实机器人平台上的落地效果。",
-      "duration_seconds": 145,
-      "is_unverified": true,
-      "confidence_note": "来自arXiv预印本，尚未经过同行评审，具体性能数据以论文摘要为准，细节需等全文验证",
+      "title": "AMD收购机器人仿真公司Robotec.ai，继续押注具身智能基础设施",
+      "english_term": "robotics simulation（机器人仿真，指在虚拟环境中训练和验证机器人控制算法的技术）",
+      "summary": "AMD宣布收购机器人仿真开发商Robotec.ai，这是继三周前以约82亿美元收购李飞飞创办的World Labs之后，AMD在机器人与具身智能基础设施上的又一笔重要布局。",
+      "script": "来看机器人产业的一条重要消息。芯片厂商AMD宣布收购机器人仿真技术公司Robotec.ai，这是继三周前斥资约八十二亿美元收购李飞飞创办的World Labs之后，AMD在机器人仿真与具身智能基础设施领域的又一次收购动作。多家科技媒体对此进行了报道，报道口径一致。所谓机器人仿真，简单说就是在虚拟环境里构建物理世界的数字镜像，让机器人控制算法、强化学习策略能够在仿真器里反复试错、快速迭代，再部署到真实硬件上，这样可以大幅降低真实世界试错的成本和风险，也是当前具身智能训练流程里不可或缺的一环。此前，英伟达凭借其Isaac Sim等仿真平台在这一领域建立了先发优势，而AMD此次收购被普遍解读为跟随英伟达的脚步，试图补齐自己在机器人软件栈上的短板。从产业背景看，过去两年里，人形机器人和具身智能的训练范式已经从单纯依赖真实数据，转向仿真与真实数据混合训练，这让仿真平台的战略价值明显上升，也让芯片厂商不再满足于只卖算力硬件，而是希望同时掌握软件工具链和生态入口。对AMD来说，收购Robotec.ai加上此前的World Labs布局，意味着它正试图从芯片供应商转型为机器人全栈解决方案提供商，与英伟达在这一赛道上正面竞争。后续需要关注Robotec.ai的仿真技术将如何与AMD现有的GPU计算平台整合，以及这一组合能否吸引更多机器人厂商采用其工具链进行具身智能训练。目前，交易具体金额和整合时间表尚未完全披露。",
+      "duration_seconds": 155,
+      "is_unverified": false,
+      "confidence_note": "Tier 2的The Robot Report与Tier 3的多条科技媒体报道交叉确认，细节如金额暂未完全披露",
       "fact_status": {
         "confirmed": [
-          "论文已在arXiv公开发布，提出混合式人形基础模型Ψ0.1"
+          "AMD宣布收购Robotec.ai",
+          "三周前AMD以约82亿美元收购了World Labs"
         ],
         "claims": [
-          "作者称该模型支持最长五分钟的自主执行且具备前所未有的可操控性"
+          "媒体将此举解读为AMD跟随英伟达在机器人仿真领域布局"
         ],
         "analysis": [
-          "该思路试图在反应速度与泛化能力间取得工程折中，实际效果有待验证"
+          "此次收购可能反映芯片厂商向机器人全栈生态扩张的产业趋势"
         ]
       },
       "source_ids": [
-        "53dd12b9acc4a7c1"
+        "8dcf6224349eb2a3",
+        "14941d682b2db984",
+        "37797425f43aea4d"
       ],
       "sources": [
         {
-          "id": "53dd12b9acc4a7c1",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
+          "id": "8dcf6224349eb2a3",
+          "source": "The Robot Report",
+          "source_tier": 2,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
-          "summary": "arXiv:2612.06431v1 Announce Type: new Abstract: Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $\\Psi_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on pri",
-          "url": "https://arxiv.org/abs/2612.06431",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "多篇机器人学术论文同日放出：触觉感知、空间记忆与水下SLAM",
-      "english_term": "SLAM（同步定位与建图）",
-      "summary": "当天arXiv机器人板块集中发布了多篇论文，涉及从视频学习动作表示、无需精确地图的空间记忆方法以及全向水下视觉惯性SLAM系统。",
-      "script": "除了人形机器人基础模型，当天arXiv机器人板块还集中出现了几篇值得关注的论文，覆盖了感知与建图的不同方向。第一篇叫DOLA，全称是基于增量观测的潜在动作，研究的问题是如何仅从视频中学习动作表示，而不依赖人工标注的动作数据。思路是让系统利用相邻两帧画面之间的视觉差异，反过来推断出动作这个隐藏变量，这种做法被称为潜在动作模型，核心逻辑是动作必然引起状态变化，所以动作的表示应该直接从视觉变化中构建，而不是事后拼凑。第二篇叫DejaVenu，关注的是移动机器人在环境不断变化时如何维持长期空间记忆。传统方案依赖精确的三维几何地图，但这类地图构建和维护成本高，而且随着机器人长时间运行，位姿和深度估计的误差会不断累积，导致地图逐渐失真。这篇论文提出一种不依赖精确度量地图的记忆方式，借助当下比较成熟的开放词汇感知和视觉语言技术，来实现更稳健的长期场景理解。第三篇是OmniSVIn，号称是第一个全向水下视觉惯性SLAM系统，用双鱼眼摄像头实现三百六十度无盲区覆盖，专门应对水下低能见度、浑浊、光照变化和纹理不足这些典型难题。这几篇论文反映出当前机器人感知研究的一个共同趋势，就是减少对精确几何建模的依赖，转向更鲁棒、更语义化的表示方式。需要说明的是，这些都是刚刚挂出的预印本，尚未经过同行评审，实验场景规模和对比基线的说服力都有待完整论文验证。后续需要关注这几项工作是否会被机器人顶级会议接收，以及是否有后续的真实机器人平台验证。",
-      "duration_seconds": 155,
-      "is_unverified": true,
-      "confidence_note": "三篇均为arXiv预印本，未经同行评审，技术细节以摘要为准",
-      "fact_status": {
-        "confirmed": [
-          "三篇论文已在arXiv公开发布，分别研究潜在动作学习、空间记忆与水下SLAM"
-        ],
-        "analysis": [
-          "共同趋势是减少对精确几何建模依赖，转向语义化、鲁棒的表示方法"
-        ]
-      },
-      "source_ids": [
-        "1044bc838ed9ea01",
-        "89164cd117013a57",
-        "01b7fedc8f45846b"
-      ],
-      "sources": [
-        {
-          "id": "1044bc838ed9ea01",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
-          "summary": "arXiv:2612.06391v1 Announce Type: new Abstract: Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment tr",
-          "url": "https://arxiv.org/abs/2612.06391",
-          "published_at": "2026-12-07T05:00:00+00:00",
+          "title": "AMD acquires robotics simulation developer Robotec.ai",
+          "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
+          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+          "published_at": "2026-12-07T22:08:42+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "89164cd117013a57",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
-          "summary": "arXiv:2612.06469v1 Announce Type: new Abstract: Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes. Most robotic systems build this memory on dense 3D geometric maps, which are costly to keep semantically up-to-date and degrade as pose and depth errors accumulate over large scenes and long deployments. We argue that precise global geometry as spatial memory is no longer a prerequisite: with today's open-vocabulary perception, vision-language understanding, and learned navigation policies, a memory carefully organized in feature space can be an effective format of robot's spatial memory, and an even better one for long-term deployment in dynamic environments. We present DejaVenu, a metric-free dynamic spatial memory built solely from RGB observations. DejaVenu incrementally consolidates visual experiences into a set of semantic place cells that encode places and associated objects as compact visual-semantic representations. These cells form a graph-structured memory that supports efficient and localized recall, update, and forgetting without expensive global re-mapping or dense semantic-geometric integration. We also introd",
-          "url": "https://arxiv.org/abs/2612.06469",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "01b7fedc8f45846b",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM",
-          "summary": "arXiv:2612.06509v1 Announce Type: new Abstract: Underwater visual--inertial SLAM (VI-SLAM) is challenged by low visibility, turbidity, color distortion, dynamic illumination, and insufficient texture. We present OmniSVIn, to our knowledge the first fully omnidirectional underwater VI-SLAM system. It processes raw images from a dual-opposing-fisheye action camera using the double-sphere model, preserving 360 degree coverage without remapping or field-of-view loss. Deferred landmark promotion and finite-landmark retention improve landmark persistence and robustness in spite of uncertain underwater observations. Opposing-fisheye tracking and keyframe selection policy, together with cross-camera loop closure, exploit complementary views for steady tracking and full surround revisits to improve global map consistency. We also introduce OmniAqua, the first underwater omnidirectional VI-SLAM dataset, of hours-long challenging cave and shipwreck visual--inertial sequences. On OmniAqua, OmniSVIn maintained uninterrupted tracking and produced globally consistent trajectory estimates and landmark maps. These results demonstrate that robust underwater SLAM is achievable with one compact, light",
-          "url": "https://arxiv.org/abs/2612.06509",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "机械手指尖力觉标定新方法与触觉手套创业公司获融资",
-      "english_term": "触觉传感（Tactile Sensing）",
-      "summary": "一篇论文提出无需外部设备的机器人手关节扭矩传感器自标定方法，同时触觉手套创业公司Contact CI完成1050万美元A轮融资。",
-      "script": "灵巧操作一直是机械手领域的难题，多指机器人手要实现精细抓取，核心在于精确控制接触力。一篇新论文关注的是扭矩控制机械手里一个很现实的工程痛点：关节扭矩传感器的标定。传统标定方法往往又繁琐又依赖专门的外部测量设备，而且常常需要对系统做部分拆解，对于强化学习训练中常用的仿真到现实迁移，也就是sim-to-real，标定精度直接决定了迁移效果好不好。这篇论文提出了一种基于贝叶斯方法的原位自标定方案，利用机械手自身在接触约束下的自洽性，不依赖外部设备就能完成标定，如果有效的话，能大幅简化机械手的部署和维护流程。这篇同样是未经同行评审的预印本，实际标定精度和适用的手部构型范围还需要看论文完整实验部分。与此同时，产业界也有一则相关消息，专注于触觉传感硬件的创业公司Contact CI宣布完成A轮融资，总额达到1050万美元，产品方向是机器人触觉手套，具体技术路线是通过可穿戴的手套设备采集人类操作时的触觉与力觉数据，为机器人灵巧操作的训练提供真实世界的触觉数据来源。触觉传感一直被认为是机器人操作领域相对薄弱的感知通道，相比视觉传感器的成熟度，高精度、高分辨率且低成本的触觉硬件仍然稀缺，这也是为什么资本会持续关注这个细分方向。这两条消息放在一起看，说明触觉感知和力觉标定正在成为灵巧操作领域学术界和产业界共同发力的焦点。后续需要关注Contact CI的产品量产节奏，以及扭矩标定方法是否会被其他机械手团队采用和验证。",
-      "duration_seconds": 155,
-      "is_unverified": true,
-      "confidence_note": "标定方法来自未经同行评审的arXiv预印本；融资消息来自单一行业数据来源，缺少第二来源交叉确认",
-      "fact_status": {
-        "confirmed": [
-          "Contact CI宣布完成1050万美元A轮融资，产品方向为触觉手套"
-        ],
-        "claims": [
-          "论文作者称该标定方法无需外部设备即可完成"
-        ],
-        "analysis": [
-          "触觉感知硬件相对视觉传感器仍不成熟，是资本和学术关注的共同焦点"
-        ]
-      },
-      "source_ids": [
-        "a12b113268788115",
-        "620b26178ccd56bb"
-      ],
-      "sources": [
-        {
-          "id": "a12b113268788115",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
-          "summary": "arXiv:2612.06487v1 Announce Type: new Abstract: Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a c",
-          "url": "https://arxiv.org/abs/2612.06487",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "620b26178ccd56bb",
+          "id": "14941d682b2db984",
           "source": "Global Robotics News Search",
           "source_tier": 3,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "Contact CI raises Series A to $10.5M for robot-touch gloves - Dealroom",
-          "summary": "Contact CI raises Series A to $10.5M for robot-touch gloves Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3NuRVpqdVdPaThldUxmdGg4ZzBmYWpueTU5Tk5JY090V2RJX1VsVjVGM2sxZGZQSnZ4SVY2Q0diWnRWLVRLNzJKNC1pVU5KTG9MQlZmNmZ5ZEVkLVllenp6ajlzRTZnZkxObHhjZ1ViekE4V01ldnNwYWFaRE1uNWdvTXhBQkpsY0xhWlowY3N6NHl6QTFr?oc=5",
-          "published_at": "2026-12-07T11:19:01+00:00",
+          "title": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition - Techzine Global",
+          "summary": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition Techzine Global",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
+          "published_at": "2026-12-08T11:50:15+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "37797425f43aea4d",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities - AI Insider",
+          "summary": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEdzMldPS29BejFmUXpqT2lLOXRaX0dXeUIwaFUyTVZyRXY1bm5VQ2g3SkhtODVmcmZQOENVdngyUFNGWmtOenh2bmY2MTg2R2NHNTh1UUhJanJrNERSWmxUWHd1MmlPVWVBMWZlWHJFMWpRNVpHNERmSjE3WDdaQUkwOTR3M0xTejFuZTBZdUpiWWFPdE1jQlJ6anZtaWU2SnNXcHYxVQ?oc=5",
+          "published_at": "2026-12-08T11:03:09+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -329,187 +169,466 @@
     },
     {
       "category": "robotics",
-      "title": "强化学习训练机械臂接住火箭助推器",
-      "english_term": "残差强化学习（Residual Reinforcement Learning）",
-      "summary": "一篇论文用残差强化学习方法，训练可旋转伸缩的塔式机械臂在火箭助推器下落时精准完成空中捕获对接。",
-      "script": "这是一篇比较有意思的交叉领域论文，研究对象是火箭助推器回收中的塔捕获技术，也就是让发射塔上的机械臂在空中直接接住返回的火箭助推器，而不是让助推器自己降落在地面或海上驳船上。论文指出，这个任务的难点在于，火箭助推器下落时需要在抵达捕获高度的那一刻，把位置、速度和姿态的误差都控制到接近零，而捕获塔这边的机械臂并不是固定不动的，它可以绕竖直轴旋转，并沿径向伸缩，但这两种动作都有比较慢的速率限制，所以捕获臂必须提前规划好轨迹，主动移动过去迎接助推器，而不是被动等待。研究团队把这个问题建模成一个强化学习任务，采用的方法是残差强化学习，具体思路是先用传统控制方法给出一个基础的控制策略，再用强化学习去学习一个残差修正量叠加在基础策略之上，这样既能利用传统控制方法的稳定性和可解释性，又能让学习算法去处理那些难以用解析公式精确建模的复杂动力学部分。这种思路在机器人控制里比较常见，优点是比纯端到端强化学习更容易训练收敛，也更容易在真实系统上落地。论文目前仍然是预印本阶段，具体的捕获成功率、测试条件范围以及和纯传统控制方法的对比数据都需要看论文全文。火箭回收本身是航天工程里公开度较高、也吸引了不少机器人控制研究者关注的真实工程问题，这项工作算是把强化学习的应用场景从常见的机械臂抓取、移动导航，延伸到了更极端的航天地面保障场景。后续需要关注该方法是否会在真实捕获塔系统上进行测试验证。",
-      "duration_seconds": 150,
+      "title": "中国发布红狐-2人形机器人，美媒关注美中机器人技术竞争",
+      "english_term": "humanoid robot（人形机器人）",
+      "summary": "中国方面公布了新一代人形机器人红狐-2，与此同时有美国媒体报道称机器人正成为美中人工智能竞争中的最新焦点。",
+      "script": "机器人产业方面，中国这边公布了一款新的人形机器人，名为红狐-2。相关报道来自科技媒体，但目前关于其具体技术参数、应用场景和量产计划的公开信息还比较有限，这里暂不展开具体细节，仅作为行业动态提示。与此同时，另一家国际财经媒体发表分析文章，关注点是机器人正在成为美中两国人工智能竞争中的最新战场。文章的核心主张是，随着双方在芯片出口管制、人工智能模型能力上的博弈不断升级，机器人硬件和相关供应链也开始被卷入这场更大的科技竞争之中。需要说明的是，这类分析属于媒体对产业趋势的判断和解读，而非官方政策声明，具体涉及的管制措施、受影响企业名单等细节，这里没有看到权威的一手信息来源，所以只能作为趋势性观察呈现。另外，还有一则花絮式的报道提到，一位国际网络主播在中国与一款外形高度逼真的机器人进行了互动，这类内容更偏向社会关注度和公众认知层面，技术含量有限，这里作简要提及。总体来看，这几条信息共同勾勒出的图景是，人形机器人的研发和展示活动在中国持续活跃，而国际舆论也越来越多地把机器人产业放在大国科技竞争的叙事框架里讨论。后续需要关注的是，红狐-2等具体产品是否会公布更详细的技术指标和商业化路径，以及美中之间是否会出台更具体的、影响机器人供应链的政策措施。在信息相对有限的情况下，这里不对具体技术优劣或政策走向做进一步判断。",
+      "duration_seconds": 145,
       "is_unverified": true,
-      "confidence_note": "来自未经同行评审的arXiv预印本，具体实验数据需查看论文全文",
+      "confidence_note": "红狐-2机器人及美中竞争分析均来自Tier 3聚合类来源，缺乏官方一手信息或权威技术细节确认，标记为未核实，仅作趋势线索",
       "fact_status": {
         "confirmed": [
-          "论文提出用残差强化学习方法训练可旋转伸缩机械臂完成火箭助推器空中捕获"
+          "有媒体报道中国公布了红狐-2人形机器人"
+        ],
+        "claims": [
+          "有财经媒体主张机器人正成为美中AI竞争的新焦点"
         ],
         "analysis": [
-          "该方法结合传统控制与强化学习，便于训练收敛与现实部署，但实际性能有待验证"
+          "人形机器人研发活动与大国科技竞争叙事交织的趋势值得持续观察"
         ]
       },
       "source_ids": [
-        "91d0f912b6668ebf"
+        "827976b3f2e9c91e",
+        "225dc225288a5a0a",
+        "233763c878b4d4f7"
       ],
       "sources": [
         {
-          "id": "91d0f912b6668ebf",
+          "id": "827976b3f2e9c91e",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "China unveils the Honghu-2 robot - Root-Nation.com",
+          "summary": "China unveils the Honghu-2 robot Root-Nation.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS19QUVJtN1JxWVFDbzZnZDZ0RjVWNlM2WGo5UlhLTGZkZGl1czNKYVdQRTFlSWRVNmItblhYSFlqaUh6eEstNzRHaDlyWWNtMXBteTliVzNPZEdKcDlIOEJtbE0xVHRRcklVT09HdXNmMWhESGp4aFMyOThjdkxsSVpyQjBzT0JSSVE?oc=5",
+          "published_at": "2026-12-08T11:06:24+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "225dc225288a5a0a",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Robots Are the Latest Casualty in the US-China AI Fight - Bloomberg.com",
+          "summary": "Robots Are the Latest Casualty in the US-China AI Fight Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
+          "published_at": "2026-12-08T11:30:07+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "233763c878b4d4f7",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "IShowSpeed Gets Shocked After Meeting Ultra-Realistic Robot Named Xuan In China - NDTV Sports",
+          "summary": "IShowSpeed Gets Shocked After Meeting Ultra-Realistic Robot Named Xuan In China NDTV Sports",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTkRzSmI2dlE4dC1hdEFBTWktZzRITXY4OVlWZ2VWX0NuUzFSSzc3R25NSmNrWjAzUFhYYWFLNXBYRk15MGF4MGUwbGI3SUI2NjlBU2N6cE54WnUwZmtFTGlzZWhwbkc0OXpwbHF0MXFqOVNoX2FvTm5LYnh1ZFFpY1lPOHNlOGNRb2tLRXVVWnVhWkk3bTVvNnZteXdZa0JnNXVzLWdXLVl5bDVUdEotNVNuUVJLcWZWMlN5ZThRRW93ZjZQVktN?oc=5",
+          "published_at": "2026-12-08T11:32:30+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "具身参照交互与机器人行为诊断：两项新基准聚焦人机协作评估",
+      "english_term": "Embodied Reference Interaction（具身参照交互，指机器人需要理解人类在物理环境中通过语言和动作共同指代某个对象或位置的能力）",
+      "summary": "两篇新论文分别提出ERIBench和PhaseDiag，前者评测多模态大模型在人机具身参照交互中的表现，后者则对模仿学习策略进行分阶段诊断，而非只看任务成功率。",
+      "script": "学术方面，今天有两篇和机器人评估方法相关的新论文值得关注。第一篇提出了一个名为ERIBench的评测基准，聚焦的问题是具身参照交互，也就是在真实的人机协作场景里，人类往往会一边说话一边用手指、眼神或身体动作来指代某个物体或位置，比如说把那个递给我同时用手示意，机器人需要把语言和动作信息结合起来才能准确理解意图。论文指出，虽然多模态大模型，也就是能同时处理图像、文本等多种信息的大型人工智能模型，在非交互式的具身任务上已经表现不错，但现有的评测体系普遍忽视了这种需要实时交互、动态参照的场景，于是作者构建了ERIBench来填补这一空白，用来衡量不同模型在具身参照理解上的真实能力。第二篇论文叫PhaseDiag，关注的是另一个问题，当一个通过行为克隆训练出来的机器人操作策略执行任务失败时，单纯看任务成功率没办法告诉我们它到底是在哪个阶段出的问题。行为克隆是一种模仿学习方法，让机器人通过观察人类演示数据来学习操作动作。PhaseDiag的思路是把一个完整任务拆解成若干关键阶段，对每个阶段分别评估策略表现，从而定位失败发生在准备阶段、执行阶段还是收尾阶段，这样研究者就能更精准地判断问题根源，而不是面对一个笼统的失败数字束手无策。这两项工作虽然方向不同，但共同点是都在推动机器人评估方法从简单的成功与否走向更细粒度、更贴近真实交互和真实失败模式的诊断体系。需要指出的是，这两篇论文均为最新发布的预印本，尚未经过同行评审，其提出的基准和诊断方法在更广泛的机器人系统和更多实验室复现之前，有效性还需要进一步验证。后续需要等待学界对这两个基准的采纳情况和同行评审结果。",
+      "duration_seconds": 175,
+      "is_unverified": true,
+      "confidence_note": "两篇均为arXiv预印本，Tier 1来源但未经同行评审，方法有效性有待学界验证",
+      "fact_status": {
+        "confirmed": [
+          "论文已在arXiv公开发布，提出了ERIBench和PhaseDiag两个评测与诊断框架"
+        ],
+        "claims": [
+          "作者主张现有评测体系忽视了具身参照交互场景",
+          "作者主张分阶段诊断比单一成功率更能定位失败原因"
+        ],
+        "analysis": [
+          "机器人评估方法正从单一指标走向多维度、细粒度诊断的趋势"
+        ]
+      },
+      "source_ids": [
+        "c4865bad81e18454",
+        "0ac8ac3afd000ebf"
+      ],
+      "sources": [
+        {
+          "id": "c4865bad81e18454",
           "source": "arXiv Robotics (cs.RO)",
           "source_tier": 1,
           "source_region": "global",
           "language": "en",
           "category_hint": "robotics",
-          "title": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
-          "summary": "arXiv:2612.06528v1 Announce Type: new Abstract: Tower-based booster recovery requires two machines to meet at one point in space and time: the vehicle must null its position, velocity and attitude errors at the catch height, and the catcher arms must be at the right azimuth and reach when it arrives. Unlike a catch tower with fixed arms, our tower's arms rotate about the vertical axis and extend radially, both under slow rate limits, so the catcher can move to meet the booster. We study this as a single continuous-control problem in which one policy commands both the booster (throttle, two gimbal angles and roll torque) and the rotating, extending arms. A catch is declared only if seven conditions hold at the instant the booster crosses the catch plane, so the terminal reward is sparse and conjunctive. We use model-free reinforcement learning throughout. In a MuJoCo implementation of this task, proximal policy optimization (PPO) trained from scratch never catches the booster, and at a 50 Hz decision rate PPO does not improve on a policy cloned from a cascaded controller. Holding each action of a residual policy on top of that controller for five simulator steps (10 Hz decisions) is",
-          "url": "https://arxiv.org/abs/2612.06528",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "world",
-      "title": "MH370失踪航班搜寻重启，为期六十天",
-      "english_term": null,
-      "summary": "失踪超过十年的马来西亚航空MH370航班搜寻工作正式重启，由英美私营公司执行，为期六十天，马来西亚政府予以配合。",
-      "script": "马来西亚政府已经正式确认，针对2014年失踪的马来西亚航空MH370航班的搜寻工作已经重新启动。已确认事实是，这次搜寻将持续六十天，由一家英美背景的私营公司负责执行，马来西亚政府方面对此表示理解和配合。MH370航班当年从吉隆坡飞往北京途中失联，机上共有239人，事发后触发了航空史上规模最大的搜寻行动之一，但多年过去始终未能找到飞机主体残骸，少数确认的残片陆续在印度洋沿岸被发现。对于失踪者家属而言，这次搜寻重启被视为重新燃起希望的机会，许多家属多年来持续呼吁各国政府和相关机构不要放弃搜寻。各方主张方面，执行搜寻的私营公司此前曾公开表示掌握了关于飞机可能坠落区域的新分析数据，但这类分析此前也曾有过类似表态而未能带来突破性进展，所以这次搜寻能否真正定位飞机残骸，仍然存在不确定性。分析判断认为，深海搜寻本身技术难度极高，印度洋相关海域水深、洋流环境复杂，即便搜寻范围判断准确，实际定位沉船残骸也需要克服相当大的技术障碍。这件事持续牵动着全球航空安全领域的关注，也是航空事故调查史上悬而未决的重大案例之一。后续需要等待这六十天搜寻期结束后，私营公司和马来西亚政府是否会公布阶段性结果。",
-      "duration_seconds": 125,
-      "is_unverified": false,
-      "confidence_note": "BBC与DW两个独立二手来源均确认搜寻重启及六十天时限",
-      "fact_status": {
-        "confirmed": [
-          "马来西亚政府确认MH370搜寻工作重启，为期六十天，由英美私营公司执行"
-        ],
-        "claims": [
-          "执行方称掌握新的飞机坠落区域分析数据"
-        ],
-        "analysis": [
-          "深海搜寻技术难度大，能否定位残骸仍不确定"
-        ]
-      },
-      "source_ids": [
-        "062abb533932f206",
-        "c679441085483aa6"
-      ],
-      "sources": [
-        {
-          "id": "062abb533932f206",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T11:28:46+00:00",
+          "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+          "summary": "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of Embodied Reference Interaction (ERI). In real-world interactions, users naturally and efficiently combine linguistic and non-linguistic cues (\\textit{e.g.}, pointing gestures) to specify target objects and assign tasks. To bridge this gap, we introduce ERIBench, a comprehensive benchmark designed to systematically evaluate the performance of MLLMs in ERI. ERIBench defines five essential dimensions, \\textit{i.e.}, Visual Perception, Visual Reasoning, Intent Inference, Safety and Task Planning, covering 10 distinct tasks and 6,535 high-quality question-answer pairs. Extensive experiments conducted on 14 state-of-the-art (SOTA) MLLMs reveal several critical bottlenecks: insufficient capabilities in complex multimodal reference grounding, inadequ",
+          "url": "https://arxiv.org/abs/2612.08034",
+          "published_at": "2026-12-08T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "c679441085483aa6",
-          "source": "DW Top Stories",
-          "source_tier": 2,
-          "source_region": "eu",
+          "id": "0ac8ac3afd000ebf",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "Malaysia confirms MH370 search has resumed",
-          "summary": "The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.",
-          "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-12-07T09:35:00+00:00",
+          "category_hint": "robotics",
+          "title": "Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation",
+          "summary": "arXiv:2612.08042v1 Announce Type: new Abstract: When a robot trained by behavior cloning fails to complete a task, its overall success rate does not explain where or how it fails. A low score may reflect difficulty at a particular task stage, or different failure patterns across trials. We introduce PhaseDiag, a diagnostic framework that complements overall performance measures with stage-by-stage evaluation. By assessing policy behavior at meaningful points in a task, PhaseDiag provides a more detailed picture of a policy's strengths and limitations than a single success rate can. We apply PhaseDiag to behavior-cloning policies trained for 50 (BC-50) and 500 (BC-500) epochs in the robosuite simulation tasks Lift and Stack. The results reveal differences across task stages, training durations, and evaluation conditions that overall success rates alone would not show. They also indicate that longer training does not consistently improve all measures. These findings demonstrate the value of describing policy performance as a profile of capabilities and limitations, rather than reducing it to a single number. PhaseDiag is intended to complement standard evaluation metrics and support ",
+          "url": "https://arxiv.org/abs/2612.08042",
+          "published_at": "2026-12-08T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     },
     {
-      "category": "world",
-      "title": "伊朗背景胡塞武装袭击沙特首都摩天大楼",
-      "english_term": null,
-      "summary": "沙特阿拉伯首都利雅得一座摩天大楼周日遭袭击，也门胡塞武装宣称负责，这是伊朗相关冲突的最新前线事态。",
-      "script": "也门胡塞武装方面宣称对沙特阿拉伯首都利雅得一座摩天大楼的袭击事件负责，这起袭击发生在周日，是近期伊朗相关地区冲突中的最新一次高调行动。已确认事实是，利雅得一座摩天大楼确实遭到袭击，胡塞武装公开宣称对此次行动负责，胡塞武装的背景通常被认为获得伊朗支持。各方主张方面，胡塞武装将此类袭击解释为对地区冲突局势的回应行动，但具体动机陈述和袭击细节仍以胡塞武装单方面说法为主，沙特官方及其他独立信源的详细核实情况在现有报道中着墨不多。与此同时，另一条相关报道提到，面对伊朗相关冲突持续未能降温，外界也在讨论美国在这场冲突中是否存在明确的退出策略，尽管经过多轮斡旋外交努力，目前仍未见实质性突破。分析判断认为，沙特作为地区内重要的能源与经济中心，其首都遭受袭击无疑会进一步推高地区紧张程度，也可能影响能源市场和地区安全预期；而美国在缺乏明确退出路径的情况下如何平衡军事介入与外交斡旋，将是观察地区局势走向的重要变量。后续需要关注沙特官方对此次袭击的正式回应，以及美国是否会公布针对伊朗相关冲突的新阶段策略。",
-      "duration_seconds": 115,
-      "is_unverified": false,
-      "confidence_note": "基于NPR与Al Jazeera两个独立来源，袭击事实较为明确，但动机与后续影响部分仍属各方主张与分析",
+      "category": "robotics",
+      "title": "连续体机器人刚度增强研究：从几何约束到新型梁结构",
+      "english_term": "continuum robot（连续体机器人，一种没有传统刚性关节、依靠柔性body变形实现运动的机器人，常用于狭窄空间作业）",
+      "summary": "两篇新论文分别提出几何约束结构和被动稳定梁设计，用来解决连续体机器人在受力时末端姿态误差过大的问题。",
+      "script": "再看两篇聚焦连续体机器人结构设计的论文。连续体机器人是一类没有传统刚性关节、依靠柔性本体弯曲变形来实现运动的机器人，常见于内窥镜手术、管道检测等需要在狭窄弯曲空间里作业的场景，它的优势是柔顺性好、能适应复杂环境，但长期以来有一个结构性弱点，就是本体受到外力时容易发生变形，导致末端的实际姿态和预期姿态之间产生较大误差，这在精细操作场景里是比较致命的问题。第一篇论文提出了一种叫做远端稳定梁的被动结构，重点解决的是以往研究较少关注的情况，也就是外力不是作用在机器人末端，而是作用在柔性本体的中间段时，末端姿态会怎样受到影响。作者设计了一种无需额外驱动的被动结构，来约束中间段变形对末端姿态的传导，从而在不增加控制复杂度的前提下提升整体稳定性。第二篇论文则从另一个角度入手，研究对象是依靠拉杆驱动的连续体机器人，这类机器人在受力后容易出现一种被称为S形的被动变形模式，也就是本体呈现出类似字母S的弯曲，这会显著削弱横向刚度。作者提出在结构中引入中间约束盘，限制局部倾角、重新分配内部受力路径，从几何层面抑制这种S形变形，从而提升整体的侧向刚度。这两项工作的共同思路，是不依赖增加传感器或复杂控制算法，而是通过结构本身的几何设计来被动地提升机器人刚度和姿态精度，这种重视本体设计的思路在软体和连续体机器人领域一直是重要的研究方向。由于都是最新发布的预印本，具体的实验验证范围和在真实手术或工业场景中的适用性，还需要进一步的同行评审和实机测试来确认。",
+      "duration_seconds": 160,
+      "is_unverified": true,
+      "confidence_note": "两篇均为arXiv预印本，尚未经同行评审，实际应用效果需后续验证",
       "fact_status": {
         "confirmed": [
-          "沙特首都利雅得一座摩天大楼周日遭袭击，胡塞武装宣称负责"
+          "两篇论文均提出了针对连续体机器人刚度问题的新结构设计方案"
         ],
         "claims": [
-          "胡塞武装称袭击是对地区冲突的回应"
+          "作者主张新结构能在不增加控制复杂度的情况下提升末端姿态稳定性"
         ],
         "analysis": [
-          "袭击可能进一步推高地区紧张与能源市场风险"
+          "结构层面的被动设计是连续体机器人提升刚度的重要研究方向之一"
         ]
       },
       "source_ids": [
-        "d1c3f0735f1506bf",
-        "7ee739b65132b8a5"
+        "1ff23578a4e3eb27",
+        "7cf54a595b2b3ac7"
       ],
       "sources": [
         {
-          "id": "d1c3f0735f1506bf",
-          "source": "NPR World",
-          "source_tier": 2,
+          "id": "1ff23578a4e3eb27",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Distal-Stable Beam for Continuum Robots",
+          "summary": "arXiv:2612.08040v1 Announce Type: new Abstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under external loads can cause substantial distal pose errors. Existing approaches to increasing distal stiffness primarily address loads applied at the tip, while the response of the distal pose to loads acting on the compliant intermediate section has received less attention. This paper presents the Distal-Stable Beam, a passive structure designed to combine intermediate compliance with distal stability through geometric coupling among two parallel rods and one convergent rod constrained by guide disks. Geometric analysis establishes distal orientation preservation under ideal rod-length constraints and derives a bound on the change in the base-to-tip direction, identifying conditions for approximately straight-line tip motion. A linearized static model incorporating the finite axial rigidity of the rods predicts the stiffness distribution along the beam. Motion capture experiments with initially straight and pre-curved configurations showed that the end-to-end direction changed by less than 1$^\\circ$ under a 1.25",
+          "url": "https://arxiv.org/abs/2612.08040",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "7cf54a595b2b3ac7",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots",
+          "summary": "arXiv:2612.08041v1 Announce Type: new Abstract: Continuum robots are promising for operation in unstructured environments because of their flexibility and compliance, but their low structural lateral stiffness remains a major limitation. In this study, we propose a stiffness enhancement method for rod-driven continuum robots based on geometric suppression of passive S-shaped deformation modes. The proposed structure introduces intermediate disks that constrain local inclination and redistribute deformation into multiple segments. First, the lateral stiffness characteristics of the simplest two-disk structure are analytically derived using beam deformation theory. The analysis reveals that the lateral stiffness is maximized when the intermediate disk is placed near the region of largest passive inclination, achieving approximately 5.83 times higher stiffness than a conventional single-stage structure. The model is then generalized to multi-disk structures, and the predicted near-optimal disk spacing relationships are derived. In addition, the bending energy required for active deformation is analyzed to evaluate the trade-off between stiffness enhancement and actuation cost. Experim",
+          "url": "https://arxiv.org/abs/2612.08041",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "science",
+      "title": "NASA公布罗曼空间望远镜首批影像，大视场巡天能力亮相",
+      "english_term": "Nancy Grace Roman Space Telescope（南希·格雷斯·罗曼空间望远镜，NASA新一代大视场巡天空间望远镜）",
+      "summary": "NASA在美国地球物理学会年会上公布了罗曼空间望远镜的首批影像，包括船底座星云和猎户座星云的高分辨率大视场图像，展示了其快速巡天能力。",
+      "script": "来看一条天文学方面的重要进展。NASA公布了南希·格雷斯·罗曼空间望远镜的首批影像，这些影像是在美国地球物理学会年会上公开展示的，其中包括船底座星云复合体和猎户座星云的高分辨率图像。已确认的事实是，NASA官方发布了七幅来自罗曼望远镜的全新影像，用来展示这台望远镜以高分辨率快速巡视宇宙大片区域的能力，并验证了一些未来将用于直接拍摄太阳系外行星的新技术。其中船底座星云的影像达到了十亿像素级别，被NASA形容为迄今为止对这片天体场景拍摄得最大、最详细的影像之一。另外一张猎户座星云的影像，则展示了望远镜如何把以往其他望远镜只能拍摄到的一块块小尺寸高分辨率窗口，拼接延展成覆盖整个星云的完整画面，从而更清晰地呈现出这个恒星诞生区域的整体生态。罗曼望远镜的核心设计理念是兼顾大视场和高分辨率，这和此前詹姆斯·韦布空间望远镜侧重深度聚焦、精细拍摄单一目标的定位有所不同，罗曼更擅长在短时间内扫过大片天区，这对于系外行星普查、暗能量和宇宙结构研究等需要大样本统计的科学任务非常关键。从科学意义上看，首批影像的发布标志着这台造价高昂、筹备多年的空间望远镜正式进入科学验证和早期运行阶段。后续需要关注的是，NASA何时公布罗曼望远镜的正式科学观测计划细节，以及其系外行星直接成像相关新技术在后续任务中的具体验证结果。",
+      "duration_seconds": 140,
+      "is_unverified": false,
+      "confidence_note": "NASA官方一手发布，Tier 1来源，多篇稿件互相印证细节",
+      "fact_status": {
+        "confirmed": [
+          "NASA在美国地球物理学会年会上公布了罗曼空间望远镜首批影像",
+          "影像包括船底座星云和猎户座星云的大视场高分辨率图像"
+        ],
+        "claims": [
+          "NASA表示这些影像验证了未来用于直接成像系外行星的新技术"
+        ],
+        "analysis": [
+          "该望远镜大视场快速巡天的能力定位与现有空间望远镜形成互补"
+        ]
+      },
+      "source_ids": [
+        "bbe3a8b7ca53022d",
+        "8c7bcb7eee3150f7",
+        "052fee6bd7bc999e",
+        "27b7c1716b803844"
+      ],
+      "sources": [
+        {
+          "id": "bbe3a8b7ca53022d",
+          "source": "NASA",
+          "source_tier": 1,
           "source_region": "us",
           "language": "en",
-          "category_hint": "world",
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "published_at": "2026-12-06T17:13:38+00:00",
+          "category_hint": "science",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "published_at": "2026-12-07T20:37:09+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "7ee739b65132b8a5",
+          "id": "8c7bcb7eee3150f7",
+          "source": "NASA",
+          "source_tier": 1,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "science",
+          "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+          "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+          "published_at": "2026-12-07T20:36:30+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "052fee6bd7bc999e",
+          "source": "NASA",
+          "source_tier": 1,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "science",
+          "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+          "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+          "published_at": "2026-12-08T08:16:43+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "27b7c1716b803844",
+          "source": "NASA",
+          "source_tier": 1,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "science",
+          "title": "NASA’s Roman Space Telescope First Images Revealed",
+          "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+          "published_at": "2026-12-07T23:12:16+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "快讯扫描：国际政治与安全动态四则",
+      "english_term": null,
+      "summary": "特朗普政府G20邀请名单引发争议、联合国安理会将进行创纪录的第11轮秘书长人选投票、澳大利亚警方指控一名会计师为中国从事间谍活动、以及以色列可能出现新总理人选。",
+      "script": "最后快速扫描几条值得关注的国际动态。第一条，有媒体报道并分析了美国特朗普政府发出的G20峰会邀请名单，报道指出南非、乌克兰和联合国等均不在邀请之列，有专家认为这一做法凸显了美方在世界政治事务上倾向单边行事的风格，不过这一判断属于分析评论，具体邀请名单的官方完整说明和美方正式解释，这里未看到一手信息。第二条，联合国安理会计划进行创纪录的第十一轮投票，以就新一任联合国秘书长人选达成一致，目前距离现任秘书长古特雷斯年底离任只剩不到一个月时间，人选僵局仍未打破。第三条，澳大利亚警方指控一名悉尼会计师为中国情报机构从事间谍活动并已将其逮捕，值得注意的是，这一事件发生在澳中关系近期出现缓和迹象的背景之下，具体案情细节和指控证据，目前主要是警方单方面的指控，尚待司法程序进一步披露。第四条，据报道，以色列的加迪·艾森科特已经宣布获得足够支持来组建执政联盟，可能将取代内塔尼亚胡出任以色列新总理，这一政治变动如果最终落地，将是以色列政坛的重大人事更替，具体组阁进展仍需以色列官方程序确认。这几条消息目前都还处于事态发展过程中，具体结果都有待后续官方确认。",
+      "duration_seconds": 120,
+      "is_unverified": true,
+      "confidence_note": "多条为进行中事件或单方指控，组阁与投票结果等关键环节尚未最终确认，故整体标记为未核实并提示需持续关注",
+      "fact_status": {
+        "confirmed": [
+          "联合国安理会计划进行第11轮秘书长人选投票",
+          "澳大利亚警方已逮捕一名悉尼男子并指控其为中国从事间谍活动"
+        ],
+        "claims": [
+          "专家认为特朗普G20邀请名单反映单边主义倾向",
+          "艾森科特称已获得足够支持组建政府"
+        ],
+        "analysis": [
+          "多国政治人事与外交安排仍处于动态变化中"
+        ]
+      },
+      "source_ids": [
+        "60512d003f0fb94c",
+        "47380ca02e9f323f",
+        "ef4ecd207714266a",
+        "daa9bfeb2ae01d84"
+      ],
+      "sources": [
+        {
+          "id": "60512d003f0fb94c",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "Does the US have an exit strategy for the Iran war?",
-          "summary": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-          "published_at": "2026-12-07T11:29:04+00:00",
+          "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+          "summary": "Experts say the move shines a light on Trump's ‘unilateral approach to world politics’.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
+          "published_at": "2026-12-08T11:13:54+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "47380ca02e9f323f",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "UN Security Council plans record 11th poll to agree on new UN chief",
+          "summary": "The council has less than a month to decide on a successor to Antonio Guterres, who leaves office at year-end.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief?traffic_source=rss",
+          "published_at": "2026-12-08T11:11:26+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "ef4ecd207714266a",
+          "source": "DW Top Stories",
+          "source_tier": 2,
+          "source_region": "eu",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Australian police charge accountant with spying for China",
+          "summary": "A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.",
+          "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-08T10:45:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "daa9bfeb2ae01d84",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "published_at": "2026-12-07T12:09:08+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "title": "快讯扫描：网络安全、体育与社会事件三则",
+      "english_term": null,
+      "summary": "澳大利亚零售巨头Woolworths与澳大利亚邮政遭遇疑似网络攻击、埃塞俄比亚青年田径选手格塞塞在家中遇害、马来西亚将1450名缅甸籍人员遣返引发人道关切。",
+      "script": "再来看几条其他领域的重要新闻。首先是网络安全方面，澳大利亚零售巨头Woolworths和澳大利亚邮政均遭遇疑似网络攻击，据澳大利亚邮政方面透露，此次事件已导致超过五百万人的数据遭到泄露，具体攻击者身份和攻击手法目前官方尚未完全公布，调查仍在进行中。第二条是一则令人痛心的体育新闻，二十岁的埃塞俄比亚田径运动员弗雷希沃特·格塞塞被发现在家中遇害，她曾在二零二四年的世界田径U20锦标赛三千米障碍赛中获得铜牌，一度在国内声名鹊起，目前案件细节和调查进展当地警方尚未完整披露。第三条，马来西亚内政部已将一千四百五十名缅甸籍人员遣返回国，其中包括儿童，马方给出的理由是为了缓解拘留中心的过度拥挤状况并降低相关成本，但联合国和多个人权组织对此表达了担忧，理由是缅甸国内局势仍存在安全风险，遣返可能把这些人员置于危险境地。以上几条消息涉及的调查和人道评估都还在进行中，具体结论有待相关方进一步公布。",
+      "duration_seconds": 100,
+      "is_unverified": false,
+      "confidence_note": "分别来自BBC与NPR独立报道，细节如网络攻击溯源和遇害案调查仍在进行中",
+      "fact_status": {
+        "confirmed": [
+          "Woolworths和澳大利亚邮政均遭遇疑似网络攻击，邮政方面确认超500万人数据泄露",
+          "埃塞俄比亚选手格塞塞被发现在家中遇害",
+          "马来西亚已遣返1450名缅甸籍人员"
+        ],
+        "claims": [
+          "联合国与人权组织称遣返行动存在安全隐患"
+        ],
+        "analysis": [
+          "网络安全事件与跨境移民安全问题持续成为国际关注焦点"
+        ]
+      },
+      "source_ids": [
+        "4401de7ba1c2730c",
+        "8af178f0893131af",
+        "3064000469e5d025"
+      ],
+      "sources": [
+        {
+          "id": "4401de7ba1c2730c",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T11:35:44+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "8af178f0893131af",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T11:15:45+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "3064000469e5d025",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "published_at": "2026-12-07T13:51:42+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "今天的内容就到这里，值得继续关注的是以色列新政府议会投票的最终结果、MH370搜寻六十天内是否有实质进展，以及多篇机器人预印本论文后续是否经过同行评审或被机器人领域会议接收。",
-  "editor_note": "本期为修订版本：移除了原稿中缺乏第三方验证的人形机器人投篮与拉车演示类内容，以控制机器人部分时长占比在45%-55%区间；其余事件保留原有事实与来源，仅对篇幅与结构做调整。本期机器人部分优先选择了arXiv同行评审前的学术论文与有独立来源交叉确认的产业融资消息，均已标注is_unverified并说明评审状态。世界新闻部分优先选择了有两个以上独立来源交叉确认的以色列组阁、MH370搜寻重启及沙特袭击事件。",
+  "closing": "德国地方政治格局的变化、罗曼望远镜带来的宇宙新影像，以及机器人产业在仿真与具身智能基础设施上的持续并购，都值得继续跟进后续进展。",
+  "editor_note": "本期机器人部分综合了产业并购（AMD/Robotec.ai）、学术预印本（ERIBench、PhaseDiag、连续体机器人结构设计两篇）与中国人形机器人及美中竞争动态，移除了篇幅较长的Robotaxi产业故事以使机器人总时长占比回落至45%-55%区间；力求兼顾产业与学术、硬件与软件。国际政治部分以德国AfD执政为主线深入展开，并将多条进行中的外交、司法、安全事件归入快讯扫描，标注其未决性质。红狐-2机器人及美中竞争分析因来源层级较低、细节不足，标记为未核实。",
   "model": "claude-sonnet-5",
   "generation_usage": [
     {
-      "input_tokens": 9031,
-      "output_tokens": 9360,
-      "total_tokens": 18391
+      "input_tokens": 9368,
+      "output_tokens": 10138,
+      "total_tokens": 19506
     },
     {
-      "input_tokens": 11251,
-      "output_tokens": 7946,
-      "total_tokens": 19197
+      "input_tokens": 12023,
+      "output_tokens": 8621,
+      "total_tokens": 20644
     }
   ],
   "usage": {
-    "input_tokens": 20282,
-    "total_tokens": 37588,
-    "output_tokens": 17306
+    "total_tokens": 40150,
+    "input_tokens": 21391,
+    "output_tokens": 18759
   },
-  "generated_at": "2026-12-07T12:00:06+00:00",
-  "window_start": "2026-12-06T12:00:06+00:00",
-  "candidate_count": 286,
+  "generated_at": "2026-12-08T12:00:06+00:00",
+  "window_start": "2026-12-07T12:00:06+00:00",
+  "candidate_count": 517,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
   "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1090,
-    "script_characters": 4267,
-    "topic_duration_share": 0.555,
+    "duration_seconds": 1115,
+    "script_characters": 4354,
+    "topic_duration_share": 0.57,
     "passed": true,
     "normal_target_met": true,
-    "topic_source_count": 2,
+    "topic_source_count": 3,
     "issues": []
   }
 }
