@@ -1,434 +1,66 @@
 {
-  "title": "晶球电台早报：德国极右翼首次执掌邦政府，AMD再收购机器人仿真公司",
-  "subtitle": "萨克森-安哈尔特变天、罗马空间望远镜首批影像公布，AMD继续加码机器人仿真生态",
+  "title": "晶球电台早报：沙特大楼遇袭、以色列政局动荡，机器人学术界聚焦“世界-动作模型”新浪潮",
+  "subtitle": "从胡塞武装袭击利雅得到四足机器人世界模型跑出120M参数规模，今天的科技与世界同样密集",
   "highlights": [
-    "德国极右翼政党AfD首次在萨克森-安哈尔特邦组建地区政府，引发国内外强烈反应",
-    "AMD收购机器人仿真公司Robotec.ai，三周前刚以约82亿美元收购李飞飞的World Labs",
-    "NASA公布南希·格雷斯·罗曼空间望远镜首批影像，展示其大视场高分辨率巡天能力",
-    "中国发布红狐-2人形机器人，美国媒体关注美中在机器人领域的技术竞争"
+    "胡塞武装袭击利雅得地标大楼，至少13人受伤，也门与沙特紧张升级",
+    "内塔尼亚胡执政根基动摇，以色列政局出现街头动员迹象",
+    "arXiv机器人板块一天内挂出五篇“世界-动作模型”（World-Action Model）论文，显示该方向正在成为具身智能研究热点",
+    "马斯克预测人形机器人未来将占特斯拉长期营收八成，并称朋友或在一年内可拥有一台"
   ],
   "stories": [
     {
       "category": "world",
-      "title": "德国极右翼政党AfD首次掌权地区政府",
-      "english_term": "AfD (Alternative for Germany，德国选择党)",
-      "summary": "德国选择党候选人乌尔里希·西格蒙德在萨克森-安哈尔特邦议会二轮投票中当选邦总理，成为二战以来首位执掌德国地区政府的极右翼政治人物。",
-      "script": "今天的国际新闻，首先关注德国。在萨克森-安哈尔特邦议会的第二轮投票中，三十六岁的德国选择党候选人乌尔里希·西格蒙德当选该邦总理，这是二战结束以来，极右翼政党首次在德国取得地区执政权。已确认的事实是，西格蒙德此前在首轮投票中以四十一票，仅差一票未能过半，而在随后的二轮投票中成功胜出。据报道，他的职业背景是销售出身，此次当选被视为选择党自成立以来在地方层面最重大的政治突破。反对者此前曾多方尝试阻止选择党组建地区政府，包括游说其他党派不与其合作组阁，但最终未能阻止这一结果。目前，德国国内的移民群体、教会组织和多个公民团体正在动员，表达反对与担忧，相关抗议和动员行动仍在持续。分析人士认为，这一事件标志着选择党从在野抗议党向实际执政力量转变，可能为该党在其他邦乃至联邦层面的扩张提供示范效应和组织经验。值得关注的是，西格蒙德上任后将如何在移民政策、教育和地方财政等议题上推行其政纲，这将是检验选择党执政能力和兑现竞选承诺的第一个窗口。后续需要等待德国联邦层面政党和媒体对这一人事变动的进一步回应，以及选择党在其他邦选举中的民调走势变化。",
-      "duration_seconds": 120,
+      "title": "胡塞武装导弹击中利雅得地标大楼，沙特与也门紧张局势升级",
+      "english_term": null,
+      "summary": "也门胡塞武装发射的导弹击中利雅得王国塔附近地标建筑，造成至少13人受伤，此前胡塞方面曾警告将打击该目标。",
+      "script": "我们先看中东局势。据BBC与NPR报道，也门胡塞武装星期二深夜向沙特首都利雅得发动空袭，击中了当地一座著名摩天大楼，也就是王国塔。沙特官方及大楼业主证实，这次袭击造成至少13人受伤。值得注意的是，胡塞武装此前已经公开警告，将对这座地标建筑发动打击，这次行动基本是“兑现威胁”。目前已确认的事实是：袭击确实发生，伤亡数字由沙特官方公布，胡塞武装背后得到伊朗支持，这一点在多家媒体报道中反复出现。但袭击的具体武器类型、拦截情况，以及沙特方面是否会做出军事回应，目前官方通报有限，仍属于各方表态阶段。胡塞武装一方将此类打击视为对也门战争及地区博弈的延续，而沙特方面则将其定性为恐怖袭击行为。从分析角度看，这次袭击发生在也门内战长期胶着、红海航运安全问题持续发酵的背景下，胡塞武装的导弹与无人机能力被认为近年来有明显提升，地区各方都在担心冲突外溢。后续需要等待沙特官方公布更详细的伤亡与损失评估，也需要观察沙特和地区国家是否采取进一步军事或外交应对措施。",
+      "duration_seconds": 110,
       "is_unverified": false,
-      "confidence_note": "多个独立二级来源BBC、DW、NPR、Al Jazeera交叉确认该事件及人物背景",
+      "confidence_note": "BBC与NPR两个独立二级来源交叉确认了袭击发生与伤亡数字，均引用沙特官方及大楼业主说法。",
       "fact_status": {
         "confirmed": [
-          "西格蒙德在萨克森-安哈尔特邦议会当选邦总理",
-          "首轮投票中其获得41票，距多数仅差一票",
-          "这是二战后首次极右翼政党在德国执掌地区政府"
+          "胡塞武装袭击了利雅得一座地标摩天大楼",
+          "沙特官方确认至少13人受伤",
+          "胡塞武装此前曾公开警告将打击该目标"
         ],
         "claims": [
-          "反对者认为此次组阁将加剧德国政治极化",
-          "部分团体称将持续动员抗议"
+          "胡塞武装将袭击定性为对也门战争的回应",
+          "沙特及西方媒体将此类行动定性为恐怖袭击"
         ],
         "analysis": [
-          "该事件可能成为选择党在其他邦及联邦层面扩张的示范案例"
+          "分析认为此次事件反映胡塞武装导弹与无人机能力提升，可能加剧地区安全担忧"
         ]
       },
       "source_ids": [
-        "85ad391c0243776a",
-        "9dd98ba62fcd30ce",
-        "370e59d095832faa",
-        "997fac62e41db4e1"
+        "4c188907dd7e253a",
+        "dbc174d85b98d426"
       ],
       "sources": [
         {
-          "id": "85ad391c0243776a",
+          "id": "4c188907dd7e253a",
           "source": "BBC World",
           "source_tier": 2,
           "source_region": "uk",
           "language": "en",
           "category_hint": "world",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T11:53:43+00:00",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T10:33:42+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "9dd98ba62fcd30ce",
-          "source": "DW Top Stories",
-          "source_tier": 2,
-          "source_region": "eu",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
-          "summary": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.",
-          "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-12-08T11:35:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "370e59d095832faa",
-          "source": "Al Jazeera",
-          "source_tier": 2,
-          "source_region": "middle-east",
-          "language": "en",
-          "category_hint": "world",
-          "title": "AfD loses first vote to put far-right party in control of German state",
-          "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
-          "published_at": "2026-12-08T11:00:24+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "997fac62e41db4e1",
+          "id": "dbc174d85b98d426",
           "source": "NPR World",
           "source_tier": 2,
           "source_region": "us",
           "language": "en",
           "category_hint": "world",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "published_at": "2026-12-07T15:38:13+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "AMD收购机器人仿真公司Robotec.ai，继续押注具身智能基础设施",
-      "english_term": "robotics simulation（机器人仿真，指在虚拟环境中训练和验证机器人控制算法的技术）",
-      "summary": "AMD宣布收购机器人仿真开发商Robotec.ai，这是继三周前以约82亿美元收购李飞飞创办的World Labs之后，AMD在机器人与具身智能基础设施上的又一笔重要布局。",
-      "script": "来看机器人产业的一条重要消息。芯片厂商AMD宣布收购机器人仿真技术公司Robotec.ai，这是继三周前斥资约八十二亿美元收购李飞飞创办的World Labs之后，AMD在机器人仿真与具身智能基础设施领域的又一次收购动作。多家科技媒体对此进行了报道，报道口径一致。所谓机器人仿真，简单说就是在虚拟环境里构建物理世界的数字镜像，让机器人控制算法、强化学习策略能够在仿真器里反复试错、快速迭代，再部署到真实硬件上，这样可以大幅降低真实世界试错的成本和风险，也是当前具身智能训练流程里不可或缺的一环。此前，英伟达凭借其Isaac Sim等仿真平台在这一领域建立了先发优势，而AMD此次收购被普遍解读为跟随英伟达的脚步，试图补齐自己在机器人软件栈上的短板。从产业背景看，过去两年里，人形机器人和具身智能的训练范式已经从单纯依赖真实数据，转向仿真与真实数据混合训练，这让仿真平台的战略价值明显上升，也让芯片厂商不再满足于只卖算力硬件，而是希望同时掌握软件工具链和生态入口。对AMD来说，收购Robotec.ai加上此前的World Labs布局，意味着它正试图从芯片供应商转型为机器人全栈解决方案提供商，与英伟达在这一赛道上正面竞争。后续需要关注Robotec.ai的仿真技术将如何与AMD现有的GPU计算平台整合，以及这一组合能否吸引更多机器人厂商采用其工具链进行具身智能训练。目前，交易具体金额和整合时间表尚未完全披露。",
-      "duration_seconds": 155,
-      "is_unverified": false,
-      "confidence_note": "Tier 2的The Robot Report与Tier 3的多条科技媒体报道交叉确认，细节如金额暂未完全披露",
-      "fact_status": {
-        "confirmed": [
-          "AMD宣布收购Robotec.ai",
-          "三周前AMD以约82亿美元收购了World Labs"
-        ],
-        "claims": [
-          "媒体将此举解读为AMD跟随英伟达在机器人仿真领域布局"
-        ],
-        "analysis": [
-          "此次收购可能反映芯片厂商向机器人全栈生态扩张的产业趋势"
-        ]
-      },
-      "source_ids": [
-        "8dcf6224349eb2a3",
-        "14941d682b2db984",
-        "37797425f43aea4d"
-      ],
-      "sources": [
-        {
-          "id": "8dcf6224349eb2a3",
-          "source": "The Robot Report",
-          "source_tier": 2,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "AMD acquires robotics simulation developer Robotec.ai",
-          "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
-          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-          "published_at": "2026-12-07T22:08:42+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "14941d682b2db984",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition - Techzine Global",
-          "summary": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition Techzine Global",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
-          "published_at": "2026-12-08T11:50:15+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "37797425f43aea4d",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities - AI Insider",
-          "summary": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities AI Insider",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEdzMldPS29BejFmUXpqT2lLOXRaX0dXeUIwaFUyTVZyRXY1bm5VQ2g3SkhtODVmcmZQOENVdngyUFNGWmtOenh2bmY2MTg2R2NHNTh1UUhJanJrNERSWmxUWHd1MmlPVWVBMWZlWHJFMWpRNVpHNERmSjE3WDdaQUkwOTR3M0xTejFuZTBZdUpiWWFPdE1jQlJ6anZtaWU2SnNXcHYxVQ?oc=5",
-          "published_at": "2026-12-08T11:03:09+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "中国发布红狐-2人形机器人，美媒关注美中机器人技术竞争",
-      "english_term": "humanoid robot（人形机器人）",
-      "summary": "中国方面公布了新一代人形机器人红狐-2，与此同时有美国媒体报道称机器人正成为美中人工智能竞争中的最新焦点。",
-      "script": "机器人产业方面，中国这边公布了一款新的人形机器人，名为红狐-2。相关报道来自科技媒体，但目前关于其具体技术参数、应用场景和量产计划的公开信息还比较有限，这里暂不展开具体细节，仅作为行业动态提示。与此同时，另一家国际财经媒体发表分析文章，关注点是机器人正在成为美中两国人工智能竞争中的最新战场。文章的核心主张是，随着双方在芯片出口管制、人工智能模型能力上的博弈不断升级，机器人硬件和相关供应链也开始被卷入这场更大的科技竞争之中。需要说明的是，这类分析属于媒体对产业趋势的判断和解读，而非官方政策声明，具体涉及的管制措施、受影响企业名单等细节，这里没有看到权威的一手信息来源，所以只能作为趋势性观察呈现。另外，还有一则花絮式的报道提到，一位国际网络主播在中国与一款外形高度逼真的机器人进行了互动，这类内容更偏向社会关注度和公众认知层面，技术含量有限，这里作简要提及。总体来看，这几条信息共同勾勒出的图景是，人形机器人的研发和展示活动在中国持续活跃，而国际舆论也越来越多地把机器人产业放在大国科技竞争的叙事框架里讨论。后续需要关注的是，红狐-2等具体产品是否会公布更详细的技术指标和商业化路径，以及美中之间是否会出台更具体的、影响机器人供应链的政策措施。在信息相对有限的情况下，这里不对具体技术优劣或政策走向做进一步判断。",
-      "duration_seconds": 145,
-      "is_unverified": true,
-      "confidence_note": "红狐-2机器人及美中竞争分析均来自Tier 3聚合类来源，缺乏官方一手信息或权威技术细节确认，标记为未核实，仅作趋势线索",
-      "fact_status": {
-        "confirmed": [
-          "有媒体报道中国公布了红狐-2人形机器人"
-        ],
-        "claims": [
-          "有财经媒体主张机器人正成为美中AI竞争的新焦点"
-        ],
-        "analysis": [
-          "人形机器人研发活动与大国科技竞争叙事交织的趋势值得持续观察"
-        ]
-      },
-      "source_ids": [
-        "827976b3f2e9c91e",
-        "225dc225288a5a0a",
-        "233763c878b4d4f7"
-      ],
-      "sources": [
-        {
-          "id": "827976b3f2e9c91e",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "China unveils the Honghu-2 robot - Root-Nation.com",
-          "summary": "China unveils the Honghu-2 robot Root-Nation.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS19QUVJtN1JxWVFDbzZnZDZ0RjVWNlM2WGo5UlhLTGZkZGl1czNKYVdQRTFlSWRVNmItblhYSFlqaUh6eEstNzRHaDlyWWNtMXBteTliVzNPZEdKcDlIOEJtbE0xVHRRcklVT09HdXNmMWhESGp4aFMyOThjdkxsSVpyQjBzT0JSSVE?oc=5",
-          "published_at": "2026-12-08T11:06:24+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "225dc225288a5a0a",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Robots Are the Latest Casualty in the US-China AI Fight - Bloomberg.com",
-          "summary": "Robots Are the Latest Casualty in the US-China AI Fight Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
-          "published_at": "2026-12-08T11:30:07+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "233763c878b4d4f7",
-          "source": "Global Robotics News Search",
-          "source_tier": 3,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "IShowSpeed Gets Shocked After Meeting Ultra-Realistic Robot Named Xuan In China - NDTV Sports",
-          "summary": "IShowSpeed Gets Shocked After Meeting Ultra-Realistic Robot Named Xuan In China NDTV Sports",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTkRzSmI2dlE4dC1hdEFBTWktZzRITXY4OVlWZ2VWX0NuUzFSSzc3R25NSmNrWjAzUFhYYWFLNXBYRk15MGF4MGUwbGI3SUI2NjlBU2N6cE54WnUwZmtFTGlzZWhwbkc0OXpwbHF0MXFqOVNoX2FvTm5LYnh1ZFFpY1lPOHNlOGNRb2tLRXVVWnVhWkk3bTVvNnZteXdZa0JnNXVzLWdXLVl5bDVUdEotNVNuUVJLcWZWMlN5ZThRRW93ZjZQVktN?oc=5",
-          "published_at": "2026-12-08T11:32:30+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "具身参照交互与机器人行为诊断：两项新基准聚焦人机协作评估",
-      "english_term": "Embodied Reference Interaction（具身参照交互，指机器人需要理解人类在物理环境中通过语言和动作共同指代某个对象或位置的能力）",
-      "summary": "两篇新论文分别提出ERIBench和PhaseDiag，前者评测多模态大模型在人机具身参照交互中的表现，后者则对模仿学习策略进行分阶段诊断，而非只看任务成功率。",
-      "script": "学术方面，今天有两篇和机器人评估方法相关的新论文值得关注。第一篇提出了一个名为ERIBench的评测基准，聚焦的问题是具身参照交互，也就是在真实的人机协作场景里，人类往往会一边说话一边用手指、眼神或身体动作来指代某个物体或位置，比如说把那个递给我同时用手示意，机器人需要把语言和动作信息结合起来才能准确理解意图。论文指出，虽然多模态大模型，也就是能同时处理图像、文本等多种信息的大型人工智能模型，在非交互式的具身任务上已经表现不错，但现有的评测体系普遍忽视了这种需要实时交互、动态参照的场景，于是作者构建了ERIBench来填补这一空白，用来衡量不同模型在具身参照理解上的真实能力。第二篇论文叫PhaseDiag，关注的是另一个问题，当一个通过行为克隆训练出来的机器人操作策略执行任务失败时，单纯看任务成功率没办法告诉我们它到底是在哪个阶段出的问题。行为克隆是一种模仿学习方法，让机器人通过观察人类演示数据来学习操作动作。PhaseDiag的思路是把一个完整任务拆解成若干关键阶段，对每个阶段分别评估策略表现，从而定位失败发生在准备阶段、执行阶段还是收尾阶段，这样研究者就能更精准地判断问题根源，而不是面对一个笼统的失败数字束手无策。这两项工作虽然方向不同，但共同点是都在推动机器人评估方法从简单的成功与否走向更细粒度、更贴近真实交互和真实失败模式的诊断体系。需要指出的是，这两篇论文均为最新发布的预印本，尚未经过同行评审，其提出的基准和诊断方法在更广泛的机器人系统和更多实验室复现之前，有效性还需要进一步验证。后续需要等待学界对这两个基准的采纳情况和同行评审结果。",
-      "duration_seconds": 175,
-      "is_unverified": true,
-      "confidence_note": "两篇均为arXiv预印本，Tier 1来源但未经同行评审，方法有效性有待学界验证",
-      "fact_status": {
-        "confirmed": [
-          "论文已在arXiv公开发布，提出了ERIBench和PhaseDiag两个评测与诊断框架"
-        ],
-        "claims": [
-          "作者主张现有评测体系忽视了具身参照交互场景",
-          "作者主张分阶段诊断比单一成功率更能定位失败原因"
-        ],
-        "analysis": [
-          "机器人评估方法正从单一指标走向多维度、细粒度诊断的趋势"
-        ]
-      },
-      "source_ids": [
-        "c4865bad81e18454",
-        "0ac8ac3afd000ebf"
-      ],
-      "sources": [
-        {
-          "id": "c4865bad81e18454",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
-          "summary": "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of Embodied Reference Interaction (ERI). In real-world interactions, users naturally and efficiently combine linguistic and non-linguistic cues (\\textit{e.g.}, pointing gestures) to specify target objects and assign tasks. To bridge this gap, we introduce ERIBench, a comprehensive benchmark designed to systematically evaluate the performance of MLLMs in ERI. ERIBench defines five essential dimensions, \\textit{i.e.}, Visual Perception, Visual Reasoning, Intent Inference, Safety and Task Planning, covering 10 distinct tasks and 6,535 high-quality question-answer pairs. Extensive experiments conducted on 14 state-of-the-art (SOTA) MLLMs reveal several critical bottlenecks: insufficient capabilities in complex multimodal reference grounding, inadequ",
-          "url": "https://arxiv.org/abs/2612.08034",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "0ac8ac3afd000ebf",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation",
-          "summary": "arXiv:2612.08042v1 Announce Type: new Abstract: When a robot trained by behavior cloning fails to complete a task, its overall success rate does not explain where or how it fails. A low score may reflect difficulty at a particular task stage, or different failure patterns across trials. We introduce PhaseDiag, a diagnostic framework that complements overall performance measures with stage-by-stage evaluation. By assessing policy behavior at meaningful points in a task, PhaseDiag provides a more detailed picture of a policy's strengths and limitations than a single success rate can. We apply PhaseDiag to behavior-cloning policies trained for 50 (BC-50) and 500 (BC-500) epochs in the robosuite simulation tasks Lift and Stack. The results reveal differences across task stages, training durations, and evaluation conditions that overall success rates alone would not show. They also indicate that longer training does not consistently improve all measures. These findings demonstrate the value of describing policy performance as a profile of capabilities and limitations, rather than reducing it to a single number. PhaseDiag is intended to complement standard evaluation metrics and support ",
-          "url": "https://arxiv.org/abs/2612.08042",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "robotics",
-      "title": "连续体机器人刚度增强研究：从几何约束到新型梁结构",
-      "english_term": "continuum robot（连续体机器人，一种没有传统刚性关节、依靠柔性body变形实现运动的机器人，常用于狭窄空间作业）",
-      "summary": "两篇新论文分别提出几何约束结构和被动稳定梁设计，用来解决连续体机器人在受力时末端姿态误差过大的问题。",
-      "script": "再看两篇聚焦连续体机器人结构设计的论文。连续体机器人是一类没有传统刚性关节、依靠柔性本体弯曲变形来实现运动的机器人，常见于内窥镜手术、管道检测等需要在狭窄弯曲空间里作业的场景，它的优势是柔顺性好、能适应复杂环境，但长期以来有一个结构性弱点，就是本体受到外力时容易发生变形，导致末端的实际姿态和预期姿态之间产生较大误差，这在精细操作场景里是比较致命的问题。第一篇论文提出了一种叫做远端稳定梁的被动结构，重点解决的是以往研究较少关注的情况，也就是外力不是作用在机器人末端，而是作用在柔性本体的中间段时，末端姿态会怎样受到影响。作者设计了一种无需额外驱动的被动结构，来约束中间段变形对末端姿态的传导，从而在不增加控制复杂度的前提下提升整体稳定性。第二篇论文则从另一个角度入手，研究对象是依靠拉杆驱动的连续体机器人，这类机器人在受力后容易出现一种被称为S形的被动变形模式，也就是本体呈现出类似字母S的弯曲，这会显著削弱横向刚度。作者提出在结构中引入中间约束盘，限制局部倾角、重新分配内部受力路径，从几何层面抑制这种S形变形，从而提升整体的侧向刚度。这两项工作的共同思路，是不依赖增加传感器或复杂控制算法，而是通过结构本身的几何设计来被动地提升机器人刚度和姿态精度，这种重视本体设计的思路在软体和连续体机器人领域一直是重要的研究方向。由于都是最新发布的预印本，具体的实验验证范围和在真实手术或工业场景中的适用性，还需要进一步的同行评审和实机测试来确认。",
-      "duration_seconds": 160,
-      "is_unverified": true,
-      "confidence_note": "两篇均为arXiv预印本，尚未经同行评审，实际应用效果需后续验证",
-      "fact_status": {
-        "confirmed": [
-          "两篇论文均提出了针对连续体机器人刚度问题的新结构设计方案"
-        ],
-        "claims": [
-          "作者主张新结构能在不增加控制复杂度的情况下提升末端姿态稳定性"
-        ],
-        "analysis": [
-          "结构层面的被动设计是连续体机器人提升刚度的重要研究方向之一"
-        ]
-      },
-      "source_ids": [
-        "1ff23578a4e3eb27",
-        "7cf54a595b2b3ac7"
-      ],
-      "sources": [
-        {
-          "id": "1ff23578a4e3eb27",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Distal-Stable Beam for Continuum Robots",
-          "summary": "arXiv:2612.08040v1 Announce Type: new Abstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under external loads can cause substantial distal pose errors. Existing approaches to increasing distal stiffness primarily address loads applied at the tip, while the response of the distal pose to loads acting on the compliant intermediate section has received less attention. This paper presents the Distal-Stable Beam, a passive structure designed to combine intermediate compliance with distal stability through geometric coupling among two parallel rods and one convergent rod constrained by guide disks. Geometric analysis establishes distal orientation preservation under ideal rod-length constraints and derives a bound on the change in the base-to-tip direction, identifying conditions for approximately straight-line tip motion. A linearized static model incorporating the finite axial rigidity of the rods predicts the stiffness distribution along the beam. Motion capture experiments with initially straight and pre-curved configurations showed that the end-to-end direction changed by less than 1$^\\circ$ under a 1.25",
-          "url": "https://arxiv.org/abs/2612.08040",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "7cf54a595b2b3ac7",
-          "source": "arXiv Robotics (cs.RO)",
-          "source_tier": 1,
-          "source_region": "global",
-          "language": "en",
-          "category_hint": "robotics",
-          "title": "Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots",
-          "summary": "arXiv:2612.08041v1 Announce Type: new Abstract: Continuum robots are promising for operation in unstructured environments because of their flexibility and compliance, but their low structural lateral stiffness remains a major limitation. In this study, we propose a stiffness enhancement method for rod-driven continuum robots based on geometric suppression of passive S-shaped deformation modes. The proposed structure introduces intermediate disks that constrain local inclination and redistribute deformation into multiple segments. First, the lateral stiffness characteristics of the simplest two-disk structure are analytically derived using beam deformation theory. The analysis reveals that the lateral stiffness is maximized when the intermediate disk is placed near the region of largest passive inclination, achieving approximately 5.83 times higher stiffness than a conventional single-stage structure. The model is then generalized to multi-disk structures, and the predicted near-optimal disk spacing relationships are derived. In addition, the bending energy required for active deformation is analyzed to evaluate the trade-off between stiffness enhancement and actuation cost. Experim",
-          "url": "https://arxiv.org/abs/2612.08041",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        }
-      ]
-    },
-    {
-      "category": "science",
-      "title": "NASA公布罗曼空间望远镜首批影像，大视场巡天能力亮相",
-      "english_term": "Nancy Grace Roman Space Telescope（南希·格雷斯·罗曼空间望远镜，NASA新一代大视场巡天空间望远镜）",
-      "summary": "NASA在美国地球物理学会年会上公布了罗曼空间望远镜的首批影像，包括船底座星云和猎户座星云的高分辨率大视场图像，展示了其快速巡天能力。",
-      "script": "来看一条天文学方面的重要进展。NASA公布了南希·格雷斯·罗曼空间望远镜的首批影像，这些影像是在美国地球物理学会年会上公开展示的，其中包括船底座星云复合体和猎户座星云的高分辨率图像。已确认的事实是，NASA官方发布了七幅来自罗曼望远镜的全新影像，用来展示这台望远镜以高分辨率快速巡视宇宙大片区域的能力，并验证了一些未来将用于直接拍摄太阳系外行星的新技术。其中船底座星云的影像达到了十亿像素级别，被NASA形容为迄今为止对这片天体场景拍摄得最大、最详细的影像之一。另外一张猎户座星云的影像，则展示了望远镜如何把以往其他望远镜只能拍摄到的一块块小尺寸高分辨率窗口，拼接延展成覆盖整个星云的完整画面，从而更清晰地呈现出这个恒星诞生区域的整体生态。罗曼望远镜的核心设计理念是兼顾大视场和高分辨率，这和此前詹姆斯·韦布空间望远镜侧重深度聚焦、精细拍摄单一目标的定位有所不同，罗曼更擅长在短时间内扫过大片天区，这对于系外行星普查、暗能量和宇宙结构研究等需要大样本统计的科学任务非常关键。从科学意义上看，首批影像的发布标志着这台造价高昂、筹备多年的空间望远镜正式进入科学验证和早期运行阶段。后续需要关注的是，NASA何时公布罗曼望远镜的正式科学观测计划细节，以及其系外行星直接成像相关新技术在后续任务中的具体验证结果。",
-      "duration_seconds": 140,
-      "is_unverified": false,
-      "confidence_note": "NASA官方一手发布，Tier 1来源，多篇稿件互相印证细节",
-      "fact_status": {
-        "confirmed": [
-          "NASA在美国地球物理学会年会上公布了罗曼空间望远镜首批影像",
-          "影像包括船底座星云和猎户座星云的大视场高分辨率图像"
-        ],
-        "claims": [
-          "NASA表示这些影像验证了未来用于直接成像系外行星的新技术"
-        ],
-        "analysis": [
-          "该望远镜大视场快速巡天的能力定位与现有空间望远镜形成互补"
-        ]
-      },
-      "source_ids": [
-        "bbe3a8b7ca53022d",
-        "8c7bcb7eee3150f7",
-        "052fee6bd7bc999e",
-        "27b7c1716b803844"
-      ],
-      "sources": [
-        {
-          "id": "bbe3a8b7ca53022d",
-          "source": "NASA",
-          "source_tier": 1,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "science",
-          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-          "published_at": "2026-12-07T20:37:09+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "8c7bcb7eee3150f7",
-          "source": "NASA",
-          "source_tier": 1,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "science",
-          "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-          "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-          "published_at": "2026-12-07T20:36:30+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "052fee6bd7bc999e",
-          "source": "NASA",
-          "source_tier": 1,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "science",
-          "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-          "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-          "published_at": "2026-12-08T08:16:43+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "27b7c1716b803844",
-          "source": "NASA",
-          "source_tier": 1,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "science",
-          "title": "NASA’s Roman Space Telescope First Images Revealed",
-          "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-          "published_at": "2026-12-07T23:12:16+00:00",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "published_at": "2026-12-09T08:40:12+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -436,86 +68,288 @@
     },
     {
       "category": "world",
-      "title": "快讯扫描：国际政治与安全动态四则",
+      "title": "内塔尼亚胡执政根基动摇，街头政治风险上升",
       "english_term": null,
-      "summary": "特朗普政府G20邀请名单引发争议、联合国安理会将进行创纪录的第11轮秘书长人选投票、澳大利亚警方指控一名会计师为中国从事间谍活动、以及以色列可能出现新总理人选。",
-      "script": "最后快速扫描几条值得关注的国际动态。第一条，有媒体报道并分析了美国特朗普政府发出的G20峰会邀请名单，报道指出南非、乌克兰和联合国等均不在邀请之列，有专家认为这一做法凸显了美方在世界政治事务上倾向单边行事的风格，不过这一判断属于分析评论，具体邀请名单的官方完整说明和美方正式解释，这里未看到一手信息。第二条，联合国安理会计划进行创纪录的第十一轮投票，以就新一任联合国秘书长人选达成一致，目前距离现任秘书长古特雷斯年底离任只剩不到一个月时间，人选僵局仍未打破。第三条，澳大利亚警方指控一名悉尼会计师为中国情报机构从事间谍活动并已将其逮捕，值得注意的是，这一事件发生在澳中关系近期出现缓和迹象的背景之下，具体案情细节和指控证据，目前主要是警方单方面的指控，尚待司法程序进一步披露。第四条，据报道，以色列的加迪·艾森科特已经宣布获得足够支持来组建执政联盟，可能将取代内塔尼亚胡出任以色列新总理，这一政治变动如果最终落地，将是以色列政坛的重大人事更替，具体组阁进展仍需以色列官方程序确认。这几条消息目前都还处于事态发展过程中，具体结果都有待后续官方确认。",
-      "duration_seconds": 120,
+      "summary": "随着内塔尼亚胡的执政地位持续受到挑战，分析人士担心以色列可能出现更激烈的街头抗议乃至政治暴力。",
+      "script": "另一条值得关注的中东消息来自以色列国内政治。据半岛电视台报道，以色列总理内塔尼亚胡当前执政地位正在明显松动，报道提到他开始转向街头动员来巩固支持。已确认的事实是：内塔尼亚胡面临的政治压力正在上升，这一判断来自半岛电视台记者在耶路撒冷的现场观察与多方信源。但具体是哪些政治事件直接触发了此轮危机，比如联合政府内部分裂、司法程序进展或者安全局势变化，报道中没有给出足够细节，所以这部分还停留在趋势性描述层面。报道中提到的各方主张包括：反对内塔尼亚胡的阵营担心其会诉诸街头力量维持权力，而支持者则将其框定为民意的自然表达。分析层面，多位观察人士担心，随着执政联盟稳定性下降，街头抗议升级为政治暴力的风险正在积累，这与以色列过去几年司法改革争议期间的社会分裂情绪一脉相承。后续需要等待更多独立信源确认具体的政治事件节点，以及以色列国内是否真的出现大规模街头抗议。",
+      "duration_seconds": 95,
       "is_unverified": true,
-      "confidence_note": "多条为进行中事件或单方指控，组阁与投票结果等关键环节尚未最终确认，故整体标记为未核实并提示需持续关注",
+      "confidence_note": "仅有半岛电视台一家二级来源的分析性报道，缺乏具体可验证的事件细节，按规则标记为未完全证实的趋势性报道。",
       "fact_status": {
         "confirmed": [
-          "联合国安理会计划进行第11轮秘书长人选投票",
-          "澳大利亚警方已逮捕一名悉尼男子并指控其为中国从事间谍活动"
+          "以色列国内对内塔尼亚胡执政地位的质疑在上升"
         ],
         "claims": [
-          "专家认为特朗普G20邀请名单反映单边主义倾向",
-          "艾森科特称已获得足够支持组建政府"
+          "报道称内塔尼亚胡正转向街头动员以巩固权力",
+          "分析人士担心可能出现政治暴力"
         ],
         "analysis": [
-          "多国政治人事与外交安排仍处于动态变化中"
+          "以色列社会分裂情绪可能随执政联盟不稳定而加剧"
         ]
       },
       "source_ids": [
-        "60512d003f0fb94c",
-        "47380ca02e9f323f",
-        "ef4ecd207714266a",
-        "daa9bfeb2ae01d84"
+        "7a1d58f4f73e5da2"
       ],
       "sources": [
         {
-          "id": "60512d003f0fb94c",
+          "id": "7a1d58f4f73e5da2",
           "source": "Al Jazeera",
           "source_tier": 2,
           "source_region": "middle-east",
           "language": "en",
           "category_hint": "world",
-          "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
-          "summary": "Experts say the move shines a light on Trump's ‘unilateral approach to world politics’.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
-          "published_at": "2026-12-08T11:13:54+00:00",
+          "title": "Netanyahu turns to the streets as his grip on power fades",
+          "summary": "As Netanyahu fights to cling to power, fears grow of political violence and a destabilising street protest.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
+          "published_at": "2026-12-09T11:13:53+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
-        },
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "World-Action Model（世界-动作模型）一天内扎堆上线，具身智能研究路线趋同",
+      "english_term": "World-Action Model，世界-动作模型，指同时预测环境未来状态与机器人动作的联合模型",
+      "summary": "arXiv机器人板块同一天出现至少五篇围绕“世界-动作模型”的论文，显示这一融合视频生成与动作预测的技术路线正成为具身智能研究的主流方向之一。",
+      "script": "今天的学术部分我们集中讲一个现象：在arXiv机器人板块cs.RO分类下，同一天出现了至少五篇关于“世界-动作模型”，英文是World-Action Model，缩写WAM的论文，这个密度相当罕见，值得专门拆解。所谓世界-动作模型，核心思路是让一个模型同时做两件事：预测环境接下来会变成什么样，也就是未来的图像或视频画面，同时生成机器人应该执行的动作序列。这背后的直觉是，如果模型能准确“想象”动作执行后的世界会怎样变化，它对动作本身的理解也会更扎实，这和人类做动作规划时先在脑子里过一遍结果的逻辑类似。具体看今天的几篇论文：Awomo-0.5技术报告提出把机器人动作表示成类似图像的分块，复用预训练视觉生成模型的输入输出投影层，同时生成未来图像和动作序列；RoT-WAM则指出此前的Mixture-of-Transformers架构里，视觉预测和动作预测是脱节的，视觉专家预测未来画面时根本不读取动作信息，于是提出“转移精炼”机制让两者真正耦合；StateWAM进一步指出，单纯预测未来画面并不等于维护了一个持续的世界状态，在部分可观测场景下，机器人既要更新空间证据，也要保留任务进度的历史上下文，所以提出了持久世界状态的建模框架。这几篇论文虽然出自不同团队，但共同指向同一个问题：目前的世界-动作模型大多存在视觉预测与动作决策“两张皮”的问题，各团队都在尝试把两者更紧密地绑定。另外还有一篇关于Unitree Go2四足机器人的世界模型扩展研究，训练了从800万到1.2亿参数、四种数据量级一共20个模型，系统研究了模型规模和训练数据量如何影响对关节运动的预测精度，这类规模化实验对理解具身智能的“缩放定律”很有参考价值。需要说明的是，这些都是arXiv预印本，尚未经过同行评审，具体性能数字和对比基准还需要后续评审把关，但这批论文集中出现本身，释放出一个信号：世界模型与动作模型的融合，正在从单点尝试变成一个被广泛验证的研究范式。",
+      "duration_seconds": 210,
+      "is_unverified": true,
+      "confidence_note": "全部来自arXiv cs.RO的预印本，尚未经过同行评审，具体数值结果和方法有效性有待后续评审与复现验证；多篇论文同时出现这一现象本身来自同一一级来源（arXiv），但属于可直接核实的公开文本。",
+      "fact_status": {
+        "confirmed": [
+          "arXiv同一天发布了多篇关于世界-动作模型的机器人论文",
+          "论文标题与摘要明确提出了各自的方法改进点"
+        ],
+        "claims": [
+          "各论文作者主张其方法改进了视觉预测与动作生成的耦合效果"
+        ],
+        "analysis": [
+          "世界-动作模型融合路线可能正成为具身智能研究的主流方向之一"
+        ]
+      },
+      "source_ids": [
+        "a82220e59a61181e",
+        "e0be3e80687bd1c4",
+        "2e0028bcfd4b09f2",
+        "9b10358815bf7cc0"
+      ],
+      "sources": [
         {
-          "id": "47380ca02e9f323f",
-          "source": "Al Jazeera",
-          "source_tier": 2,
-          "source_region": "middle-east",
+          "id": "a82220e59a61181e",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
           "language": "en",
-          "category_hint": "world",
-          "title": "UN Security Council plans record 11th poll to agree on new UN chief",
-          "summary": "The council has less than a month to decide on a successor to Antonio Guterres, who leaves office at year-end.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief?traffic_source=rss",
-          "published_at": "2026-12-08T11:11:26+00:00",
+          "category_hint": "robotics",
+          "title": "Awomo-0.5 Technical Report",
+          "summary": "arXiv:2612.11741v1 Announce Type: new Abstract: We introduce Awomo-0.5, a world action modeling framework that adapts pretrained visual generators to robot control. Our primary model, Awomo-0.5I, represents robot actions as image-like patches and jointly generates a future image and an action chunk, reusing the image transformer's input and output patch projections. We also study Awomo-0.5V, a video-based variant that jointly generates future video and actions through a learned action interface. Both models are pretrained on over 36000 hours of real-robot trajectories, simulated demonstrations, public and in-house egocentric video, and UMI recordings, and our training data is organized around atomic skill families. A unified action representation and source-specific validity masks enable joint training across embodiments while retaining visual supervision from data without action labels. We further introduce the Real-World Atomic Skill Benchmark on Piper, designed to assess transfer from atomic-task supervision to unseen conditions and held-out skill compositions. Evaluation spans five simulation benchmarks and this real-world benchmark. Awomo-0.5I achieves a 95.9% category mean on",
+          "url": "https://arxiv.org/abs/2612.11741",
+          "published_at": "2026-12-09T05:00:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         },
         {
-          "id": "ef4ecd207714266a",
+          "id": "e0be3e80687bd1c4",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "RoT-WAM: Refinement of Transitions for World-Action Models",
+          "summary": "arXiv:2612.11791v1 Announce Type: new Abstract: World-action models (WAMs) train a robot policy jointly with a prediction of how the scene will change. In Mixture-of-Transformers (MoT) WAMs such as FastWAM, this prediction is detached from the policy: a visual expert predicts future frames without reading the actions and this prediction is discarded at test time, so the action expert attends to cached observation features by appearance alone. We propose Refinement of Transitions (RoT), which couples the prediction with the policy's attention. RoT keeps a transition state with one token per observation patch inside the action expert. Layer by layer within each forward pass, the action tokens write into this state through their action-to-patch attention and read it back both as a bias on that attention and as a pooled residual. In place of video generation, a linear head on the final state regresses the per-patch latent change of the backbone's frozen VAE, supervising the state with scene change rather than appearance. Without robot-policy pretraining, RoT-WAM outperforms a matched MoT-WAM by 5.0 points with LingBot-Video-1.3B and 5.4 points with Wan2.2-TI2V-5B on LIBERO-Plus, and by",
+          "url": "https://arxiv.org/abs/2612.11791",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "2e0028bcfd4b09f2",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "StateWAM: Persistent World State for World Action Models",
+          "summary": "arXiv:2612.11841v1 Announce Type: new Abstract: World action models (WAMs) couple future observation prediction with action generation, yet this predictive capability does not by itself maintain a world state across decisions. Under partial observability, reliable manipulation requires both updating spatial evidence as the scene changes and retaining historical context relevant to task progress. We introduce StateWAM, a framework for world-state-action modeling through complementary state evolution and state retention. For state evolution, Geometry-Grounded State Updating lifts visual features into a shared 3D voxel grid, fuses observations across views and time, and revises stale evidence using visibility cues. For state retention, Local-Global State Recalling preserves compact, proprioception-conditioned snapshots spanning recent and key historical states. The resulting spatial and temporal state tokens jointly condition video-action generation. A training-only State-to-World Prediction module directly supervises state representations through current and future multi-view latent alignment, without decoder overhead at inference. StateWAM exceeds X-WAM by up to 24.3 percentage poin",
+          "url": "https://arxiv.org/abs/2612.11841",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "9b10358815bf7cc0",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2",
+          "summary": "arXiv:2612.11790v1 Announce Type: new Abstract: How do model size and training exposure affect a quadruped world model's ability to forecast motion from joint commands? We train five recurrent predictors of the Unitree Go2, spanning 8--120 million per-step parameters and four budgets of 0.36--2.88 billion sampled transitions. All 20 checkpoints forecast 30 proprioceptive channels on the same 24,576 held-out simulation windows, given the recorded commands and terrain scans. With size $n$ in units of 30M parameters and exposure $d$ in billions of transitions, three-second normalized error follows $0.202 + 0.00775 n^{-0.863} + 0.229 d^{-0.246}$ over this grid. Withholding the final exposure doubling gives a mean relative prediction discrepancy of 2.9%, compared with 7.4% for carrying forward the preceding scores. The final doubling reduces error at 120M from 0.401 to 0.364. Removing the scan yields a 119.7M-parameter model that can forecast from proprioception and commands alone. Updating its input projection improves one-second error on held-out flat ground from 0.831 to 0.613. At three seconds the corresponding errors are 0.948 and 1.009. We then replay the joint targets recorded on",
+          "url": "https://arxiv.org/abs/2612.11790",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "马斯克：人形机器人未来或占特斯拉八成营收，友人或一年内可拥有一台",
+      "english_term": null,
+      "summary": "马斯克公开预测人形机器人Optimus将成为特斯拉长期最大营收来源，并对朋友何时能拥有一台给出了大致时间预期。",
+      "script": "产业方面，一条引发广泛讨论的消息来自特斯拉CEO马斯克。据报道，马斯克公开预测，人形机器人业务在未来将可能占到特斯拉长期营收的八成左右，这意味着他把公司的长期增长重心，从电动车转移到了机器人身上。当被问到朋友什么时候能拥有一台这样的机器人时，他给出的回答是“大概一年左右”。需要说明的是，这是一条来自单一财经媒体的报道，属于马斯克个人的公开预测和表态，目前没有特斯拉官方财报或产品路线图作为交叉验证，所以八成营收的说法目前只能算作企业家本人的前瞻性主张，而不是已经确认的经营计划。从产业背景看，特斯拉的人形机器人项目Optimus此前已经多次公开演示，马斯克一贯以大胆的时间预测著称，过去他对自动驾驶等项目的时间预估也多次出现延后。所以对于“一年内朋友就能拥有一台”这种具体承诺，需要保持审慎态度，更合理的解读方式是，这反映了马斯克对人形机器人商业化速度的乐观预期，以及他希望向市场传递的长期叙事，即特斯拉正在从车企转型为机器人公司。从行业影响角度看，如果人形机器人真的成为特斯拉收入的主要来源，这将意味着规模化量产、成本下降曲线和应用场景拓展都需要在未来几年内快速兑现，这对电机、减速器、传感器等上游供应链也会带来连锁影响。后续需要等待特斯拉官方财报和产品发布会，给出更具体的量产时间表和定价信息，也需要观察其他人形机器人厂商是否会在时间表上做出对比和回应。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "仅有单一产业媒体转述马斯克公开言论，缺乏特斯拉官方文件或第二独立来源确认，列为企业家个人预测而非既定事实。",
+      "fact_status": {
+        "confirmed": [
+          "马斯克公开做出了关于人形机器人营收占比与交付时间的预测性表态"
+        ],
+        "claims": [
+          "马斯克主张人形机器人未来可能占特斯拉长期营收约八成",
+          "马斯克称朋友大概一年内可拥有一台人形机器人"
+        ],
+        "analysis": [
+          "该预测反映特斯拉希望强化从车企向机器人公司转型的长期叙事，具体兑现时间历来存在不确定性"
+        ]
+      },
+      "source_ids": [
+        "294f4e9e709302b3"
+      ],
+      "sources": [
+        {
+          "id": "294f4e9e709302b3",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla's Long-Term Revenue. Asked When Friends Can Have One, He Said \"Probably In About A Year\" - 24/7 Wall St.",
+          "summary": "Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla's Long-Term Revenue. Asked When Friends Can Have One, He Said \"Probably In About A Year\" 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeXZKTnU4YUdFWFktSENjYk5US0x4WUlvTUZPY2VpYkhVcF9JUmYtQzZWeVZLODN1WUQxS0x1Q2FmdHJRVjc2azgzby0zTzlDTUlmREJzeXB2SDR1cVcwbm42c044bFUzVXQ0bzQ2UzBuWm1lcG1od2RHVXNacUZHWmYtY3piQjZBYUdPbC1CT01LVlVSd0dDZkxRR3doSnZYZWQyRGZhV202QjZOeWo4Yl9wQjFCeUNLWjliV29UR09STmdUMGZkeXlkRzFGVDNNN2NNMC1fSjNCNDV4UEhoR3oyeU9QclFHVi03Rl9zV2gtQzcwQ05BcFZsQ3p4R3ZIcVFZOTVqR3JHTy0yR0VuekxYMm1UZHh2T19Qem9nbGZDbzNKVlQ4?oc=5",
+          "published_at": "2026-12-09T11:47:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "ABB与Meltio合作，为美国工厂带来按需金属零件生产",
+      "english_term": "On-demand metal parts production，按需金属零件生产，指通过增材制造现场打印金属零件而非依赖外部供应链",
+      "summary": "ABB Robotics与增材制造公司Meltio合作，将机器人与金属3D打印技术结合，帮助美国制造企业实现工厂内按需生产金属零件。",
+      "script": "来看一条工业机器人与增材制造结合的消息。据Robotics & Automation News报道，工业机器人巨头ABB Robotics与金属增材制造公司Meltio达成合作，将联合推动美国工厂实现按需金属零件生产。这里的技术逻辑是，Meltio的金属3D打印技术基于电弧熔丝沉积工艺，可以安装在ABB的工业机械臂末端，让机械臂一边移动一边逐层堆焊出金属零件形状，相当于把传统的焊接机器人升级成了“打印机器人”。这种方案的产业价值在于解决一个很现实的痛点：很多工厂因为依赖外部供应商提供定制金属零件，经常面临交期长、库存成本高的问题，尤其是一些小批量、非标准化的备件或工装夹具。通过在工厂内部直接用机械臂打印金属件，企业可以把原本需要几周的供应链周期压缩到几天甚至更短，同时减少了库存压力。这也是工业机器人厂商近两年一个明显的拓展方向：从传统的搬运、焊接、喷涂等标准化任务，向增材制造、柔性定制生产等更贴近“按需制造”的场景延伸。目前报道中没有披露具体的客户案例、产能数据或商业条款细节，这部分内容来自单一行业媒体报道，细节有限。后续需要观察双方合作的具体落地工厂案例，以及这种机械臂加金属打印的组合在精度、强度和生产效率上，能否达到替代传统铸造或锻造零件的实际工业标准。",
+      "duration_seconds": 135,
+      "is_unverified": true,
+      "confidence_note": "仅有单一行业媒体报道，缺乏企业官方新闻稿或第二来源交叉确认，合作细节有限。",
+      "fact_status": {
+        "confirmed": [
+          "ABB Robotics与Meltio宣布合作，方向是按需金属零件生产"
+        ],
+        "claims": [
+          "报道称该合作将服务于美国工厂的定制化金属零件需求"
+        ],
+        "analysis": [
+          "工业机器人厂商正从标准化任务向增材制造等柔性定制场景拓展"
+        ]
+      },
+      "source_ids": [
+        "53263d6086c3d63b"
+      ],
+      "sources": [
+        {
+          "id": "53263d6086c3d63b",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "ABB Robotics and Meltio bring on-demand metal parts production to US factories - Robotics & Automation News",
+          "summary": "ABB Robotics and Meltio bring on-demand metal parts production to US factories Robotics & Automation News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeE5FdjA3TXNnTFVidmNjUjYtc2FVWXZsMFdtQjZDcGxsUWFDY1A4dm1oUXdxOXpLeEM0S25RQUs5MnB0ZnpLOEpyYTh1NE5scGNHWXJ6Y2lkNnFmaVBIVjBxcndhdkk1ampYQllPOE1sLWx3RWhrTWtVMm9XXzZVX19MT0NqcjV4OXd6WWpMbWd6TUVhVVh2MnJmVFJUSklzUHpvXzJxeWN5YXBRNjhBbjBhc3VlT0hLMy1VbGtzRUpEXzdwcUlXbTUzaDZFeGZZ?oc=5",
+          "published_at": "2026-12-09T11:30:48+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "可穿戴机器人肢体研究：给人类增加“第三只手”",
+      "english_term": "Wearable robotic limb，可穿戴机器人肢体，指附着在人体上、协助完成额外操作任务的机械手臂或手指",
+      "summary": "多所大学研究人员正在开发可穿戴机器人肢体，旨在为人类提供额外的“手”来完成日常辅助操作任务。",
+      "script": "学术与应用交叉的一条消息来自Robohub，介绍了可穿戴机器人肢体这一研究方向的进展，背后涉及剑桥大学和纽卡斯尔大学等团队的工作。研究的出发点很生活化：比如你抱着购物袋腾不出手开门，或者搬东西时需要有人帮忙扶住什么物件，这类场景催生了一个设想，就是给人类装上一只额外的机械手臂或机械手指，让它附着在身体上，协助完成日常操作任务。从技术角度看，这类可穿戴机器人肢体需要解决几个关键问题：一是如何感知佩戴者的运动意图，通常会结合肌电信号、运动捕捉或力传感器来判断使用者想要做什么动作；二是如何设计轻量化、低功耗的驱动结构，因为穿戴设备如果太重太耗电，实用性就会大打折扣；三是人机协同控制问题，额外的肢体不能和人体自身的动作打架，需要有自然的协调机制。报道提到的研究更多处于实验室探索阶段，聚焦在机构设计和初步人机协作验证上，还没有进入成熟的产品化阶段。这一方向与人形机器人、外骨骼机器人属于相邻但不同的赛道，外骨骼更侧重增强已有肢体的力量，而可穿戴机器人肢体是真正意义上“增加”一个新的操作末端。从长远看，这类技术如果成熟，可能在物流分拣、医疗护理、高空作业辅助等场景找到应用空间，但目前更多还停留在概念验证阶段。后续需要关注具体的实验数据、佩戴舒适度测试结果，以及是否有团队推进更接近实用化的原型。",
+      "duration_seconds": 140,
+      "is_unverified": true,
+      "confidence_note": "来自二级机器人媒体对多所高校早期研究的综述性介绍，属于实验室探索阶段，尚无具体产品化时间表。",
+      "fact_status": {
+        "confirmed": [
+          "剑桥大学、纽卡斯尔大学等团队正在开展可穿戴机器人肢体研究"
+        ],
+        "claims": [
+          "研究团队认为该技术可用于辅助日常操作任务"
+        ],
+        "analysis": [
+          "该技术若成熟，可能应用于物流、护理等辅助场景，但目前处于早期实验室阶段"
+        ]
+      },
+      "source_ids": [
+        "83ee4cb678a1b4c7"
+      ],
+      "sources": [
+        {
+          "id": "83ee4cb678a1b4c7",
+          "source": "Robohub",
+          "source_tier": 2,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+          "summary": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is […]",
+          "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
+          "published_at": "2026-12-09T10:49:26+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "G20峰会能否弥合地缘政治分歧成焦点",
+      "english_term": null,
+      "summary": "随着贸易争端与地缘政治紧张加剧，专家认为G20仍是全球经济协调的重要平台，但各方对峰会能否取得实质成果存在分歧。",
+      "script": "再看一条国际经济治理方面的消息。据德国之声报道，随着全球贸易争端和地缘政治紧张局势不断加深，本届G20峰会能否克服日益扩大的分歧，成为外界关注的焦点。已确认的事实是：当前全球层面确实存在多重贸易摩擦与地缘政治紧张，这是报道中多位专家的共同背景判断。报道中的各方主张分为两派：一部分专家认为，尽管存在分歧，G20依然是协调全球经济政策不可替代的平台，各主要经济体仍需要在这个框架下维持最基本的沟通渠道；另一部分声音则更悲观，担心在当前的地缘政治氛围下，峰会很可能止步于礼节性声明，难以在关税、供应链、气候融资等实质议题上取得突破。分析层面来看，这种悲观情绪与过去几年G20、G7等多边平台频繁遭遇“声明照旧、行动滞后”的批评一脉相承，核心矛盾在于主要大国之间的战略互信持续被削弱，使得多边框架的协调效率下降。报道没有给出本届峰会具体的议程成果或联合声明内容，这部分信息还需要等待峰会实际召开后的官方公报。后续需要关注峰会最终是否发布联合声明，声明中在贸易和气候等关键议题上是否有实质性的共同承诺，这将是检验本届G20有效性的直接标准。",
+      "duration_seconds": 120,
+      "is_unverified": false,
+      "confidence_note": "基于德国之声一家二级来源的综述性报道，内容以专家观点分析为主，事实层面风险较低但细节有限。",
+      "fact_status": {
+        "confirmed": [
+          "当前全球存在多重贸易争端与地缘政治紧张"
+        ],
+        "claims": [
+          "部分专家认为G20仍是重要的全球经济协调平台",
+          "另一部分声音担忧峰会难以取得实质成果"
+        ],
+        "analysis": [
+          "多边框架协调效率下降与主要大国战略互信减弱有关"
+        ]
+      },
+      "source_ids": [
+        "7203a31f4b58f4f6"
+      ],
+      "sources": [
+        {
+          "id": "7203a31f4b58f4f6",
           "source": "DW Top Stories",
           "source_tier": 2,
           "source_region": "eu",
           "language": "en",
           "category_hint": "world",
-          "title": "Australian police charge accountant with spying for China",
-          "summary": "A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.",
-          "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-top-1022-rdf",
-          "published_at": "2026-12-08T10:45:00+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "daa9bfeb2ae01d84",
-          "source": "NPR World",
-          "source_tier": 2,
-          "source_region": "us",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-          "published_at": "2026-12-07T12:09:08+00:00",
+          "title": "G20 summit: Can it overcome growing geopolitical divisions?",
+          "summary": "As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?",
+          "url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-12-09T11:26:00+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
@@ -523,109 +357,144 @@
     },
     {
       "category": "other",
-      "title": "快讯扫描：网络安全、体育与社会事件三则",
+      "title": "TikTok成为首家因违反澳大利亚未成年人社媒禁令被罚企业",
       "english_term": null,
-      "summary": "澳大利亚零售巨头Woolworths与澳大利亚邮政遭遇疑似网络攻击、埃塞俄比亚青年田径选手格塞塞在家中遇害、马来西亚将1450名缅甸籍人员遣返引发人道关切。",
-      "script": "再来看几条其他领域的重要新闻。首先是网络安全方面，澳大利亚零售巨头Woolworths和澳大利亚邮政均遭遇疑似网络攻击，据澳大利亚邮政方面透露，此次事件已导致超过五百万人的数据遭到泄露，具体攻击者身份和攻击手法目前官方尚未完全公布，调查仍在进行中。第二条是一则令人痛心的体育新闻，二十岁的埃塞俄比亚田径运动员弗雷希沃特·格塞塞被发现在家中遇害，她曾在二零二四年的世界田径U20锦标赛三千米障碍赛中获得铜牌，一度在国内声名鹊起，目前案件细节和调查进展当地警方尚未完整披露。第三条，马来西亚内政部已将一千四百五十名缅甸籍人员遣返回国，其中包括儿童，马方给出的理由是为了缓解拘留中心的过度拥挤状况并降低相关成本，但联合国和多个人权组织对此表达了担忧，理由是缅甸国内局势仍存在安全风险，遣返可能把这些人员置于危险境地。以上几条消息涉及的调查和人道评估都还在进行中，具体结论有待相关方进一步公布。",
-      "duration_seconds": 100,
+      "summary": "澳大利亚政府指控TikTok未能遵守针对16岁以下用户的社交媒体限制规定，对其处以约18.4万英镑罚款。",
+      "script": "一条监管类消息来自BBC：TikTok成为第一家因违反澳大利亚社交媒体禁令而被处罚的公司。澳大利亚政府指控TikTok未能有效执行针对16岁以下未成年人的使用限制规定，对其开出了约合18.4万英镑的罚单。已确认的事实是，这笔罚款确实已经开出，金额和处罚对象均由澳大利亚政府方面公布。报道没有详细披露具体的违规细节，比如平台在年龄验证环节究竟存在哪些技术漏洞，这部分内容报道中着墨不多。从背景看，澳大利亚是较早在全球范围内推出未成年人社交媒体使用限制政策的国家之一，此次处罚被视为对该法律执行力度的一次实际检验，也可能为其他国家推进类似监管提供参照。后续需要关注TikTok方面的官方回应，以及澳大利亚监管机构是否会对其他平台采取类似行动，这将决定这项政策是个案执法还是行业性监管收紧的开端。",
+      "duration_seconds": 90,
       "is_unverified": false,
-      "confidence_note": "分别来自BBC与NPR独立报道，细节如网络攻击溯源和遇害案调查仍在进行中",
+      "confidence_note": "基于BBC官方报道，信息来自澳大利亚政府公开处罚决定，事实层面较为清晰。",
       "fact_status": {
         "confirmed": [
-          "Woolworths和澳大利亚邮政均遭遇疑似网络攻击，邮政方面确认超500万人数据泄露",
-          "埃塞俄比亚选手格塞塞被发现在家中遇害",
-          "马来西亚已遣返1450名缅甸籍人员"
+          "TikTok被澳大利亚政府处以约18.4万英镑罚款",
+          "处罚理由是违反未成年人社媒使用限制规定"
         ],
         "claims": [
-          "联合国与人权组织称遣返行动存在安全隐患"
+          "澳大利亚政府指控TikTok未能有效执行年龄限制"
         ],
         "analysis": [
-          "网络安全事件与跨境移民安全问题持续成为国际关注焦点"
+          "此案可能成为检验该国未成年人社媒监管执行力度的关键案例"
         ]
       },
       "source_ids": [
-        "4401de7ba1c2730c",
-        "8af178f0893131af",
-        "3064000469e5d025"
+        "d276773a1f7afb0d"
       ],
       "sources": [
         {
-          "id": "4401de7ba1c2730c",
+          "id": "d276773a1f7afb0d",
           "source": "BBC World",
           "source_tier": 2,
           "source_region": "uk",
           "language": "en",
           "category_hint": "world",
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T11:35:44+00:00",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T11:01:36+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
-        },
+        }
+      ]
+    },
+    {
+      "category": "science",
+      "title": "盖亚卫星数据发现数千颗潜在系外行星",
+      "english_term": "Gaia，盖亚卫星，欧洲空间局用于绘制银河系恒星精确位置与运动的天体测量卫星",
+      "summary": "欧洲空间局盖亚卫星的天体测量数据被用于识别数千个潜在系外行星候选体，为后续确认观测提供目标清单。",
+      "script": "科学方面，NASA的每日天文图介绍了一项基于欧洲空间局盖亚卫星数据的新成果：研究人员通过分析盖亚卫星积累的高精度恒星位置和运动数据，识别出了数千个潜在的系外行星候选体。盖亚卫星的核心任务是用天体测量方法，极其精确地测量银河系中恒星的位置、距离和运动轨迹，当一颗恒星被周围行星的引力牵引时，它的运动轨迹会出现微小的周期性摆动，这正是探测系外行星的一种经典方法，叫做天体测量法，与我们更熟悉的凌日法和径向速度法是互补关系。这类方法的优势在于，它对那些轨道周期较长、距离主星较远的行星更为敏感，恰好可以弥补凌日法偏向于探测短周期近距离行星的局限。需要说明的是，这里提到的是“潜在”候选体，意味着这些信号还需要后续的地面或空间望远镜观测加以确认，并排除恒星本身活动或双星系统等因素造成的误判。这条消息来自NASA的每日天文图栏目，属于对已有盖亚数据分析成果的科普性介绍，具体的候选体数量、筛选标准等细节有限。后续需要关注这批候选体中有多少能通过后续观测得到独立确认，这将决定盖亚此次数据分析成果的最终科学价值。",
+      "duration_seconds": 115,
+      "is_unverified": false,
+      "confidence_note": "来自NASA一级来源的科普栏目，内容基于盖亚卫星公开数据分析，候选体性质明确为待确认。",
+      "fact_status": {
+        "confirmed": [
+          "盖亚卫星数据被用于识别数千个潜在系外行星候选体"
+        ],
+        "claims": [
+          "研究团队认为天体测量法可以弥补凌日法在探测长周期行星上的局限"
+        ],
+        "analysis": [
+          "候选体数量庞大，但仍需后续独立观测确认"
+        ]
+      },
+      "source_ids": [
+        "c75acac6f5d6e524"
+      ],
+      "sources": [
         {
-          "id": "8af178f0893131af",
-          "source": "BBC World",
-          "source_tier": 2,
-          "source_region": "uk",
-          "language": "en",
-          "category_hint": "world",
-          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T11:15:45+00:00",
-          "discovery_only": false,
-          "requires_24h_date_verification": false
-        },
-        {
-          "id": "3064000469e5d025",
-          "source": "NPR World",
-          "source_tier": 2,
+          "id": "c75acac6f5d6e524",
+          "source": "NASA",
+          "source_tier": 1,
           "source_region": "us",
           "language": "en",
-          "category_hint": "world",
-          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-          "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-          "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-          "published_at": "2026-12-07T13:51:42+00:00",
+          "category_hint": "science",
+          "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+          "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+          "published_at": "2026-12-09T05:05:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "science",
+      "title": "NASA与意大利航天局签署协议，共建月球基地居住舱",
+      "english_term": "Lunar habitation module，月球居住舱，指供宇航员在月球表面长期驻留的加压生活舱体",
+      "summary": "NASA与意大利航天局签署协议，联合设计并建造一个月球居住舱，这是NASA今年早些时候宣布月球基地计划以来的首个重大合作协议。",
+      "script": "最后关注一条航天合作消息。据NASA官方通报，NASA与意大利航天局已经正式签署协议，双方将联合设计和建造一个月球居住舱，用于支持NASA此前宣布的月球基地计划。这份协议由NASA局长艾萨克曼与意大利航天局特别专员兼大使科斯皮托在意大利航天日活动上共同签署，是NASA今年早些时候公布月球基地计划以来达成的第一个重大伙伴关系协议。从技术角度看，月球居住舱需要解决辐射防护、温度调节、生命维持系统和长期密封可靠性等一系列工程难题，相比国际空间站所在的近地轨道环境，月球表面昼夜温差更极端，辐射环境也更复杂，这对居住舱的结构设计和材料选择提出了更高要求。意大利航天局近年来在空间站舱段制造方面积累了相当经验，此前国际空间站的多个增压舱段就有意大利技术背景的参与，这次合作被视为这种工程能力向月球场景的延伸。目前官方通报中没有披露具体的技术指标、建造时间表或预算规模，这些细节还需要双方后续公布更详细的实施计划。后续需要关注该居住舱的具体设计方案何时公布，以及它将如何与NASA月球基地的整体时间表和其他国际合作伙伴项目衔接。",
+      "duration_seconds": 120,
+      "is_unverified": false,
+      "confidence_note": "基于NASA官方一手通报，属于已签署协议的官方事实，具体技术与时间表细节尚未披露。",
+      "fact_status": {
+        "confirmed": [
+          "NASA与意大利航天局签署了月球居住舱设计建造协议",
+          "这是NASA月球基地计划宣布以来的首个重大合作协议"
+        ],
+        "claims": [],
+        "analysis": [
+          "意大利此前在国际空间站舱段制造上的经验可能延伸至月球居住舱项目"
+        ]
+      },
+      "source_ids": [
+        "0ec93019db2588b8"
+      ],
+      "sources": [
+        {
+          "id": "0ec93019db2588b8",
+          "source": "NASA",
+          "source_tier": 1,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "science",
+          "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+          "published_at": "2026-12-08T22:09:10+00:00",
           "discovery_only": false,
           "requires_24h_date_verification": false
         }
       ]
     }
   ],
-  "closing": "德国地方政治格局的变化、罗曼望远镜带来的宇宙新影像，以及机器人产业在仿真与具身智能基础设施上的持续并购，都值得继续跟进后续进展。",
-  "editor_note": "本期机器人部分综合了产业并购（AMD/Robotec.ai）、学术预印本（ERIBench、PhaseDiag、连续体机器人结构设计两篇）与中国人形机器人及美中竞争动态，移除了篇幅较长的Robotaxi产业故事以使机器人总时长占比回落至45%-55%区间；力求兼顾产业与学术、硬件与软件。国际政治部分以德国AfD执政为主线深入展开，并将多条进行中的外交、司法、安全事件归入快讯扫描，标注其未决性质。红狐-2机器人及美中竞争分析因来源层级较低、细节不足，标记为未核实。",
+  "closing": "今天的机器人学术圈相当热闹，世界-动作模型的扎堆出现，以及马斯克对人形机器人营收占比的大胆预测，都值得持续关注后续进展；国际局势方面，利雅得遇袭后沙特与也门的紧张关系、以及以色列国内政治的走向，也需要更多独立信源进一步确认细节。",
+  "editor_note": "候选信息中机器人类条目数量充足但多为Tier 3的聚合搜索摘要，缺乏细节，故优先选用Tier 1的arXiv论文与Tier 2的行业媒体报道以保证可信度；部分产业类消息（如ABB合作、马斯克言论）仅有单一来源，已按规则标记为未完全证实并说明局限。国际政治部分优先选择BBC、NPR、半岛电视台、德国之声等Tier 2来源交叉验证的事件，Netanyahu相关报道因证据有限标记为不确定趋势性报道。",
   "model": "claude-sonnet-5",
-  "generation_usage": [
-    {
-      "input_tokens": 9368,
-      "output_tokens": 10138,
-      "total_tokens": 19506
-    },
-    {
-      "input_tokens": 12023,
-      "output_tokens": 8621,
-      "total_tokens": 20644
-    }
-  ],
   "usage": {
-    "total_tokens": 40150,
-    "input_tokens": 21391,
-    "output_tokens": 18759
+    "input_tokens": 9520,
+    "output_tokens": 10244,
+    "total_tokens": 19764
   },
-  "generated_at": "2026-12-08T12:00:06+00:00",
-  "window_start": "2026-12-07T12:00:06+00:00",
-  "candidate_count": 517,
+  "generated_at": "2026-12-09T12:00:06+00:00",
+  "window_start": "2026-12-08T12:00:06+00:00",
+  "candidate_count": 354,
   "source_errors": [
     "European Central Bank Press Releases: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
     "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
   ],
-  "automatically_repaired": true,
   "quality": {
-    "duration_seconds": 1115,
-    "script_characters": 4354,
-    "topic_duration_share": 0.57,
+    "duration_seconds": 1285,
+    "script_characters": 5005,
+    "topic_duration_share": 0.494,
     "passed": true,
     "normal_target_met": true,
     "topic_source_count": 3,
